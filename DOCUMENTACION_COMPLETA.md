@@ -1,7 +1,6 @@
 # 📚 DOCUMENTACIÓN COMPLETA DEL PROYECTO
 ## Análisis de Talento Tecnológico y Mercado Laboral TI
 
-**Autor:** Benji-An  
 **Fecha:** Noviembre 2025  
 **Universidad:** Universidad Cooperativa de Colombia
 
