@@ -1,0 +1,24 @@
+# Análisis de Datos
+numpy==1.26.2
+pandas
+scikit-learn
+
+# Visualización
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn==1.3.2
+scipy==1.11.4
+
+# Procesamiento de texto
+unidecode==1.3.7
+
+# Utilidades
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Reportes
+jupyter==1.0.0
+notebook==7.0.6

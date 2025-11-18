@@ -1,0 +1,1401 @@
+ID_Persona,Edad,Ciudad,País,Lenguajes_Dominio,Frameworks_Dominio,Certificaciones,Años_Experiencia,Nivel_Educativo,Área_Trabajo_Actual,Salario_Actual_USD,Ciudad_Normalizada
+PER-90001,23.0,San Francisco,Estados Unidos,python|scala|swift,react,aws ccp,1.0,Autodidacta,Backend,94479.0,San Francisco
+PER-90002,30.0,Madrid,España,python|typescript,fastapi|flask,,0.0,Posgrado,IA,38159.0,Madrid
+PER-90003,36.0,Valparaíso,Chile,scala,spark,azure fundamentals,3.0,Posgrado,Cloud,38569.0,Valparaiso
+PER-90004,18.0,San Francisco,Estados Unidos,go|php|python,fastapi|node.js,gcp ace,0.0,Tecnólogo,Data_Science,71658.0,San Francisco
+PER-90005,27.0,Cdmx,México,c#|javascript,angular|spark,gcp ace,2.0,Autodidacta,BI_Analytics,18612.0,Cdmx
+PER-90006,22.0,Puebla,México,java|r,.net|vue,aws ccp,0.0,Pregrado,Backend,11325.0,Puebla
+PER-90007,26.0,Bogotá,Colombia,c#|php,angular,aws ccp,5.0,Autodidacta,Backend,14884.0,Bogota
+PER-90008,31.0,Bogotá,Colombia,javascript|swift,fastapi|spring,cisco ccna,5.0,Técnico,Frontend,18182.0,Bogota
+PER-90009,27.0,Barranquilla,Colombia,php|python|swift,flask|laravel,none|scrum master,0.0,Autodidacta,Ciberseguridad,10187.0,Barranquilla
+PER-90010,31.0,Valparaíso,Chile,java|scala,flask|react,aws ccp,0.0,Tecnólogo,Data_Science,15137.0,Valparaiso
+PER-90011,35.0,Monterrey,México,c#|swift,vue,gcp ace|none,0.0,Autodidacta,DevOps,15759.0,Monterrey
+PER-90012,27.0,Santiago,Chile,java|php,angular,gcp ace|none,3.0,Pregrado,BI_Analytics,40271.0,Santiago
+PER-90013,32.0,Córdoba,Argentina,php,.net,azure fundamentals|cisco ccna,1.0,Pregrado,Data_Science,16715.0,Cordoba
+PER-90014,21.0,Valparaíso,Chile,kotlin|python|r,spring,aws ccp|cisco ccna,0.0,Tecnólogo,Data_Science,21691.0,Valparaiso
+PER-90015,26.0,Puebla,México,java|php,fastapi|react,cisco ccna,1.0,Autodidacta,Backend,15888.0,Puebla
+PER-90016,26.0,Sevilla,España,javascript,spark,scrum master,1.0,Tecnólogo,Cloud,61231.0,Sevilla
+PER-90017,30.0,San Francisco,Estados Unidos,r|swift,django|laravel,gcp ace,4.0,Pregrado,Frontend,116398.0,San Francisco
+PER-90018,23.0,Buenos Aires,Argentina,r,spring,aws ccp,0.0,Técnico,Data_Science,15242.0,Buenos Aires
+PER-90019,31.0,Valparaíso,Chile,go|typescript,fastapi|spark,gcp ace,1.0,Tecnólogo,Frontend,21216.0,Valparaiso
+PER-90020,27.0,Valencia,España,javascript,.net,aws ccp,2.0,Técnico,Data_Science,56718.0,Valencia
+PER-90021,27.0,Austin,Estados Unidos,kotlin|typescript,react|spring,,1.0,Técnico,Data_Science,153996.0,Austin
+PER-90022,28.0,Bogotá,Colombia,kotlin|python|typescript,flask|spring,aws ccp,4.0,Pregrado,BI_Analytics,17958.0,Bogota
+PER-90023,33.0,Cdmx,México,c#|scala|swift,node.js|spring,azure fundamentals,2.0,Tecnólogo,Frontend,17113.0,Cdmx
+PER-90024,39.0,Lima,Perú,c#|python,node.js,scrum master,3.0,Pregrado,Data_Science,19743.0,Lima
+PER-90025,22.0,Cartagena,Colombia,c#,react|spring,,2.0,Autodidacta,DevOps,16650.0,Cartagena
+PER-90026,19.0,Santiago,Chile,php|typescript,flask,cisco ccna,1.0,Técnico,Cloud,16343.0,Santiago
+PER-90027,28.0,Cartagena,Colombia,swift,fastapi|spark,scrum master,0.0,Pregrado,Cloud,16532.0,Cartagena
+PER-90028,25.0,Seattle,Estados Unidos,java|php,spring|vue,azure fundamentals,1.0,Posgrado,Ciberseguridad,109488.0,Seattle
+PER-90029,27.0,Cali,Colombia,php,spring,azure fundamentals|scrum master,6.0,Pregrado,BI_Analytics,14234.0,Cali
+PER-90030,26.0,Monterrey,México,php|python|r,spark,,4.0,Pregrado,Cloud,12729.0,Monterrey
+PER-90031,36.0,Valparaíso,Chile,java|javascript,angular|react,gcp ace|none,0.0,Pregrado,Cloud,17555.0,Valparaiso
+PER-90032,23.0,Lima,Perú,r|typescript,flask|node.js,aws ccp|scrum master,3.0,Posgrado,Cloud,15978.0,Lima
+PER-90033,21.0,Valencia,España,c#|java,.net|angular,azure fundamentals,3.0,Pregrado,BI_Analytics,46214.0,Valencia
+PER-90034,23.0,Buenos Aires,Argentina,javascript,laravel,azure fundamentals|gcp ace,5.0,Autodidacta,Cloud,24773.0,Buenos Aires
+PER-90035,31.0,Barcelona,España,r|swift,angular|flask,aws ccp,5.0,Pregrado,IA,49518.0,Barcelona
+PER-90036,34.0,Valparaíso,Chile,r|scala,flask,gcp ace,1.0,Pregrado,Data_Science,20562.0,Valparaiso
+PER-90037,28.0,Puebla,México,kotlin,node.js|react,cisco ccna|scrum master,6.0,Pregrado,IA,15807.0,Puebla
+PER-90038,25.0,Córdoba,Argentina,typescript,flask,azure fundamentals,1.0,Autodidacta,Data_Science,17751.0,Cordoba
+PER-90039,29.0,Buenos Aires,Argentina,go|scala,node.js,gcp ace|scrum master,5.0,Pregrado,Backend,23387.0,Buenos Aires
+PER-90040,19.0,Puebla,México,c#|javascript|python,angular|spring,scrum master,1.0,Técnico,Backend,16799.0,Puebla
+PER-90041,22.0,Buenos Aires,Argentina,javascript|python|r,.net|angular,aws ccp,4.0,Pregrado,Data_Science,18865.0,Buenos Aires
+PER-90042,23.0,Concepción,Chile,php,.net|vue,gcp ace,3.0,Tecnólogo,Backend,21658.0,Concepcion
+PER-90043,33.0,Cusco,Perú,java|typescript,node.js,aws ccp,2.0,Tecnólogo,BI_Analytics,22858.0,Cusco
+PER-90044,23.0,Santiago,Chile,java|swift,spark,gcp ace,3.0,Autodidacta,Cloud,27353.0,Santiago
+PER-90045,31.0,Arequipa,Perú,python|swift,angular|spring,azure fundamentals,1.0,Posgrado,Ciberseguridad,13684.0,Arequipa
+PER-90046,34.0,Miami,Estados Unidos,c#|typescript,react|vue,scrum master,4.0,Posgrado,IA,136256.0,Miami
+PER-90047,38.0,Santiago,Chile,python|scala,django|vue,aws ccp|cisco ccna,3.0,Autodidacta,IA,40824.0,Santiago
+PER-90048,32.0,Buenos Aires,Argentina,scala|swift,flask,,1.0,Pregrado,BI_Analytics,12677.0,Buenos Aires
+PER-90049,27.0,Córdoba,Argentina,c#|php,.net|vue,azure fundamentals,4.0,Tecnólogo,Data_Science,14790.0,Cordoba
+PER-90050,20.0,Valparaíso,Chile,c#,flask,cisco ccna,1.0,Autodidacta,Backend,30098.0,Valparaiso
+PER-90051,34.0,Bucaramanga,Colombia,python|swift,fastapi,aws ccp,4.0,Pregrado,Data_Science,13059.0,Bucaramanga
+PER-90052,18.0,Arequipa,Perú,go|kotlin|python,.net,azure fundamentals,0.0,Autodidacta,Backend,22824.0,Arequipa
+PER-90053,27.0,Cusco,Perú,kotlin|r|typescript,spring,aws ccp,4.0,Técnico,Backend,14408.0,Cusco
+PER-90054,29.0,Valparaíso,Chile,python|scala,laravel,cisco ccna|scrum master,1.0,Posgrado,DevOps,22253.0,Valparaiso
+PER-90055,29.0,Lima,Perú,c#,angular|flask,,3.0,Posgrado,Backend,15257.0,Lima
+PER-90056,18.0,Miami,Estados Unidos,kotlin,.net,gcp ace,0.0,Técnico,Ciberseguridad,68954.0,Miami
+PER-90057,25.0,Córdoba,Argentina,kotlin|r,flask,,0.0,Tecnólogo,Frontend,31216.0,Cordoba
+PER-90058,39.0,Monterrey,México,javascript,django,cisco ccna,1.0,Técnico,Backend,13712.0,Monterrey
+PER-90059,35.0,Santiago,Chile,javascript|php,.net,gcp ace,1.0,Posgrado,DevOps,25666.0,Santiago
+PER-90060,31.0,Miami,Estados Unidos,c#|kotlin,.net|node.js,aws ccp|gcp ace,3.0,Posgrado,Backend,73314.0,Miami
+PER-90061,41.0,Concepción,Chile,c#|typescript,angular,gcp ace,4.0,Posgrado,BI_Analytics,20401.0,Concepcion
+PER-90062,24.0,New York,Estados Unidos,go|r,angular,aws ccp,2.0,Tecnólogo,Frontend,69371.0,New York
+PER-90063,29.0,Buenos Aires,Argentina,javascript|kotlin,fastapi,azure fundamentals|none,2.0,Técnico,IA,36761.0,Buenos Aires
+PER-90064,20.0,,México,kotlin|typescript,angular,aws ccp|cisco ccna,2.0,Autodidacta,Backend,23279.0,
+PER-90065,29.0,Barcelona,España,scala,spark|vue,,6.0,Pregrado,Backend,32030.0,Barcelona
+PER-90066,30.0,Concepción,Chile,javascript|python,node.js,cisco ccna|scrum master,1.0,Pregrado,DevOps,26849.0,Concepcion
+PER-90067,39.0,New York,Estados Unidos,swift,react,aws ccp,1.0,Pregrado,BI_Analytics,69058.0,New York
+PER-90068,38.0,Concepción,Chile,c#,angular|laravel,cisco ccna|gcp ace,2.0,Autodidacta,Data_Science,28346.0,Concepcion
+PER-90069,34.0,Córdoba,Argentina,php|scala,vue,gcp ace,4.0,Tecnólogo,DevOps,22504.0,Cordoba
+PER-90070,29.0,Cdmx,México,javascript|scala,angular,cisco ccna,2.0,Tecnólogo,IA,21090.0,Cdmx
+PER-90071,26.0,Cusco,Perú,java|python,fastapi,azure fundamentals,5.0,Pregrado,DevOps,22978.0,Cusco
+PER-90072,38.0,,Colombia,java|javascript|scala,node.js|vue,azure fundamentals|cisco ccna,6.0,Autodidacta,Cloud,9214.0,
+PER-90073,34.0,Puebla,México,swift,fastapi|spark,,0.0,Posgrado,Data_Science,19880.0,Puebla
+PER-90074,27.0,Madrid,España,c#,spark,cisco ccna|gcp ace,5.0,Tecnólogo,DevOps,33778.0,Madrid
+PER-90075,40.0,San Francisco,Estados Unidos,javascript|typescript,flask,azure fundamentals,6.0,Técnico,Backend,79273.0,San Francisco
+PER-90076,36.0,Concepción,Chile,kotlin|r|swift,laravel|node.js,gcp ace|scrum master,2.0,Posgrado,Ciberseguridad,22906.0,Concepcion
+PER-90077,32.0,Guadalajara,México,kotlin,laravel|spring,,0.0,Pregrado,BI_Analytics,22230.0,Guadalajara
+PER-90078,32.0,Valencia,España,swift,.net,none,3.0,Técnico,Data_Science,38380.0,Valencia
+PER-90079,38.0,Arequipa,Perú,java|typescript,fastapi|flask,cisco ccna,3.0,Posgrado,Cloud,12363.0,Arequipa
+PER-90080,33.0,Concepción,Chile,swift,.net|laravel,none,0.0,Técnico,Frontend,36452.0,Concepcion
+PER-90081,22.0,Cusco,Perú,go|scala,vue,cisco ccna|gcp ace,1.0,Autodidacta,Ciberseguridad,30211.0,Cusco
+PER-90082,21.0,Córdoba,Argentina,javascript|kotlin,django,azure fundamentals,2.0,Tecnólogo,Cloud,14305.0,Cordoba
+PER-90083,18.0,Austin,Estados Unidos,kotlin|php,laravel,cisco ccna,0.0,Autodidacta,BI_Analytics,99049.0,Austin
+PER-90084,22.0,Valparaíso,Chile,java|kotlin|scala,node.js,scrum master,2.0,Autodidacta,Frontend,19474.0,Valparaiso
+PER-90085,36.0,Barranquilla,Colombia,python,node.js,aws ccp|scrum master,0.0,Técnico,Data_Science,18963.0,Barranquilla
+PER-90086,25.0,Valparaíso,Chile,php|typescript,.net|spring,azure fundamentals,4.0,Pregrado,Backend,21477.0,Valparaiso
+PER-90087,23.0,Austin,Estados Unidos,kotlin|r,.net|spark,azure fundamentals|none,4.0,Pregrado,Cloud,91345.0,Austin
+PER-90088,30.0,Valparaíso,Chile,php,flask,azure fundamentals,6.0,Autodidacta,Cloud,33024.0,Valparaiso
+PER-90089,18.0,Santiago,Chile,r,.net,azure fundamentals|scrum master,0.0,Técnico,DevOps,27319.0,Santiago
+PER-90090,24.0,Lima,Perú,scala|typescript,spring,azure fundamentals|scrum master,3.0,Pregrado,Data_Science,19212.0,Lima
+PER-90091,31.0,,Argentina,go|javascript|swift,spark,scrum master,0.0,Autodidacta,Cloud,16194.0,
+PER-90092,36.0,Medellín,Colombia,javascript|swift,spring|vue,aws ccp,7.0,Tecnólogo,IA,9567.0,Medellin
+PER-90093,24.0,Sevilla,España,javascript|php|typescript,spark,cisco ccna|scrum master,0.0,Posgrado,Data_Science,49122.0,Sevilla
+PER-90094,39.0,,España,php|python|swift,angular|fastapi,cisco ccna,3.0,Posgrado,Frontend,24201.0,
+PER-90095,38.0,New York,Estados Unidos,java|swift,angular|laravel,azure fundamentals|cisco ccna,5.0,Pregrado,Frontend,58868.0,New York
+PER-90096,27.0,Cartagena,Colombia,javascript|swift,fastapi|vue,aws ccp,3.0,Posgrado,BI_Analytics,11641.0,Cartagena
+PER-90097,32.0,New York,Estados Unidos,scala,django,scrum master,0.0,Tecnólogo,Frontend,150743.0,New York
+PER-90098,28.0,New York,Estados Unidos,python,flask|react,scrum master,5.0,Posgrado,Frontend,119630.0,New York
+PER-90099,33.0,Guadalajara,México,scala,laravel,scrum master,3.0,Técnico,Backend,14274.0,Guadalajara
+PER-90100,31.0,Cartagena,Colombia,c#|typescript,spark|vue,azure fundamentals|none,1.0,Tecnólogo,DevOps,9006.0,Cartagena
+PER-90101,37.0,,Estados Unidos,php|swift,angular|spark,azure fundamentals,2.0,Técnico,DevOps,73388.0,
+PER-90102,29.0,Buenos Aires,Argentina,c#|go,flask|vue,cisco ccna,0.0,Técnico,DevOps,12630.0,Buenos Aires
+PER-90103,26.0,Buenos Aires,Argentina,kotlin|scala|typescript,vue,none,4.0,Técnico,IA,19060.0,Buenos Aires
+PER-90104,20.0,Córdoba,Argentina,go|r|typescript,node.js,cisco ccna,0.0,Tecnólogo,Data_Science,16123.0,Cordoba
+PER-90105,29.0,Barcelona,España,go,django|node.js,scrum master,6.0,Autodidacta,Backend,44892.0,Barcelona
+PER-90106,32.0,Valparaíso,Chile,go|java,django|fastapi,gcp ace,0.0,Tecnólogo,Ciberseguridad,22530.0,Valparaiso
+PER-90107,30.0,Puebla,México,java|typescript,vue,aws ccp,2.0,Pregrado,IA,14065.0,Puebla
+PER-90108,28.0,Arequipa,Perú,java|python,flask|vue,aws ccp|none,2.0,Pregrado,BI_Analytics,20841.0,Arequipa
+PER-90109,28.0,Seattle,Estados Unidos,php,angular,scrum master,2.0,Pregrado,Frontend,71314.0,Seattle
+PER-90110,31.0,Córdoba,Argentina,kotlin|php,spring,scrum master,6.0,Técnico,Ciberseguridad,17615.0,Cordoba
+PER-90111,39.0,Barranquilla,Colombia,java|r,laravel|node.js,cisco ccna,2.0,Tecnólogo,Cloud,10326.0,Barranquilla
+PER-90112,26.0,Guadalajara,México,java|javascript,laravel,gcp ace,0.0,Técnico,BI_Analytics,21258.0,Guadalajara
+PER-90113,20.0,Santiago,Chile,kotlin|swift,angular|laravel,azure fundamentals|cisco ccna,0.0,Técnico,IA,17091.0,Santiago
+PER-90114,24.0,Seattle,Estados Unidos,kotlin|r,vue,aws ccp,4.0,Posgrado,Ciberseguridad,78479.0,Seattle
+PER-90115,31.0,Concepción,Chile,java|r,django|spring,aws ccp|gcp ace,2.0,Tecnólogo,DevOps,21469.0,Concepcion
+PER-90116,33.0,Cusco,Perú,kotlin|typescript,spark,aws ccp|azure fundamentals,1.0,Técnico,IA,19605.0,Cusco
+PER-90117,32.0,Cali,Colombia,javascript,django,gcp ace|none,3.0,Técnico,Frontend,14384.0,Cali
+PER-90118,18.0,New York,Estados Unidos,c#|php,django|spark,azure fundamentals|scrum master,0.0,Autodidacta,BI_Analytics,81367.0,New York
+PER-90119,31.0,Austin,Estados Unidos,php|scala|typescript,fastapi|flask,gcp ace,4.0,Posgrado,Cloud,72865.0,Austin
+PER-90120,29.0,Buenos Aires,Argentina,go|javascript|swift,node.js,cisco ccna,1.0,Pregrado,BI_Analytics,37479.0,Buenos Aires
+PER-90121,36.0,Buenos Aires,Argentina,go|php|swift,.net|spark,azure fundamentals,3.0,Tecnólogo,Cloud,16665.0,Buenos Aires
+PER-90122,28.0,Barranquilla,Colombia,c#|python,angular|django,azure fundamentals,3.0,Posgrado,Cloud,9197.0,Barranquilla
+PER-90123,26.0,Barranquilla,Colombia,java|kotlin,.net,aws ccp|none,5.0,Pregrado,Backend,14101.0,Barranquilla
+PER-90124,29.0,Lima,Perú,c#|javascript|swift,django,azure fundamentals|gcp ace,1.0,Autodidacta,Ciberseguridad,23379.0,Lima
+PER-90125,26.0,Cusco,Perú,c#|java|python,react,aws ccp,4.0,Tecnólogo,Cloud,25598.0,Cusco
+PER-90126,29.0,,Colombia,php|r,fastapi,scrum master,2.0,Autodidacta,Frontend,17420.0,
+PER-90127,18.0,Medellín,Colombia,c#|r,angular|fastapi,azure fundamentals,0.0,Autodidacta,Backend,21857.0,Medellin
+PER-90128,36.0,Miami,Estados Unidos,go,.net|spark,cisco ccna|none,3.0,Autodidacta,BI_Analytics,102220.0,Miami
+PER-90129,31.0,Santiago,Chile,javascript|php,node.js|spring,aws ccp,0.0,Posgrado,DevOps,25427.0,Santiago
+PER-90130,22.0,San Francisco,Estados Unidos,go|java,flask,aws ccp|none,4.0,Técnico,Backend,148474.0,San Francisco
+PER-90131,28.0,Cali,Colombia,javascript,django,cisco ccna|gcp ace,1.0,Técnico,IA,15500.0,Cali
+PER-90132,27.0,Valparaíso,Chile,c#|typescript,node.js,aws ccp,4.0,Posgrado,Backend,24483.0,Valparaiso
+PER-90133,31.0,Guadalajara,México,kotlin|typescript,flask,cisco ccna|scrum master,7.0,Pregrado,Frontend,19902.0,Guadalajara
+PER-90134,18.0,,Estados Unidos,c#|java,flask,scrum master,0.0,Tecnólogo,DevOps,93879.0,
+PER-90135,18.0,Buenos Aires,Argentina,python|swift,django|vue,aws ccp,0.0,Tecnólogo,BI_Analytics,15419.0,Buenos Aires
+PER-90136,27.0,Madrid,España,swift,django|spring,,1.0,Posgrado,DevOps,40788.0,Madrid
+PER-90137,26.0,Concepción,Chile,javascript|kotlin|typescript,fastapi|spring,,0.0,Autodidacta,Frontend,37532.0,Concepcion
+PER-90138,32.0,Cusco,Perú,scala|typescript,angular,aws ccp,5.0,Pregrado,Ciberseguridad,13954.0,Cusco
+PER-90139,31.0,Cdmx,México,kotlin,spring,scrum master,3.0,Pregrado,Data_Science,20418.0,Cdmx
+PER-90140,31.0,Monterrey,México,go|java|r,flask|spark,cisco ccna,1.0,Técnico,Data_Science,18427.0,Monterrey
+PER-90141,24.0,Puebla,México,c#|swift,node.js,cisco ccna,4.0,Autodidacta,IA,27730.0,Puebla
+PER-90142,27.0,Barranquilla,Colombia,go|scala,flask,aws ccp|cisco ccna,5.0,Posgrado,DevOps,11286.0,Barranquilla
+PER-90143,19.0,Bucaramanga,Colombia,go|scala,.net,aws ccp|cisco ccna,1.0,Autodidacta,Ciberseguridad,17300.0,Bucaramanga
+PER-90144,20.0,Cdmx,México,kotlin|r,.net|laravel,cisco ccna,2.0,Autodidacta,DevOps,27468.0,Cdmx
+PER-90145,33.0,Valparaíso,Chile,c#|javascript,laravel|vue,cisco ccna,0.0,Autodidacta,Ciberseguridad,29004.0,Valparaiso
+PER-90146,21.0,Monterrey,México,r|scala,django,cisco ccna|gcp ace,1.0,Autodidacta,Data_Science,27345.0,Monterrey
+PER-90147,18.0,Puebla,México,scala|typescript,.net,cisco ccna,0.0,Posgrado,DevOps,18956.0,Puebla
+PER-90148,31.0,Córdoba,Argentina,javascript|kotlin|typescript,vue,aws ccp,2.0,Autodidacta,Data_Science,12332.0,Cordoba
+PER-90149,33.0,Valparaíso,Chile,scala,.net|spark,aws ccp|scrum master,0.0,Tecnólogo,BI_Analytics,35995.0,Valparaiso
+PER-90150,28.0,Sevilla,España,php,.net,,4.0,Pregrado,BI_Analytics,58778.0,Sevilla
+PER-90151,23.0,Córdoba,Argentina,python|typescript,node.js,azure fundamentals|cisco ccna,5.0,Técnico,Backend,26271.0,Cordoba
+PER-90152,25.0,San Francisco,Estados Unidos,php|r,react,,3.0,Pregrado,Backend,80192.0,San Francisco
+PER-90153,34.0,Austin,Estados Unidos,php|scala,.net|django,gcp ace,3.0,Tecnólogo,DevOps,118413.0,Austin
+PER-90154,30.0,,Chile,javascript|python,.net|node.js,azure fundamentals,0.0,Posgrado,BI_Analytics,44920.0,
+PER-90155,18.0,Miami,Estados Unidos,php,spark,aws ccp|gcp ace,0.0,Tecnólogo,BI_Analytics,82173.0,Miami
+PER-90156,40.0,Concepción,Chile,php|scala,laravel|node.js,azure fundamentals|scrum master,0.0,Posgrado,Backend,38714.0,Concepcion
+PER-90157,29.0,Seattle,Estados Unidos,c#,vue,aws ccp|none,4.0,Tecnólogo,Data_Science,104399.0,Seattle
+PER-90158,25.0,Monterrey,México,go|java|php,.net|vue,aws ccp|none,0.0,Posgrado,BI_Analytics,16292.0,Monterrey
+PER-90159,29.0,Santiago,Chile,typescript,django,aws ccp|gcp ace,5.0,Técnico,Frontend,38940.0,Santiago
+PER-90160,33.0,Sevilla,España,javascript|typescript,django|node.js,aws ccp|none,0.0,Tecnólogo,Frontend,27144.0,Sevilla
+PER-90161,32.0,Miami,Estados Unidos,java|python|swift,angular|vue,gcp ace,5.0,Pregrado,Frontend,83258.0,Miami
+PER-90162,35.0,Valencia,España,java|swift,django|react,none,0.0,Posgrado,Data_Science,23743.0,Valencia
+PER-90163,28.0,Lima,Perú,php|scala,angular|django,,3.0,Técnico,Ciberseguridad,15538.0,Lima
+PER-90164,19.0,Lima,Perú,c#|go|swift,laravel|spring,aws ccp,1.0,Posgrado,Backend,19357.0,Lima
+PER-90165,25.0,Cartagena,Colombia,c#|go,spring,aws ccp|azure fundamentals,3.0,Pregrado,Ciberseguridad,12747.0,Cartagena
+PER-90166,27.0,Cusco,Perú,c#,spring,aws ccp,3.0,Técnico,Backend,17785.0,Cusco
+PER-90167,26.0,Córdoba,Argentina,swift,fastapi,scrum master,0.0,Autodidacta,IA,15984.0,Cordoba
+PER-90168,31.0,Buenos Aires,Argentina,php|python|r,react,aws ccp,4.0,Posgrado,Ciberseguridad,28791.0,Buenos Aires
+PER-90169,36.0,Barranquilla,Colombia,php,spring,cisco ccna,2.0,Posgrado,Frontend,10211.0,Barranquilla
+PER-90170,27.0,Madrid,España,r|scala,fastapi|node.js,scrum master,1.0,Técnico,Data_Science,32675.0,Madrid
+PER-90171,29.0,Barranquilla,Colombia,go,.net|angular,azure fundamentals,0.0,Pregrado,Cloud,12279.0,Barranquilla
+PER-90172,19.0,Lima,Perú,c#|typescript,flask|react,gcp ace,1.0,Posgrado,DevOps,14085.0,Lima
+PER-90173,24.0,Rosario,Argentina,java|r,node.js|vue,gcp ace|none,3.0,Posgrado,IA,18908.0,Rosario
+PER-90174,26.0,Concepción,Chile,php,angular,aws ccp|azure fundamentals,1.0,Pregrado,BI_Analytics,18490.0,Concepcion
+PER-90175,30.0,Rosario,Argentina,kotlin|r,flask,none|scrum master,0.0,Tecnólogo,Ciberseguridad,26424.0,Rosario
+PER-90176,33.0,Miami,Estados Unidos,go|kotlin|typescript,.net,scrum master,3.0,Pregrado,DevOps,120398.0,Miami
+PER-90177,31.0,Guadalajara,México,go|swift,laravel,gcp ace,5.0,Tecnólogo,Cloud,11942.0,Guadalajara
+PER-90178,24.0,Buenos Aires,Argentina,go,.net,gcp ace|none,0.0,Tecnólogo,Data_Science,15878.0,Buenos Aires
+PER-90179,25.0,Arequipa,Perú,python,fastapi|node.js,,3.0,Pregrado,Cloud,11804.0,Arequipa
+PER-90180,28.0,Seattle,Estados Unidos,python,fastapi|flask,azure fundamentals,0.0,Posgrado,Ciberseguridad,74445.0,Seattle
+PER-90181,21.0,Puebla,México,c#|kotlin,flask,gcp ace,3.0,Técnico,DevOps,17696.0,Puebla
+PER-90182,26.0,Valparaíso,Chile,typescript,spark,,4.0,Técnico,Ciberseguridad,24446.0,Valparaiso
+PER-90183,24.0,Cusco,Perú,go|php,angular,cisco ccna,3.0,Autodidacta,Backend,15109.0,Cusco
+PER-90184,28.0,Miami,Estados Unidos,c#|java|r,fastapi|spring,aws ccp|cisco ccna,1.0,Autodidacta,Frontend,105807.0,Miami
+PER-90185,33.0,Sevilla,España,go|r|typescript,.net,gcp ace,5.0,Técnico,BI_Analytics,43913.0,Sevilla
+PER-90186,31.0,Santiago,Chile,go|python|swift,angular|laravel,cisco ccna|none,2.0,Pregrado,Cloud,24877.0,Santiago
+PER-90187,41.0,San Francisco,Estados Unidos,c#|typescript,angular|django,,3.0,Tecnólogo,Backend,99744.0,San Francisco
+PER-90188,27.0,Valencia,España,scala|typescript,django|fastapi,aws ccp|none,3.0,Autodidacta,Backend,48110.0,Valencia
+PER-90189,29.0,Sevilla,España,c#|java,django|spark,azure fundamentals|gcp ace,4.0,Autodidacta,Frontend,56591.0,Sevilla
+PER-90190,28.0,Bogotá,Colombia,go,.net|node.js,scrum master,1.0,Autodidacta,IA,16866.0,Bogota
+PER-90191,35.0,Cdmx,México,php|scala|swift,django|node.js,azure fundamentals|cisco ccna,1.0,Posgrado,DevOps,23678.0,Cdmx
+PER-90192,18.0,San Francisco,Estados Unidos,php,django,azure fundamentals,0.0,Tecnólogo,Data_Science,112335.0,San Francisco
+PER-90193,27.0,Rosario,Argentina,kotlin|php|r,django|node.js,aws ccp|azure fundamentals,0.0,Posgrado,BI_Analytics,20720.0,Rosario
+PER-90194,18.0,Valparaíso,Chile,go|javascript|php,flask|node.js,aws ccp|none,0.0,Autodidacta,Frontend,16678.0,Valparaiso
+PER-90195,25.0,Cusco,Perú,c#|swift,fastapi,azure fundamentals|cisco ccna,5.0,Posgrado,Backend,28944.0,Cusco
+PER-90196,39.0,Cali,Colombia,java|python,flask,cisco ccna,3.0,Pregrado,DevOps,9726.0,Cali
+PER-90197,24.0,Concepción,Chile,go|swift,django|spark,,4.0,Autodidacta,Cloud,27199.0,Concepcion
+PER-90198,36.0,Medellín,Colombia,c#|scala|swift,flask,azure fundamentals,4.0,Tecnólogo,IA,7691.0,Medellin
+PER-90199,29.0,Concepción,Chile,java|kotlin,node.js|react,azure fundamentals,1.0,Pregrado,Frontend,25918.0,Concepcion
+PER-90200,23.0,Barcelona,España,c#|kotlin|typescript,fastapi|react,gcp ace,3.0,Pregrado,DevOps,68551.0,Barcelona
+PER-90201,39.0,Puebla,México,javascript|typescript,spark,none|scrum master,3.0,Pregrado,IA,15935.0,Puebla
+PER-90202,33.0,New York,Estados Unidos,java|r,node.js|spring,,3.0,Autodidacta,Backend,70827.0,New York
+PER-90203,29.0,,España,javascript|kotlin|typescript,spark|spring,cisco ccna,4.0,Pregrado,Cloud,59073.0,
+PER-90204,27.0,Santiago,Chile,javascript|python|swift,spark,aws ccp|gcp ace,3.0,Autodidacta,Ciberseguridad,22788.0,Santiago
+PER-90205,23.0,Barcelona,España,c#|kotlin,react|spark,aws ccp,1.0,Tecnólogo,DevOps,44896.0,Barcelona
+PER-90206,25.0,Sevilla,España,kotlin,react|spring,gcp ace|scrum master,4.0,Tecnólogo,BI_Analytics,28180.0,Sevilla
+PER-90207,26.0,Barcelona,España,java|scala,.net|spring,aws ccp|gcp ace,4.0,Técnico,Frontend,26254.0,Barcelona
+PER-90208,39.0,Valencia,España,c#|typescript,.net|spark,gcp ace,2.0,Autodidacta,IA,39317.0,Valencia
+PER-90209,26.0,New York,Estados Unidos,c#|kotlin,angular,aws ccp|cisco ccna,0.0,Tecnólogo,Frontend,60611.0,New York
+PER-90210,31.0,,Argentina,go|java|swift,fastapi,aws ccp|scrum master,4.0,Posgrado,Data_Science,15368.0,
+PER-90211,23.0,Córdoba,Argentina,kotlin|scala,.net|react,cisco ccna,3.0,Pregrado,Data_Science,21234.0,Cordoba
+PER-90212,29.0,Valencia,España,javascript|scala,node.js,gcp ace,1.0,Autodidacta,Backend,57709.0,Valencia
+PER-90213,22.0,Puebla,México,java,node.js,aws ccp|azure fundamentals,1.0,Pregrado,Frontend,15986.0,Puebla
+PER-90214,32.0,Barcelona,España,php|typescript,fastapi,aws ccp|azure fundamentals,3.0,Posgrado,Ciberseguridad,59253.0,Barcelona
+PER-90215,22.0,Cusco,Perú,go|python|scala,.net|fastapi,scrum master,4.0,Técnico,Data_Science,13688.0,Cusco
+PER-90216,24.0,Medellín,Colombia,r,flask|node.js,aws ccp|none,1.0,Pregrado,Frontend,13067.0,Medellin
+PER-90217,25.0,Córdoba,Argentina,kotlin,node.js|react,scrum master,0.0,Pregrado,Data_Science,16054.0,Cordoba
+PER-90218,28.0,Buenos Aires,Argentina,php|python,angular|node.js,aws ccp,2.0,Técnico,Data_Science,20748.0,Buenos Aires
+PER-90219,26.0,Concepción,Chile,java|python|r,django|spring,azure fundamentals|none,0.0,Pregrado,Ciberseguridad,31625.0,Concepcion
+PER-90220,28.0,New York,Estados Unidos,go|r,angular|django,azure fundamentals|gcp ace,3.0,Posgrado,IA,120713.0,New York
+PER-90221,31.0,Bogotá,Colombia,kotlin,react|vue,gcp ace|scrum master,0.0,Técnico,Cloud,10404.0,Bogota
+PER-90222,36.0,Santiago,Chile,c#|go,spark,aws ccp|none,1.0,Tecnólogo,Cloud,32941.0,Santiago
+PER-90223,23.0,Puebla,México,kotlin|swift,vue,cisco ccna,2.0,Tecnólogo,BI_Analytics,17917.0,Puebla
+PER-90224,31.0,Miami,Estados Unidos,c#|javascript,spark,gcp ace,4.0,Tecnólogo,Data_Science,70943.0,Miami
+PER-90225,30.0,Cdmx,México,c#|r|scala,angular,scrum master,4.0,Posgrado,IA,19639.0,Cdmx
+PER-90226,18.0,Madrid,España,c#|php,fastapi|react,scrum master,0.0,Posgrado,DevOps,17824.0,Madrid
+PER-90227,42.0,Cdmx,México,java|php,spark,aws ccp|cisco ccna,3.0,Autodidacta,BI_Analytics,26987.0,Cdmx
+PER-90228,34.0,Bogotá,Colombia,kotlin|typescript,angular,aws ccp|scrum master,5.0,Pregrado,Data_Science,11565.0,Bogota
+PER-90229,25.0,Cusco,Perú,scala,angular|spark,scrum master,5.0,Autodidacta,IA,14225.0,Cusco
+PER-90230,26.0,Valencia,España,javascript|kotlin,django|node.js,,3.0,Tecnólogo,IA,38342.0,Valencia
+PER-90231,29.0,Cartagena,Colombia,c#|php|typescript,spark|spring,azure fundamentals,3.0,Pregrado,Backend,16494.0,Cartagena
+PER-90232,29.0,San Francisco,Estados Unidos,c#|r|scala,angular|fastapi,aws ccp|cisco ccna,0.0,Posgrado,Cloud,89461.0,San Francisco
+PER-90233,23.0,,España,php|r,fastapi|laravel,azure fundamentals|gcp ace,0.0,Autodidacta,Backend,40856.0,
+PER-90234,37.0,Valparaíso,Chile,c#|go|r,flask,aws ccp|azure fundamentals,4.0,Técnico,Ciberseguridad,30026.0,Valparaiso
+PER-90235,27.0,Lima,Perú,go|python,spark|spring,aws ccp|none,8.0,Técnico,IA,20614.0,Lima
+PER-90236,27.0,San Francisco,Estados Unidos,kotlin|typescript,angular,aws ccp,4.0,Autodidacta,BI_Analytics,64561.0,San Francisco
+PER-90237,20.0,Bucaramanga,Colombia,php|swift,laravel|spark,gcp ace|none,0.0,Posgrado,Data_Science,22117.0,Bucaramanga
+PER-90238,28.0,Barcelona,España,c#,django|laravel,cisco ccna,6.0,Tecnólogo,Data_Science,36576.0,Barcelona
+PER-90239,32.0,Bogotá,Colombia,c#|kotlin|php,fastapi|flask,azure fundamentals,3.0,Tecnólogo,Backend,18957.0,Bogota
+PER-90240,30.0,Arequipa,Perú,kotlin|typescript,django|flask,azure fundamentals,0.0,Pregrado,Backend,29201.0,Arequipa
+PER-90241,30.0,Seattle,Estados Unidos,c#,laravel|spark,gcp ace,5.0,Posgrado,Cloud,123828.0,Seattle
+PER-90242,22.0,Guadalajara,México,java|python|scala,laravel|node.js,none|scrum master,2.0,Técnico,DevOps,16626.0,Guadalajara
+PER-90243,37.0,Lima,Perú,java|typescript,django,gcp ace,0.0,Pregrado,Backend,16176.0,Lima
+PER-90244,29.0,Valencia,España,r|typescript,django,cisco ccna,2.0,Autodidacta,Frontend,26973.0,Valencia
+PER-90245,30.0,Rosario,Argentina,c#|java,.net|vue,cisco ccna,5.0,Autodidacta,Data_Science,19690.0,Rosario
+PER-90246,34.0,Buenos Aires,Argentina,java|python,.net|spring,azure fundamentals,0.0,Autodidacta,Cloud,24323.0,Buenos Aires
+PER-90247,32.0,Arequipa,Perú,go|php,angular,aws ccp|cisco ccna,2.0,Tecnólogo,Ciberseguridad,9668.0,Arequipa
+PER-90248,37.0,Rosario,Argentina,c#,fastapi|laravel,aws ccp,0.0,Tecnólogo,BI_Analytics,23137.0,Rosario
+PER-90249,25.0,Rosario,Argentina,kotlin|php,django|spring,scrum master,1.0,Pregrado,IA,14518.0,Rosario
+PER-90250,24.0,Miami,Estados Unidos,c#,laravel|react,aws ccp,3.0,Tecnólogo,IA,72286.0,Miami
+PER-90251,31.0,Cali,Colombia,javascript|kotlin|swift,vue,gcp ace,3.0,Posgrado,BI_Analytics,11309.0,Cali
+PER-90252,40.0,Valparaíso,Chile,javascript|r,django|fastapi,aws ccp,1.0,Autodidacta,Data_Science,17505.0,Valparaiso
+PER-90253,35.0,,Chile,java|kotlin|php,laravel|node.js,aws ccp,3.0,Técnico,Backend,34751.0,
+PER-90254,31.0,Rosario,Argentina,c#|scala,spark|spring,gcp ace|none,2.0,Tecnólogo,BI_Analytics,27015.0,Rosario
+PER-90255,21.0,Miami,Estados Unidos,go,fastapi,cisco ccna|scrum master,2.0,Pregrado,Backend,82550.0,Miami
+PER-90256,18.0,Barranquilla,Colombia,php|typescript,angular|vue,gcp ace,0.0,Posgrado,Backend,17924.0,Barranquilla
+PER-90257,27.0,Guadalajara,México,scala|swift,angular|spring,aws ccp,5.0,Pregrado,Cloud,25674.0,Guadalajara
+PER-90258,25.0,Valparaíso,Chile,php,spring,scrum master,0.0,Tecnólogo,Cloud,34243.0,Valparaiso
+PER-90259,32.0,Arequipa,Perú,r|scala|swift,laravel|react,aws ccp|none,5.0,Pregrado,IA,15373.0,Arequipa
+PER-90260,31.0,Miami,Estados Unidos,java|php,django,cisco ccna,5.0,Posgrado,IA,112343.0,Miami
+PER-90261,27.0,Valparaíso,Chile,java|kotlin|php,vue,,1.0,Autodidacta,BI_Analytics,17145.0,Valparaiso
+PER-90262,23.0,Santiago,Chile,c#|typescript,react,azure fundamentals|gcp ace,0.0,Pregrado,Frontend,20470.0,Santiago
+PER-90263,26.0,Guadalajara,México,php|r,angular|laravel,aws ccp,5.0,Autodidacta,Cloud,23944.0,Guadalajara
+PER-90264,37.0,Puebla,México,c#|python,spring,cisco ccna,3.0,Tecnólogo,DevOps,17298.0,Puebla
+PER-90265,30.0,New York,Estados Unidos,c#|java|kotlin,react,aws ccp|none,5.0,Autodidacta,Cloud,110115.0,New York
+PER-90266,18.0,Valencia,España,c#|javascript|scala,spring,,0.0,Tecnólogo,Data_Science,31334.0,Valencia
+PER-90267,33.0,Seattle,Estados Unidos,javascript|kotlin,spring,,2.0,Técnico,IA,114784.0,Seattle
+PER-90268,41.0,Sevilla,España,php|r,.net|laravel,aws ccp|gcp ace,2.0,Pregrado,IA,29069.0,Sevilla
+PER-90269,26.0,,Estados Unidos,kotlin|php,django,cisco ccna|none,5.0,Tecnólogo,Cloud,163417.0,
+PER-90270,27.0,Lima,Perú,php|swift,spring,azure fundamentals,5.0,Autodidacta,Frontend,10753.0,Lima
+PER-90271,18.0,Concepción,Chile,kotlin,vue,scrum master,0.0,Pregrado,Data_Science,19023.0,Concepcion
+PER-90272,29.0,Monterrey,México,c#|javascript,flask|spark,aws ccp|cisco ccna,4.0,Pregrado,IA,17909.0,Monterrey
+PER-90273,36.0,Monterrey,México,r|typescript,.net|spring,scrum master,1.0,Tecnólogo,BI_Analytics,22046.0,Monterrey
+PER-90274,32.0,Bucaramanga,Colombia,c#|scala,angular,,0.0,Posgrado,Ciberseguridad,17716.0,Bucaramanga
+PER-90275,32.0,New York,Estados Unidos,javascript,vue,aws ccp|gcp ace,3.0,Pregrado,Backend,81777.0,New York
+PER-90276,33.0,Puebla,México,r|typescript,angular|laravel,cisco ccna,3.0,Autodidacta,Cloud,20832.0,Puebla
+PER-90277,26.0,Sevilla,España,c#|r,.net|laravel,azure fundamentals|scrum master,5.0,Autodidacta,Ciberseguridad,31844.0,Sevilla
+PER-90278,26.0,Puebla,México,go|javascript|r,django,azure fundamentals,3.0,Pregrado,Backend,21086.0,Puebla
+PER-90279,31.0,Rosario,Argentina,java|r,fastapi,cisco ccna|none,2.0,Autodidacta,DevOps,30990.0,Rosario
+PER-90280,18.0,Medellín,Colombia,java|typescript,.net|react,cisco ccna,0.0,Pregrado,Cloud,8262.0,Medellin
+PER-90281,29.0,Guadalajara,México,php|python,angular|node.js,aws ccp|none,2.0,Autodidacta,BI_Analytics,27796.0,Guadalajara
+PER-90282,30.0,Rosario,Argentina,go|python,spark,cisco ccna,3.0,Tecnólogo,BI_Analytics,17333.0,Rosario
+PER-90283,29.0,,Chile,r|swift,node.js,scrum master,4.0,Pregrado,BI_Analytics,35554.0,
+PER-90284,27.0,Cartagena,Colombia,javascript|kotlin|python,react,azure fundamentals,6.0,Posgrado,IA,12688.0,Cartagena
+PER-90285,28.0,Puebla,México,c#|php|swift,node.js|spring,,2.0,Autodidacta,Cloud,27568.0,Puebla
+PER-90286,38.0,Barcelona,España,php|python|typescript,.net,,6.0,Pregrado,IA,56527.0,Barcelona
+PER-90287,27.0,Bogotá,Colombia,java,fastapi,aws ccp|azure fundamentals,0.0,Pregrado,Cloud,22125.0,Bogota
+PER-90288,39.0,Cusco,Perú,php|typescript,react,scrum master,1.0,Autodidacta,Cloud,13838.0,Cusco
+PER-90289,37.0,Austin,Estados Unidos,kotlin|scala|typescript,laravel|node.js,scrum master,4.0,Técnico,DevOps,97586.0,Austin
+PER-90290,38.0,Miami,Estados Unidos,kotlin,node.js|spring,gcp ace,1.0,Posgrado,Cloud,82604.0,Miami
+PER-90291,31.0,Cartagena,Colombia,kotlin|php|r,laravel,,5.0,Pregrado,Data_Science,14775.0,Cartagena
+PER-90292,21.0,Buenos Aires,Argentina,c#|javascript|python,node.js|spark,cisco ccna,3.0,Autodidacta,Ciberseguridad,27927.0,Buenos Aires
+PER-90293,26.0,Cdmx,México,typescript,flask|laravel,azure fundamentals,3.0,Posgrado,Cloud,17838.0,Cdmx
+PER-90294,32.0,Santiago,Chile,javascript|typescript,fastapi|flask,scrum master,4.0,Pregrado,Backend,21784.0,Santiago
+PER-90295,32.0,Miami,Estados Unidos,go|swift,flask,gcp ace,2.0,Autodidacta,Backend,136466.0,Miami
+PER-90296,23.0,Lima,Perú,r|swift,django|laravel,gcp ace,2.0,Pregrado,Frontend,11593.0,Lima
+PER-90297,26.0,Cdmx,México,javascript|r|typescript,fastapi|vue,aws ccp,1.0,Tecnólogo,DevOps,16255.0,Cdmx
+PER-90298,35.0,Barranquilla,Colombia,go|python|scala,.net,aws ccp,2.0,Tecnólogo,DevOps,8219.0,Barranquilla
+PER-90299,30.0,Santiago,Chile,go|php,laravel|node.js,aws ccp|none,4.0,Técnico,Cloud,32547.0,Santiago
+PER-90300,18.0,Austin,Estados Unidos,c#|kotlin|swift,node.js,scrum master,0.0,Técnico,Frontend,107652.0,Austin
+PER-90301,29.0,Rosario,Argentina,java|php|typescript,react,azure fundamentals|scrum master,4.0,Pregrado,Data_Science,16017.0,Rosario
+PER-90302,25.0,Puebla,México,java|javascript|typescript,fastapi|react,azure fundamentals,3.0,Posgrado,Frontend,27865.0,Puebla
+PER-90303,37.0,Arequipa,Perú,c#,laravel|spark,aws ccp,7.0,Técnico,DevOps,11790.0,Arequipa
+PER-90304,38.0,Valparaiso,Chile,python,spring|vue,gcp ace,6.0,Posgrado,Data_Science,24383.0,Valparaiso
+PER-90305,24.0,Santiago,Chile,kotlin,.net,aws ccp|gcp ace,2.0,Posgrado,Ciberseguridad,33750.0,Santiago
+PER-90306,29.0,,Colombia,php|scala,.net|laravel,cisco ccna,0.0,Posgrado,IA,16350.0,
+PER-90307,20.0,Concepción,Chile,java|javascript,angular|fastapi,aws ccp|cisco ccna,2.0,Pregrado,Cloud,21865.0,Concepcion
+PER-90308,28.0,Austin,Estados Unidos,scala|swift,.net|django,azure fundamentals|gcp ace,1.0,Autodidacta,DevOps,86407.0,Austin
+PER-90309,26.0,,España,scala|typescript,spark,aws ccp|cisco ccna,3.0,Posgrado,Ciberseguridad,30946.0,
+PER-90310,36.0,Guadalajara,México,c#|kotlin,vue,aws ccp,5.0,Técnico,DevOps,31274.0,Guadalajara
+PER-90311,37.0,Austin,Estados Unidos,go|python,fastapi,gcp ace,5.0,Técnico,Ciberseguridad,80881.0,Austin
+PER-90312,27.0,,Colombia,go|r|typescript,django|react,aws ccp,1.0,Técnico,BI_Analytics,15568.0,
+PER-90313,27.0,,Perú,java|kotlin|swift,laravel|vue,azure fundamentals,5.0,Tecnólogo,Frontend,13769.0,
+PER-90314,30.0,Cartagena,Colombia,javascript|python,flask|react,gcp ace|none,4.0,Pregrado,Ciberseguridad,11708.0,Cartagena
+PER-90315,31.0,Barcelona,España,java|javascript|typescript,vue,aws ccp|none,2.0,Tecnólogo,BI_Analytics,41985.0,Barcelona
+PER-90316,28.0,Medellín,Colombia,kotlin|php|typescript,node.js|spring,gcp ace|scrum master,4.0,Pregrado,Frontend,10343.0,Medellin
+PER-90317,31.0,Cartagena,Colombia,java|typescript,laravel,aws ccp|gcp ace,1.0,Posgrado,Backend,9057.0,Cartagena
+PER-90318,42.0,Valencia,España,php|scala|typescript,fastapi|vue,,0.0,Posgrado,IA,42226.0,Valencia
+PER-90319,23.0,,Perú,php|scala,fastapi,gcp ace,4.0,Autodidacta,Ciberseguridad,18026.0,
+PER-90320,34.0,Valencia,España,scala|swift,django|laravel,gcp ace|scrum master,1.0,Autodidacta,Ciberseguridad,61204.0,Valencia
+PER-90321,27.0,Barranquilla,Colombia,go,.net|node.js,gcp ace,4.0,Pregrado,Backend,17770.0,Barranquilla
+PER-90322,28.0,Barcelona,España,r,spark|vue,scrum master,0.0,Pregrado,DevOps,40149.0,Barcelona
+PER-90323,34.0,Rosario,Argentina,javascript|python,react,aws ccp|gcp ace,0.0,Autodidacta,DevOps,17703.0,Rosario
+PER-90324,39.0,Cusco,Perú,go|scala,laravel|vue,gcp ace,3.0,Tecnólogo,Ciberseguridad,14334.0,Cusco
+PER-90325,33.0,Concepción,Chile,php|python,django,none|scrum master,4.0,Pregrado,DevOps,22409.0,Concepcion
+PER-90326,26.0,Cali,Colombia,java|r,.net|fastapi,,3.0,Autodidacta,Ciberseguridad,20918.0,Cali
+PER-90327,26.0,Seattle,Estados Unidos,kotlin,django|fastapi,azure fundamentals,1.0,Técnico,Backend,79527.0,Seattle
+PER-90328,33.0,Madrid,España,javascript,flask,aws ccp|none,3.0,Tecnólogo,Backend,36968.0,Madrid
+PER-90329,31.0,Medellín,Colombia,c#|r,django,aws ccp|gcp ace,5.0,Técnico,Cloud,9099.0,Medellin
+PER-90330,27.0,Cdmx,México,go|kotlin|python,fastapi,cisco ccna|none,1.0,Técnico,Backend,9617.0,Cdmx
+PER-90331,30.0,Madrid,España,kotlin|python,django,cisco ccna,2.0,Técnico,DevOps,37471.0,Madrid
+PER-90332,22.0,Barcelona,España,typescript,django,azure fundamentals|cisco ccna,4.0,Autodidacta,DevOps,32618.0,Barcelona
+PER-90333,30.0,Cartagena,Colombia,javascript|scala,laravel|vue,cisco ccna,4.0,Tecnólogo,Frontend,10801.0,Cartagena
+PER-90334,31.0,Cusco,Perú,go|javascript,django,azure fundamentals|cisco ccna,6.0,Tecnólogo,IA,13842.0,Cusco
+PER-90335,36.0,Madrid,España,go|javascript|typescript,django,aws ccp,2.0,Tecnólogo,Ciberseguridad,74863.0,Madrid
+PER-90336,28.0,,Argentina,go|javascript|php,.net|react,,2.0,Pregrado,Data_Science,36344.0,
+PER-90337,18.0,Santiago,Chile,java|kotlin,django|node.js,azure fundamentals|cisco ccna,0.0,Pregrado,DevOps,21335.0,Santiago
+PER-90338,28.0,Santiago,Chile,typescript,flask|node.js,cisco ccna|scrum master,0.0,Pregrado,Backend,18636.0,Santiago
+PER-90339,26.0,Buenos Aires,Argentina,swift,node.js,none,2.0,Autodidacta,Frontend,24860.0,Buenos Aires
+PER-90340,30.0,Cdmx,México,c#|go|java,.net|angular,,6.0,Posgrado,Frontend,25815.0,Cdmx
+PER-90341,29.0,Arequipa,Perú,c#|javascript,django,cisco ccna,3.0,Posgrado,Ciberseguridad,18231.0,Arequipa
+PER-90342,27.0,Cusco,Perú,typescript,fastapi,aws ccp|gcp ace,5.0,Tecnólogo,IA,13773.0,Cusco
+PER-90343,38.0,Lima,Perú,kotlin|php,react,,3.0,Pregrado,Ciberseguridad,26476.0,Lima
+PER-90344,21.0,Bucaramanga,Colombia,kotlin|swift,node.js,aws ccp,1.0,Tecnólogo,IA,13318.0,Bucaramanga
+PER-90345,44.0,,Chile,c#|kotlin|php,angular|flask,scrum master,5.0,Posgrado,Backend,27051.0,
+PER-90346,31.0,Monterrey,México,go|javascript|php,fastapi|spark,azure fundamentals,3.0,Técnico,IA,32209.0,Monterrey
+PER-90347,31.0,Cusco,Perú,swift,django|spark,scrum master,0.0,Posgrado,IA,18115.0,Cusco
+PER-90348,34.0,Rosario,Argentina,python|scala|typescript,django,azure fundamentals|cisco ccna,4.0,Tecnólogo,Backend,18680.0,Rosario
+PER-90349,39.0,San Francisco,Estados Unidos,scala,vue,cisco ccna,5.0,Posgrado,Data_Science,78471.0,San Francisco
+PER-90350,30.0,Cartagena,Colombia,c#|r|scala,fastapi|laravel,azure fundamentals|none,4.0,Tecnólogo,Cloud,19532.0,Cartagena
+PER-90351,22.0,Miami,Estados Unidos,c#|javascript|php,angular,azure fundamentals,0.0,Tecnólogo,Backend,84831.0,Miami
+PER-90352,29.0,Lima,Perú,javascript|kotlin|swift,fastapi|react,scrum master,7.0,Autodidacta,Data_Science,17783.0,Lima
+PER-90353,18.0,Cdmx,México,go|scala,vue,azure fundamentals|scrum master,0.0,Posgrado,IA,20116.0,Cdmx
+PER-90354,29.0,,España,python,django|react,gcp ace,3.0,Pregrado,Data_Science,34186.0,
+PER-90355,26.0,Valencia,España,python|r|swift,laravel|react,gcp ace|scrum master,4.0,Pregrado,IA,24908.0,Valencia
+PER-90356,31.0,Santiago,Chile,php,.net|node.js,gcp ace,2.0,Posgrado,DevOps,15501.0,Santiago
+PER-90357,24.0,Sevilla,España,python,django|laravel,gcp ace|none,2.0,Técnico,Cloud,40359.0,Sevilla
+PER-90358,22.0,San Francisco,Estados Unidos,php|scala,node.js|spring,gcp ace,4.0,Tecnólogo,Backend,73959.0,San Francisco
+PER-90359,24.0,Buenos Aires,Argentina,scala,django|react,azure fundamentals,3.0,Tecnólogo,Frontend,22361.0,Buenos Aires
+PER-90360,29.0,Córdoba,Argentina,java|scala,laravel|node.js,aws ccp|scrum master,4.0,Posgrado,Backend,32814.0,Cordoba
+PER-90361,27.0,Valencia,España,javascript|python,flask,azure fundamentals,3.0,Autodidacta,Cloud,41992.0,Valencia
+PER-90362,27.0,Concepción,Chile,c#|typescript,django,gcp ace,3.0,Técnico,Cloud,24245.0,Concepcion
+PER-90363,25.0,Cali,Colombia,go|python|typescript,fastapi|spring,cisco ccna,5.0,Pregrado,DevOps,11608.0,Cali
+PER-90364,34.0,Arequipa,Perú,javascript,fastapi|spark,cisco ccna|gcp ace,0.0,Pregrado,BI_Analytics,20905.0,Arequipa
+PER-90365,21.0,Arequipa,Perú,scala,spark|vue,cisco ccna,3.0,Tecnólogo,Frontend,29145.0,Arequipa
+PER-90366,34.0,Barcelona,España,java|kotlin|r,flask|react,,3.0,Autodidacta,DevOps,26172.0,Barcelona
+PER-90367,28.0,Arequipa,Perú,java|kotlin|python,flask,cisco ccna|gcp ace,2.0,Pregrado,BI_Analytics,31270.0,Arequipa
+PER-90368,35.0,,México,python|swift,vue,azure fundamentals,3.0,Tecnólogo,Frontend,28188.0,
+PER-90369,27.0,Austin,Estados Unidos,java|swift|typescript,fastapi|react,gcp ace|scrum master,5.0,Autodidacta,Cloud,66962.0,Austin
+PER-90370,30.0,Córdoba,Argentina,kotlin,django|flask,aws ccp|azure fundamentals,0.0,Tecnólogo,DevOps,38256.0,Cordoba
+PER-90371,29.0,Arequipa,Perú,scala,django|flask,azure fundamentals|scrum master,0.0,Tecnólogo,Frontend,20867.0,Arequipa
+PER-90372,28.0,Córdoba,Argentina,go,spark|vue,aws ccp,5.0,Técnico,Data_Science,34085.0,Cordoba
+PER-90373,32.0,,Estados Unidos,c#,laravel|spark,gcp ace,4.0,Pregrado,Data_Science,148747.0,
+PER-90374,26.0,Madrid,España,r|scala,laravel|spark,azure fundamentals,2.0,Pregrado,Frontend,34213.0,Madrid
+PER-90375,20.0,Austin,Estados Unidos,c#|r|swift,laravel,aws ccp,2.0,Pregrado,Data_Science,122935.0,Austin
+PER-90376,25.0,Arequipa,Perú,go|scala,django|spark,,0.0,Tecnólogo,BI_Analytics,22572.0,Arequipa
+PER-90377,33.0,,Perú,go,django|node.js,scrum master,2.0,Posgrado,Backend,19737.0,
+PER-90378,32.0,Valencia,España,swift,django|node.js,,3.0,Posgrado,Backend,56108.0,Valencia
+PER-90379,27.0,Buenos Aires,Argentina,c#|go|scala,django|react,cisco ccna,5.0,Autodidacta,Data_Science,21573.0,Buenos Aires
+PER-90380,18.0,Córdoba,Argentina,python|scala|typescript,.net,,0.0,Tecnólogo,Data_Science,17727.0,Cordoba
+PER-90381,25.0,Barranquilla,Colombia,c#|r|typescript,angular|spark,cisco ccna,5.0,Técnico,Frontend,11851.0,Barranquilla
+PER-90382,36.0,Cusco,Perú,c#|java,fastapi,azure fundamentals|none,7.0,Posgrado,Frontend,11107.0,Cusco
+PER-90383,33.0,Valencia,España,java|php,vue,aws ccp|cisco ccna,2.0,Tecnólogo,Frontend,35110.0,Valencia
+PER-90384,18.0,Valencia,España,php|scala|swift,angular|react,aws ccp|scrum master,0.0,Técnico,Data_Science,32028.0,Valencia
+PER-90385,30.0,Valparaíso,Chile,go|javascript,flask,gcp ace,4.0,Posgrado,BI_Analytics,25731.0,Valparaiso
+PER-90386,24.0,Lima,Perú,java|swift,spark|vue,cisco ccna,2.0,Posgrado,Data_Science,22194.0,Lima
+PER-90387,39.0,Buenos Aires,Argentina,scala|swift,flask,aws ccp|cisco ccna,3.0,Autodidacta,Cloud,35181.0,Buenos Aires
+PER-90388,37.0,Valparaíso,Chile,go|java|javascript,laravel|vue,scrum master,0.0,Posgrado,DevOps,25635.0,Valparaiso
+PER-90389,25.0,Concepción,Chile,java|r,angular|spring,aws ccp,2.0,Pregrado,Frontend,14763.0,Concepcion
+PER-90390,22.0,Córdoba,Argentina,scala|typescript,vue,cisco ccna,2.0,Autodidacta,Data_Science,21787.0,Cordoba
+PER-90391,24.0,Arequipa,Perú,python|scala,laravel,aws ccp|gcp ace,1.0,Posgrado,Backend,20126.0,Arequipa
+PER-90392,29.0,Austin,Estados Unidos,javascript,django|spring,,4.0,Tecnólogo,Data_Science,87202.0,Austin
+PER-90393,31.0,Seattle,Estados Unidos,php|typescript,flask|node.js,,2.0,Técnico,BI_Analytics,91473.0,Seattle
+PER-90394,37.0,,España,c#,flask,none,3.0,Posgrado,BI_Analytics,32103.0,
+PER-90395,25.0,Santiago,Chile,go|swift,.net,aws ccp,1.0,Técnico,Frontend,35165.0,Santiago
+PER-90396,30.0,Rosario,Argentina,scala,.net,aws ccp,1.0,Técnico,BI_Analytics,23868.0,Rosario
+PER-90397,23.0,,México,c#|javascript|kotlin,flask|laravel,aws ccp,1.0,Tecnólogo,DevOps,13238.0,
+PER-90398,20.0,Bogotá,Colombia,java,.net|django,,2.0,Autodidacta,BI_Analytics,13569.0,Bogota
+PER-90399,28.0,Cusco,Perú,kotlin,.net,azure fundamentals|scrum master,4.0,Autodidacta,Cloud,28178.0,Cusco
+PER-90400,36.0,Valencia,España,kotlin,vue,cisco ccna,2.0,Posgrado,Backend,40104.0,Valencia
+PER-90401,18.0,Barranquilla,Colombia,c#|python,django,scrum master,0.0,Autodidacta,IA,10871.0,Barranquilla
+PER-90402,23.0,Arequipa,Perú,go,flask|spring,azure fundamentals,2.0,Autodidacta,Cloud,15434.0,Arequipa
+PER-90403,37.0,Concepción,Chile,java|kotlin|python,fastapi,aws ccp|cisco ccna,0.0,Posgrado,Backend,39929.0,Concepcion
+PER-90404,41.0,Concepción,Chile,go|javascript,django,azure fundamentals,1.0,Pregrado,IA,31381.0,Concepcion
+PER-90405,34.0,New York,Estados Unidos,php,django|fastapi,,5.0,Tecnólogo,Frontend,129503.0,New York
+PER-90406,34.0,Bogotá,Colombia,java|r,laravel|node.js,scrum master,4.0,Tecnólogo,BI_Analytics,19890.0,Bogota
+PER-90407,29.0,Puebla,México,kotlin|python,vue,azure fundamentals|cisco ccna,0.0,Técnico,IA,27205.0,Puebla
+PER-90408,34.0,Miami,Estados Unidos,kotlin|swift|typescript,spring,azure fundamentals,0.0,Tecnólogo,Cloud,135446.0,Miami
+PER-90409,39.0,Madrid,España,r|typescript,.net|vue,cisco ccna,5.0,Tecnólogo,BI_Analytics,40025.0,Madrid
+PER-90410,34.0,Cali,Colombia,java,node.js,aws ccp,8.0,Pregrado,Frontend,18691.0,Cali
+PER-90411,23.0,Valparaiso,Chile,go|kotlin|r,node.js|spring,azure fundamentals|gcp ace,5.0,Autodidacta,IA,20872.0,Valparaiso
+PER-90412,19.0,Valencia,España,java|r,laravel|node.js,azure fundamentals|gcp ace,1.0,Tecnólogo,BI_Analytics,47296.0,Valencia
+PER-90413,30.0,Bogotá,Colombia,go|kotlin,spring,azure fundamentals,3.0,Técnico,Ciberseguridad,8071.0,Bogota
+PER-90414,28.0,Córdoba,Argentina,javascript|python|swift,flask,aws ccp,2.0,Tecnólogo,DevOps,13402.0,Cordoba
+PER-90415,40.0,,México,java|swift,flask,none|scrum master,5.0,Pregrado,DevOps,24988.0,
+PER-90416,25.0,Cartagea,Colombia,kotlin|python|swift,.net|django,none,0.0,Técnico,Frontend,11727.0,Cartagea
+PER-90417,37.0,Concepción,Chile,go|typescript,angular|vue,cisco ccna,0.0,Pregrado,Backend,37737.0,Concepcion
+PER-90418,23.0,,Perú,kotlin|python|typescript,laravel|node.js,aws ccp|azure fundamentals,0.0,Tecnólogo,Frontend,27565.0,
+PER-90419,29.0,Lima,Perú,kotlin|php,spring,scrum master,4.0,Autodidacta,DevOps,26423.0,Lima
+PER-90420,29.0,Puebla,México,c#|go,django,scrum master,6.0,Posgrado,IA,21239.0,Puebla
+PER-90421,28.0,Bogotá,Colombia,c#|php|r,react|vue,cisco ccna|none,3.0,Posgrado,IA,9640.0,Bogota
+PER-90422,29.0,Arequipa,Perú,kotlin|scala,react|vue,azure fundamentals|gcp ace,0.0,Técnico,DevOps,13601.0,Arequipa
+PER-90423,20.0,Austin,Estados Unidos,python|r,flask,cisco ccna|none,1.0,Autodidacta,BI_Analytics,97211.0,Austin
+PER-90424,37.0,Arequipa,Perú,scala,fastapi|vue,azure fundamentals,0.0,Técnico,Frontend,25925.0,Arequipa
+PER-90425,26.0,Santiago,Chile,c#|go|javascript,.net,,4.0,Pregrado,Backend,22716.0,Santiago
+PER-90426,30.0,,Argentina,c#|go,flask,azure fundamentals,7.0,Autodidacta,IA,21627.0,
+PER-90427,25.0,Concepción,Chile,go|php,.net,aws ccp|azure fundamentals,6.0,Pregrado,Cloud,31337.0,Concepcion
+PER-90428,21.0,Guadalajara,México,go,vue,cisco ccna,1.0,Autodidacta,Frontend,28722.0,Guadalajara
+PER-90429,24.0,Valparaíso,Chile,java|r,fastapi|react,gcp ace,3.0,Técnico,Cloud,34464.0,Valparaiso
+PER-90430,22.0,Arequipa,Perú,java,angular|vue,azure fundamentals|none,3.0,Posgrado,Ciberseguridad,15150.0,Arequipa
+PER-90431,34.0,Santiago,Chile,java,flask|vue,,3.0,Autodidacta,IA,29517.0,Santiago
+PER-90432,34.0,Madrid,España,r|swift,angular|flask,gcp ace,3.0,Autodidacta,Cloud,30211.0,Madrid
+PER-90433,34.0,Concepción,Chile,javascript|php|swift,react,aws ccp|none,6.0,Autodidacta,IA,39583.0,Concepcion
+PER-90434,32.0,Sevilla,España,java|php|scala,angular,cisco ccna,4.0,Pregrado,Ciberseguridad,30575.0,Sevilla
+PER-90435,21.0,Cusco,Perú,c#|java|scala,fastapi,gcp ace,3.0,Tecnólogo,Data_Science,11795.0,Cusco
+PER-90436,20.0,Cartagena,Colombia,kotlin,flask,cisco ccna,2.0,Autodidacta,Ciberseguridad,11691.0,Cartagena
+PER-90437,18.0,Buenos Aires,Argentina,java|kotlin,.net|react,gcp ace,0.0,Autodidacta,Ciberseguridad,18627.0,Buenos Aires
+PER-90438,42.0,Valencia,España,go|kotlin,laravel,cisco ccna|scrum master,4.0,Posgrado,Cloud,31919.0,Valencia
+PER-90439,28.0,Puebla,México,c#,.net,azure fundamentals|cisco ccna,2.0,Posgrado,DevOps,15918.0,Puebla
+PER-90440,20.0,Barcelona,España,javascript|kotlin|swift,angular|django,gcp ace,0.0,Autodidacta,IA,33055.0,Barcelona
+PER-90441,25.0,Barranquilla,Colombia,java|scala,django,cisco ccna|none,4.0,Posgrado,Data_Science,9545.0,Barranquilla
+PER-90442,31.0,Medellín,Colombia,python,angular|flask,cisco ccna,0.0,Tecnólogo,BI_Analytics,19091.0,Medellin
+PER-90443,24.0,Medellín,Colombia,r,node.js|vue,cisco ccna,3.0,Posgrado,IA,7000.0,Medellin
+PER-90444,28.0,Cusco,Perú,python|scala,angular|spring,cisco ccna|scrum master,5.0,Pregrado,BI_Analytics,13587.0,Cusco
+PER-90445,31.0,Rosario,Argentina,go|java|swift,laravel|react,,3.0,Pregrado,Frontend,22629.0,Rosario
+PER-90446,37.0,Santiago,Chile,java|php|r,django,azure fundamentals|cisco ccna,0.0,Tecnólogo,BI_Analytics,22349.0,Santiago
+PER-90447,24.0,Valencia,España,kotlin|python|scala,spring|vue,aws ccp,5.0,Pregrado,IA,53129.0,Valencia
+PER-90448,35.0,,Chile,java|javascript,flask|laravel,,4.0,Técnico,Data_Science,19384.0,
+PER-90449,29.0,Cartagena,Colombia,java|php,flask|laravel,gcp ace|none,3.0,Autodidacta,Ciberseguridad,14486.0,Cartagena
+PER-90450,32.0,New York,Estados Unidos,java|javascript|swift,django,none|scrum master,3.0,Pregrado,DevOps,121593.0,New York
+PER-90451,28.0,Austin,Estados Unidos,java|javascript|typescript,angular|vue,aws ccp|gcp ace,0.0,Tecnólogo,IA,93213.0,Austin
+PER-90452,36.0,Bogotá,Colombia,r|typescript,vue,aws ccp,2.0,Pregrado,BI_Analytics,13841.0,Bogota
+PER-90453,29.0,Valparaíso,Chile,c#|java,fastapi,cisco ccna|gcp ace,4.0,Técnico,Data_Science,17493.0,Valparaiso
+PER-90454,25.0,Córdoba,Argentina,java|scala,vue,,3.0,Pregrado,IA,26027.0,Cordoba
+PER-90455,22.0,Cusco,Perú,go|javascript,fastapi|node.js,scrum master,0.0,Pregrado,Cloud,10539.0,Cusco
+PER-90456,23.0,Córdoba,Argentina,python|r,spark|vue,,0.0,Posgrado,BI_Analytics,16202.0,Cordoba
+PER-90457,36.0,Concepción,Chile,php,.net,none,3.0,Pregrado,Ciberseguridad,24290.0,Concepcion
+PER-90458,27.0,Rosario,Argentina,kotlin|scala|swift,react,aws ccp,0.0,Posgrado,BI_Analytics,16273.0,Rosario
+PER-90459,21.0,New York,Estados Unidos,c#|kotlin,node.js|spark,azure fundamentals,1.0,Técnico,BI_Analytics,87868.0,New York
+PER-90460,33.0,,Colombia,c#|go,flask,gcp ace,2.0,Posgrado,Cloud,11785.0,
+PER-90461,36.0,Santiago,Chile,scala,vue,scrum master,4.0,Tecnólogo,Ciberseguridad,28652.0,Santiago
+PER-90462,29.0,Buenos Aires,Argentina,scala,node.js,gcp ace|scrum master,1.0,Posgrado,Backend,17551.0,Buenos Aires
+PER-90463,32.0,Lima,Perú,python|swift|typescript,django|flask,gcp ace,2.0,Posgrado,DevOps,19113.0,Lima
+PER-90464,27.0,,España,php,fastapi|flask,azure fundamentals,7.0,Autodidacta,IA,39819.0,
+PER-90465,24.0,Concepción,Chile,kotlin,angular|react,azure fundamentals,4.0,Autodidacta,Data_Science,34816.0,Concepcion
+PER-90466,33.0,Córdoba,Argentina,php|r,fastapi|spring,scrum master,2.0,Autodidacta,IA,15142.0,Cordoba
+PER-90467,30.0,Sevilla,España,c#|kotlin,fastapi|spark,aws ccp|azure fundamentals,5.0,Pregrado,Ciberseguridad,33555.0,Sevilla
+PER-90468,19.0,New York,Estados Unidos,c#|swift,fastapi|react,scrum master,1.0,Posgrado,Cloud,106803.0,New York
+PER-90469,18.0,Cali,Colombia,c#|php,node.js,aws ccp,0.0,Posgrado,Backend,11861.0,Cali
+PER-90470,21.0,Bucaramanga,Colombia,php|scala,spring,cisco ccna,3.0,Autodidacta,Data_Science,18967.0,Bucaramanga
+PER-90471,31.0,Austin,Estados Unidos,typescript,.net|spark,aws ccp|gcp ace,4.0,Pregrado,Cloud,115624.0,Austin
+PER-90472,26.0,Concepción,Chile,javascript|kotlin|php,.net|fastapi,gcp ace,5.0,Pregrado,Ciberseguridad,18210.0,Concepcion
+PER-90473,21.0,Monterrey,México,go|php|r,flask,gcp ace,3.0,Pregrado,Frontend,17320.0,Monterrey
+PER-90474,36.0,Córdoba,Argentina,c#,spring,scrum master,8.0,Posgrado,Frontend,16770.0,Cordoba
+PER-90475,27.0,Medellín,Colombia,javascript|kotlin|swift,angular,cisco ccna,4.0,Pregrado,IA,9991.0,Medellin
+PER-90476,29.0,Buenos Aires,Argentina,java|python,react,azure fundamentals|cisco ccna,2.0,Pregrado,Cloud,28707.0,Buenos Aires
+PER-90477,30.0,Puebla,México,scala|typescript,fastapi,aws ccp|cisco ccna,3.0,Pregrado,Backend,16438.0,Puebla
+PER-90478,18.0,,Colombia,javascript,.net|flask,gcp ace|none,0.0,Autodidacta,IA,16553.0,
+PER-90479,29.0,Miami,Estados Unidos,javascript|swift|typescript,spring,aws ccp|cisco ccna,7.0,Tecnólogo,DevOps,86158.0,Miami
+PER-90480,23.0,Monterrey,México,kotlin|r,vue,azure fundamentals|scrum master,5.0,Tecnólogo,Ciberseguridad,15077.0,Monterrey
+PER-90481,25.0,Miami,Estados Unidos,go|swift,react,cisco ccna,4.0,Autodidacta,Data_Science,75764.0,Miami
+PER-90482,31.0,Santiago,Chile,java|python,spark,aws ccp,5.0,Tecnólogo,Data_Science,29365.0,Santiago
+PER-90483,21.0,Buenos Aires,Argentina,scala|typescript,react|vue,azure fundamentals|cisco ccna,0.0,Posgrado,Cloud,11965.0,Buenos Aires
+PER-90484,25.0,Miami,Estados Unidos,scala,laravel,aws ccp,2.0,Autodidacta,DevOps,105756.0,Miami
+PER-90485,29.0,Barcelona,España,r,spark,scrum master,1.0,Posgrado,Cloud,32039.0,Barcelona
+PER-90486,33.0,Córdoba,Argentina,c#|go,fastapi|spark,scrum master,3.0,Pregrado,Ciberseguridad,32384.0,Cordoba
+PER-90487,30.0,San Francisco,Estados Unidos,go|java|javascript,.net|fastapi,azure fundamentals,0.0,Tecnólogo,Frontend,103742.0,San Francisco
+PER-90488,29.0,,Estados Unidos,javascript|swift,django|react,,3.0,Posgrado,Cloud,129827.0,
+PER-90489,29.0,Barranquilla,Colombia,php|scala,django|node.js,azure fundamentals,4.0,Posgrado,BI_Analytics,9517.0,Barranquilla
+PER-90490,30.0,Santiago,Chile,c#|r,flask|spring,aws ccp,1.0,Técnico,Ciberseguridad,13630.0,Santiago
+PER-90491,23.0,Lima,Perú,kotlin,fastapi|spring,cisco ccna,3.0,Pregrado,DevOps,19363.0,Lima
+PER-90492,35.0,Cusco,Perú,typescript,flask,scrum master,1.0,Técnico,Data_Science,16279.0,Cusco
+PER-90493,37.0,Monterrey,México,javascript|kotlin,laravel|spark,scrum master,0.0,Autodidacta,Data_Science,15585.0,Monterrey
+PER-90494,37.0,Valparaíso,Chile,kotlin,laravel,aws ccp|cisco ccna,4.0,Tecnólogo,Frontend,20027.0,Valparaiso
+PER-90495,25.0,Buenos Aires,Argentina,java|javascript,fastapi|laravel,none|scrum master,1.0,Técnico,Backend,18295.0,Buenos Aires
+PER-90496,32.0,Lima,Perú,typescript,laravel,,5.0,Pregrado,Backend,25389.0,Lima
+PER-90497,31.0,Medellín,Colombia,kotlin|python|typescript,fastapi|vue,aws ccp|gcp ace,1.0,Técnico,DevOps,13111.0,Medellin
+PER-90498,29.0,Santiago,Chile,typescript,fastapi,azure fundamentals,5.0,Pregrado,BI_Analytics,20070.0,Santiago
+PER-90499,37.0,Monterrey,México,javascript|php|r,react|spring,azure fundamentals,4.0,Técnico,BI_Analytics,12736.0,Monterrey
+PER-90500,32.0,Lima,Perú,php|scala,react|spark,cisco ccna,3.0,Pregrado,Cloud,19079.0,Lima
+PER-90501,24.0,Barranquilla,Colombia,c#|java,angular,gcp ace,0.0,Tecnólogo,Ciberseguridad,17890.0,Barranquilla
+PER-90502,37.0,Concepción,Chile,java|swift,angular|django,azure fundamentals|cisco ccna,1.0,Posgrado,Ciberseguridad,21484.0,Concepcion
+PER-90503,24.0,Cusco,Perú,php|python,react,cisco ccna,2.0,Autodidacta,Cloud,28284.0,Cusco
+PER-90504,18.0,Sevilla,España,c#|swift,angular,scrum master,0.0,Autodidacta,Frontend,31871.0,Sevilla
+PER-90505,33.0,Guadalajara,México,kotlin|php,react|vue,gcp ace|none,4.0,Posgrado,Backend,12235.0,Guadalajara
+PER-90506,36.0,Seattle,Estados Unidos,java|php|typescript,.net|spring,azure fundamentals|none,3.0,Posgrado,Ciberseguridad,111731.0,Seattle
+PER-90507,29.0,Valencia,España,java,flask,cisco ccna,3.0,Técnico,IA,45527.0,Valencia
+PER-90508,26.0,Valparaíso,Chile,c#|python,node.js,cisco ccna|scrum master,1.0,Pregrado,BI_Analytics,31971.0,Valparaiso
+PER-90509,31.0,Seattle,Estados Unidos,javascript|kotlin|php,angular|node.js,,5.0,Tecnólogo,DevOps,73485.0,Seattle
+PER-90510,30.0,Santiago,Chile,java|javascript|swift,fastapi,azure fundamentals,3.0,Técnico,DevOps,24453.0,Santiago
+PER-90511,29.0,Buenos Aires,Argentina,c#|scala,vue,aws ccp|azure fundamentals,0.0,Pregrado,IA,15850.0,Buenos Aires
+PER-90512,18.0,Valencia,España,go|python,django|fastapi,azure fundamentals|scrum master,0.0,Técnico,BI_Analytics,54163.0,Valencia
+PER-90513,26.0,Valencia,España,go|swift,angular|node.js,aws ccp,1.0,Tecnólogo,Cloud,27802.0,Valencia
+PER-90514,31.0,Concepción,Chile,go|javascript,spark|spring,gcp ace|scrum master,4.0,Técnico,Ciberseguridad,20418.0,Concepcion
+PER-90515,33.0,Cartagena,Colombia,r|swift,flask|spark,none|scrum master,2.0,Posgrado,Frontend,20662.0,Cartagena
+PER-90516,41.0,Lima,Perú,python,node.js,gcp ace,3.0,Pregrado,Data_Science,11581.0,Lima
+PER-90517,26.0,Rosario,Argentina,kotlin|r,flask|node.js,cisco ccna|gcp ace,4.0,Pregrado,Frontend,17002.0,Rosario
+PER-90518,31.0,Córdoba,Argentina,kotlin|php|swift,fastapi,cisco ccna,2.0,Autodidacta,DevOps,31366.0,Cordoba
+PER-90519,30.0,Barcelona,España,c#,angular|node.js,azure fundamentals,1.0,Tecnólogo,Ciberseguridad,37745.0,Barcelona
+PER-90520,32.0,Rosario,Argentina,python|scala,spring,azure fundamentals|gcp ace,3.0,Tecnólogo,Data_Science,29063.0,Rosario
+PER-90521,26.0,Cartagena,Colombia,r,.net,azure fundamentals,0.0,Tecnólogo,Data_Science,16287.0,Cartagena
+PER-90522,26.0,Madrid,España,javascript|python,spark,none|scrum master,5.0,Tecnólogo,Backend,54749.0,Madrid
+PER-90523,30.0,Cartagena,Colombia,kotlin|python|swift,django|laravel,azure fundamentals,2.0,Tecnólogo,Backend,13956.0,Cartagena
+PER-90524,34.0,Santiago,Chile,java,angular|node.js,aws ccp|scrum master,1.0,Tecnólogo,Frontend,21626.0,Santiago
+PER-90525,34.0,San Francisco,Estados Unidos,python|r,laravel,aws ccp|none,4.0,Posgrado,DevOps,145149.0,San Francisco
+PER-90526,18.0,Rosario,Argentina,javascript|swift,laravel,azure fundamentals,0.0,Autodidacta,Ciberseguridad,35220.0,Rosario
+PER-90527,22.0,Madrid,España,javascript|r,angular|flask,cisco ccna,0.0,Posgrado,IA,35144.0,Madrid
+PER-90528,32.0,Rosario,Argentina,javascript|scala,django,gcp ace,5.0,Tecnólogo,Backend,20564.0,Rosario
+PER-90529,25.0,Cusco,Perú,java|r,django,scrum master,1.0,Posgrado,DevOps,13229.0,Cusco
+PER-90530,28.0,Valencia,España,typescript,django|react,aws ccp,2.0,Posgrado,BI_Analytics,53698.0,Valencia
+PER-90531,32.0,Barcelona,España,c#|java|swift,node.js,none|scrum master,0.0,Técnico,Frontend,55944.0,Barcelona
+PER-90532,34.0,Seattle,Estados Unidos,php|python|r,angular|flask,,2.0,Pregrado,Ciberseguridad,158800.0,Seattle
+PER-90533,32.0,Córdoba,Argentina,php|python,fastapi,gcp ace|scrum master,6.0,Posgrado,Frontend,18288.0,Cordoba
+PER-90534,33.0,Santiago,Chile,c#|kotlin|php,laravel,azure fundamentals|scrum master,4.0,Autodidacta,Backend,24103.0,Santiago
+PER-90535,24.0,Lima,Perú,java|python,fastapi,cisco ccna,4.0,Posgrado,IA,21659.0,Lima
+PER-90536,33.0,Bogotá,Colombia,javascript|kotlin,angular,gcp ace,4.0,Autodidacta,Backend,20410.0,Bogota
+PER-90537,28.0,Sevilla,España,java|r,fastapi,aws ccp|none,2.0,Pregrado,Frontend,35541.0,Sevilla
+PER-90538,32.0,Buenos Aires,Argentina,scala,angular,scrum master,4.0,Pregrado,DevOps,18430.0,Buenos Aires
+PER-90539,18.0,Miami,Estados Unidos,java|javascript|python,angular|spark,scrum master,0.0,Tecnólogo,DevOps,117094.0,Miami
+PER-90540,33.0,Santiago,Chile,r|scala,django,cisco ccna,0.0,Técnico,Frontend,17748.0,Santiago
+PER-90541,28.0,Barcelona,España,c#|java|php,angular|laravel,aws ccp|cisco ccna,1.0,Técnico,DevOps,33043.0,Barcelona
+PER-90542,35.0,San Francisco,Estados Unidos,java,angular,aws ccp|azure fundamentals,4.0,Técnico,Cloud,103116.0,San Francisco
+PER-90543,39.0,New York,Estados Unidos,java|kotlin,fastapi|flask,gcp ace,2.0,Posgrado,Cloud,91192.0,New York
+PER-90544,36.0,Cdmx,México,swift,.net|react,azure fundamentals,1.0,Autodidacta,Cloud,14736.0,Cdmx
+PER-90545,34.0,Buenos Aires,Argentina,python,django|laravel,none|scrum master,4.0,Autodidacta,Frontend,11918.0,Buenos Aires
+PER-90546,34.0,Barcelona,España,java|kotlin,laravel,azure fundamentals,2.0,Pregrado,BI_Analytics,54949.0,Barcelona
+PER-90547,28.0,,México,java|python,node.js|spark,aws ccp|scrum master,0.0,Posgrado,Frontend,18772.0,
+PER-90548,27.0,Monterrey,México,php,angular|django,azure fundamentals|none,2.0,Posgrado,IA,15827.0,Monterrey
+PER-90549,38.0,Seattle,Estados Unidos,java|scala|typescript,fastapi,aws ccp,2.0,Autodidacta,Data_Science,92179.0,Seattle
+PER-90550,19.0,Valencia,España,kotlin|swift,laravel|node.js,azure fundamentals,1.0,Tecnólogo,Frontend,30140.0,Valencia
+PER-90551,35.0,Austin,Estados Unidos,java|r,fastapi|spark,cisco ccna|scrum master,6.0,Tecnólogo,Cloud,127513.0,Austin
+PER-90552,31.0,Arequipa,Perú,java|kotlin,fastapi,gcp ace,1.0,Pregrado,BI_Analytics,14190.0,Arequipa
+PER-90553,34.0,Concepción,Chile,go,flask|spring,azure fundamentals,4.0,Técnico,BI_Analytics,32986.0,Concepcion
+PER-90554,31.0,Miami,Estados Unidos,javascript|scala,fastapi|node.js,gcp ace,5.0,Pregrado,Backend,95665.0,Miami
+PER-90555,18.0,Lima,Perú,java|javascript,spark,azure fundamentals,0.0,Tecnólogo,Cloud,27345.0,Lima
+PER-90556,34.0,Valencia,España,java|php|python,flask,aws ccp|scrum master,2.0,Tecnólogo,Backend,37893.0,Valencia
+PER-90557,28.0,Valparaíso,Chile,java|typescript,flask,aws ccp,5.0,Posgrado,Cloud,22343.0,Valparaiso
+PER-90558,27.0,Madrid,España,javascript|kotlin,django|fastapi,scrum master,5.0,Autodidacta,Frontend,34516.0,Madrid
+PER-90559,28.0,Concepción,Chile,python|r,node.js,cisco ccna,3.0,Tecnólogo,Frontend,18026.0,Concepcion
+PER-90560,20.0,Arequipa,Perú,php,node.js|spark,gcp ace|scrum master,2.0,Pregrado,Backend,10869.0,Arequipa
+PER-90561,21.0,Cartagena,Colombia,javascript,spark,gcp ace,3.0,Autodidacta,Ciberseguridad,11734.0,Cartagena
+PER-90562,28.0,Córdoba,Argentina,c#|swift,angular,aws ccp,4.0,Pregrado,Cloud,16130.0,Cordoba
+PER-90563,33.0,,Chile,javascript|scala|swift,spring,cisco ccna,0.0,Pregrado,BI_Analytics,19165.0,
+PER-90564,27.0,,Estados Unidos,java|typescript,node.js|vue,,0.0,Posgrado,DevOps,119961.0,
+PER-90565,37.0,,Perú,go|php,spring,cisco ccna,2.0,Tecnólogo,Data_Science,16082.0,
+PER-90566,38.0,Buenos Aires,Argentina,php|swift|typescript,django|spark,gcp ace,1.0,Autodidacta,Frontend,22711.0,Buenos Aires
+PER-90567,30.0,Buenos Aires,Argentina,c#|go,django,aws ccp|azure fundamentals,2.0,Técnico,DevOps,16360.0,Buenos Aires
+PER-90568,33.0,Arequipa,Perú,kotlin|r,node.js,azure fundamentals|gcp ace,2.0,Pregrado,Backend,17527.0,Arequipa
+PER-90569,25.0,Medellín,Colombia,scala,laravel|spark,,3.0,Técnico,Ciberseguridad,8480.0,Medellin
+PER-90570,21.0,Rosario,Argentina,c#|kotlin|typescript,angular,azure fundamentals,2.0,Tecnólogo,Frontend,15701.0,Rosario
+PER-90571,36.0,Barranquilla,Colombia,javascript|kotlin,spring|vue,gcp ace|none,0.0,Técnico,Cloud,18453.0,Barranquilla
+PER-90572,31.0,Lima,Perú,python,django|node.js,cisco ccna,0.0,Autodidacta,DevOps,27439.0,Lima
+PER-90573,39.0,Arequipa,Perú,c#|javascript|r,django,scrum master,2.0,Autodidacta,Data_Science,20925.0,Arequipa
+PER-90574,39.0,Concepción,Chile,typescript,node.js|spring,azure fundamentals|none,3.0,Posgrado,BI_Analytics,22225.0,Concepcion
+PER-90575,32.0,New York,Estados Unidos,r,.net|react,scrum master,0.0,Tecnólogo,DevOps,107518.0,New York
+PER-90576,36.0,Cusco,Perú,python,.net|spring,gcp ace|none,2.0,Autodidacta,Backend,18379.0,Cusco
+PER-90577,25.0,Rosario,Argentina,go|php|typescript,vue,none,2.0,Pregrado,Cloud,22613.0,Rosario
+PER-90578,41.0,Valencia,España,r,.net,none|scrum master,2.0,Pregrado,Backend,53994.0,Valencia
+PER-90579,37.0,Valencia,España,kotlin|scala,laravel,none|scrum master,2.0,Tecnólogo,BI_Analytics,38201.0,Valencia
+PER-90580,31.0,Cdmx,México,go|typescript,flask,scrum master,4.0,Técnico,Frontend,13055.0,Cdmx
+PER-90581,18.0,Lima,Perú,java|php,flask|react,gcp ace,0.0,Pregrado,Cloud,14287.0,Lima
+PER-90582,33.0,Miami,Estados Unidos,java|r|swift,.net|vue,,1.0,Autodidacta,Backend,89051.0,Miami
+PER-90583,20.0,Córdoba,Argentina,java|javascript,spark,gcp ace,2.0,Posgrado,BI_Analytics,12428.0,Cordoba
+PER-90584,32.0,Concepción,Chile,c#|javascript,fastapi|flask,aws ccp|none,4.0,Pregrado,DevOps,20887.0,Concepcion
+PER-90585,38.0,Rosario,Argentina,c#|go,node.js|vue,,3.0,Técnico,IA,22476.0,Rosario
+PER-90586,22.0,Rosario,Argentina,python|typescript,laravel,scrum master,1.0,Posgrado,Frontend,24896.0,Rosario
+PER-90587,36.0,Bogotá,Colombia,php|python,.net,azure fundamentals,5.0,Posgrado,DevOps,9857.0,Bogota
+PER-90588,23.0,Santiago,Chile,kotlin,.net|flask,cisco ccna,2.0,Tecnólogo,Backend,36818.0,Santiago
+PER-90589,31.0,Valencia,España,kotlin|r,vue,azure fundamentals|scrum master,4.0,Posgrado,Backend,42191.0,Valencia
+PER-90590,21.0,Guadalajara,México,javascript|kotlin|typescript,spark,scrum master,0.0,Autodidacta,DevOps,28995.0,Guadalajara
+PER-90591,34.0,Madrid,España,c#|java,laravel|node.js,gcp ace,4.0,Posgrado,Backend,44699.0,Madrid
+PER-90592,48.0,Puebla,México,go|java|python,django|laravel,azure fundamentals,4.0,Técnico,Cloud,20900.0,Puebla
+PER-90593,26.0,Miami,Estados Unidos,c#|scala,vue,azure fundamentals|cisco ccna,0.0,Autodidacta,Cloud,99430.0,Miami
+PER-90594,22.0,Seattle,Estados Unidos,scala|typescript,react|vue,cisco ccna|scrum master,3.0,Tecnólogo,Frontend,126410.0,Seattle
+PER-90595,29.0,Puebla,México,javascript,.net|django,azure fundamentals|none,3.0,Tecnólogo,Data_Science,23217.0,Puebla
+PER-90596,34.0,,Perú,javascript|php,spark,cisco ccna|none,3.0,Pregrado,Backend,26728.0,
+PER-90597,34.0,,Perú,kotlin,spark,cisco ccna|scrum master,5.0,Tecnólogo,Data_Science,16948.0,
+PER-90598,20.0,Valencia,España,java|python,django,cisco ccna,0.0,Técnico,BI_Analytics,26123.0,Valencia
+PER-90599,28.0,Monterrey,México,java,laravel,gcp ace,4.0,Pregrado,Ciberseguridad,12582.0,Monterrey
+PER-90600,35.0,Guadalajara,México,go|python,.net,cisco ccna,0.0,Tecnólogo,Backend,17848.0,Guadalajara
+PER-90601,25.0,Bogotá,Colombia,python|typescript,django|node.js,cisco ccna|none,3.0,Autodidacta,Cloud,7494.0,Bogota
+PER-90602,24.0,Lima,Perú,c#|typescript,flask,azure fundamentals,3.0,Autodidacta,Frontend,15639.0,Lima
+PER-90603,39.0,Monterrey,México,python,node.js,scrum master,0.0,Pregrado,DevOps,18300.0,Monterrey
+PER-90604,30.0,Buenos Aires,Argentina,javascript|php,spark,,3.0,Autodidacta,BI_Analytics,14521.0,Buenos Aires
+PER-90605,30.0,Medellín,Colombia,java|php,spring|vue,gcp ace|none,1.0,Autodidacta,Data_Science,12924.0,Medellin
+PER-90606,22.0,Lima,Perú,kotlin,node.js|react,aws ccp|gcp ace,2.0,Pregrado,Frontend,22677.0,Lima
+PER-90607,22.0,Lima,Perú,javascript,flask|vue,aws ccp|none,1.0,Autodidacta,Cloud,23061.0,Lima
+PER-90608,37.0,Cartagena,Colombia,c#|java,spring,gcp ace,2.0,Autodidacta,Cloud,11790.0,Cartagena
+PER-90609,26.0,Concepción,Chile,c#|java,.net|laravel,none,2.0,Pregrado,Data_Science,16689.0,Concepcion
+PER-90610,27.0,Barcelona,España,php|scala,fastapi|react,gcp ace|none,3.0,Tecnólogo,BI_Analytics,39460.0,Barcelona
+PER-90611,18.0,Sevilla,España,kotlin,flask|vue,,0.0,Técnico,BI_Analytics,32400.0,Sevilla
+PER-90612,24.0,Lima,Perú,go|python|scala,.net,scrum master,2.0,Técnico,Frontend,26316.0,Lima
+PER-90613,25.0,,España,scala|typescript,node.js|react,azure fundamentals,3.0,Posgrado,Data_Science,29906.0,
+PER-90614,33.0,Guadalajara,México,kotlin|typescript,spark,azure fundamentals|gcp ace,0.0,Técnico,DevOps,12365.0,Guadalajara
+PER-90615,28.0,Arequipa,Perú,c#|kotlin|scala,react,gcp ace,2.0,Autodidacta,Frontend,11629.0,Arequipa
+PER-90616,29.0,Buenos Aires,Argentina,r,react|spark,cisco ccna,2.0,Autodidacta,Ciberseguridad,15896.0,Buenos Aires
+PER-90617,40.0,Bogotá,Colombia,go|php,angular|node.js,none|scrum master,5.0,Posgrado,Cloud,11975.0,Bogota
+PER-90618,31.0,Puebla,México,javascript|scala|typescript,.net|node.js,scrum master,3.0,Pregrado,Backend,14882.0,Puebla
+PER-90619,28.0,New York,Estados Unidos,javascript|php,angular|node.js,,1.0,Pregrado,BI_Analytics,59444.0,New York
+PER-90620,46.0,Rosario,Argentina,go|java|python,vue,scrum master,0.0,Técnico,IA,19420.0,Rosario
+PER-90621,23.0,Santiago,Chile,java|kotlin|r,django,gcp ace,5.0,Tecnólogo,BI_Analytics,36639.0,Santiago
+PER-90622,38.0,Valencia,España,go|r|swift,react,gcp ace,0.0,Posgrado,Ciberseguridad,32350.0,Valencia
+PER-90623,25.0,Guadalajara,México,typescript,angular,aws ccp,2.0,Posgrado,Frontend,16978.0,Guadalajara
+PER-90624,29.0,Santiago,Chile,javascript|scala,laravel|spring,gcp ace,5.0,Técnico,Ciberseguridad,18504.0,Santiago
+PER-90625,23.0,Santiago,Chile,go|r,.net|laravel,,0.0,Posgrado,Backend,26044.0,Santiago
+PER-90626,38.0,Buenos Aires,Argentina,php,spark|spring,aws ccp|cisco ccna,0.0,Pregrado,Backend,22093.0,Buenos Aires
+PER-90627,28.0,Cdmx,México,php|swift,spark,cisco ccna,4.0,Técnico,IA,15628.0,Cdmx
+PER-90628,29.0,Arequipa,Perú,swift,react,gcp ace|scrum master,3.0,Pregrado,Cloud,21300.0,Arequipa
+PER-90629,34.0,,Perú,go|php,angular,cisco ccna,4.0,Pregrado,DevOps,13052.0,
+PER-90630,24.0,San Francisco,Estados Unidos,c#|javascript,flask|node.js,gcp ace,2.0,Pregrado,DevOps,105769.0,San Francisco
+PER-90631,24.0,Concepcion,Chile,scala|typescript,spring,scrum master,2.0,Posgrado,DevOps,31786.0,Concepcion
+PER-90632,23.0,Guadalajara,México,php|swift,angular|spark,azure fundamentals,3.0,Tecnólogo,BI_Analytics,29540.0,Guadalajara
+PER-90633,25.0,Cordoba,Argentina,c#|java|r,angular|django,gcp ace,2.0,Posgrado,Frontend,12677.0,Cordoba
+PER-90634,25.0,Miami,Estados Unidos,r,fastapi,gcp ace,2.0,Tecnólogo,Frontend,85624.0,Miami
+PER-90635,32.0,Bucaramanga,Colombia,typescript,flask|node.js,cisco ccna|none,3.0,Pregrado,Ciberseguridad,17695.0,Bucaramanga
+PER-90636,31.0,Sevilla,España,python,node.js,gcp ace,3.0,Posgrado,IA,39803.0,Sevilla
+PER-90637,41.0,Monterrey,México,python|typescript,django|node.js,azure fundamentals|none,2.0,Tecnólogo,Cloud,13694.0,Monterrey
+PER-90638,33.0,Madrid,España,go,vue,azure fundamentals,0.0,Técnico,DevOps,37027.0,Madrid
+PER-90639,35.0,Arequipa,Perú,java|swift,vue,gcp ace|none,2.0,Técnico,Frontend,12550.0,Arequipa
+PER-90640,18.0,Austin,Estados Unidos,c#|go,flask|laravel,cisco ccna,0.0,Autodidacta,Frontend,121143.0,Austin
+PER-90641,33.0,Arequipa,Perú,php,fastapi|spark,aws ccp|none,2.0,Tecnólogo,Ciberseguridad,12271.0,Arequipa
+PER-90642,35.0,Valencia,España,typescript,laravel|spring,azure fundamentals|gcp ace,1.0,Autodidacta,Cloud,45662.0,Valencia
+PER-90643,19.0,Arequipa,Perú,python|typescript,laravel,scrum master,1.0,Técnico,BI_Analytics,20890.0,Arequipa
+PER-90644,28.0,Valencia,España,go|swift,flask|laravel,aws ccp,3.0,Posgrado,Frontend,25531.0,Valencia
+PER-90645,27.0,Arequipa,Perú,swift|typescript,.net|spark,azure fundamentals|scrum master,2.0,Tecnólogo,IA,23479.0,Arequipa
+PER-90646,29.0,Valencia,España,python|typescript,angular|django,cisco ccna,0.0,Pregrado,IA,36563.0,Valencia
+PER-90647,37.0,Concepción,Chile,java|r|typescript,laravel,cisco ccna,4.0,Pregrado,Frontend,20687.0,Concepcion
+PER-90648,27.0,Seattle,Estados Unidos,php|scala,django|fastapi,,5.0,Posgrado,Frontend,90013.0,Seattle
+PER-90649,22.0,Lima,Perú,typescript,.net,,0.0,Técnico,Data_Science,20836.0,Lima
+PER-90650,25.0,Valencia,España,swift,fastapi|laravel,cisco ccna|gcp ace,4.0,Técnico,Cloud,68203.0,Valencia
+PER-90651,24.0,Cdmx,México,kotlin|php|scala,laravel,azure fundamentals|gcp ace,5.0,Autodidacta,Backend,24506.0,Cdmx
+PER-90652,35.0,Lima,Perú,javascript|kotlin|php,angular,aws ccp,0.0,Posgrado,IA,30789.0,Lima
+PER-90653,28.0,Cdmx,México,javascript|swift,angular|flask,cisco ccna,0.0,Autodidacta,Data_Science,37551.0,Cdmx
+PER-90654,28.0,Buenos Aires,Argentina,kotlin|r,laravel|node.js,cisco ccna|none,1.0,Técnico,Cloud,18120.0,Buenos Aires
+PER-90655,37.0,Sevilla,España,javascript,fastapi,gcp ace,3.0,Técnico,Data_Science,42472.0,Sevilla
+PER-90656,24.0,Valparaíso,Chile,go|java,spring,aws ccp|azure fundamentals,1.0,Posgrado,BI_Analytics,32702.0,Valparaiso
+PER-90657,34.0,Cusco,Perú,go|javascript|r,fastapi|flask,cisco ccna|scrum master,5.0,Pregrado,BI_Analytics,25234.0,Cusco
+PER-90658,31.0,Cusco,Perú,go|java|typescript,laravel|node.js,aws ccp|gcp ace,0.0,Pregrado,Data_Science,27191.0,Cusco
+PER-90659,31.0,Austin,Estados Unidos,php|r,django,scrum master,0.0,Pregrado,Frontend,85024.0,Austin
+PER-90660,35.0,Rosario,Argentina,javascript|swift|typescript,fastapi|laravel,aws ccp|gcp ace,5.0,Tecnólogo,IA,22944.0,Rosario
+PER-90661,31.0,San Francisco,Estados Unidos,java|r,flask,aws ccp,3.0,Pregrado,Ciberseguridad,65785.0,San Francisco
+PER-90662,25.0,Cusco,Perú,javascript|swift,node.js|react,cisco ccna,3.0,Técnico,Ciberseguridad,14137.0,Cusco
+PER-90663,26.0,Monterrey,México,php|scala,.net,gcp ace|none,0.0,Técnico,DevOps,11926.0,Monterrey
+PER-90664,35.0,New York,Estados Unidos,kotlin|scala,angular|react,aws ccp|scrum master,3.0,Tecnólogo,Cloud,133496.0,New York
+PER-90665,30.0,Concepción,Chile,swift,angular|fastapi,scrum master,4.0,Pregrado,Cloud,30307.0,Concepcion
+PER-90666,24.0,San Francisco,Estados Unidos,go,django,cisco ccna,4.0,Técnico,DevOps,105213.0,San Francisco
+PER-90667,39.0,Barranquilla,Colombia,go|php,laravel,aws ccp,1.0,Posgrado,Data_Science,23492.0,Barranquilla
+PER-90668,24.0,Austin,Estados Unidos,c#|java|python,react|spring,aws ccp|azure fundamentals,4.0,Pregrado,DevOps,86974.0,Austin
+PER-90669,32.0,Bogotá,Colombia,java,laravel|vue,scrum master,2.0,Autodidacta,Frontend,14074.0,Bogota
+PER-90670,29.0,Cali,Colombia,javascript|swift,angular|spark,gcp ace|none,3.0,Pregrado,DevOps,11690.0,Cali
+PER-90671,28.0,Valencia,España,java|python|scala,react|spring,,5.0,Técnico,BI_Analytics,40366.0,Valencia
+PER-90672,39.0,Barcelona,España,kotlin|python|scala,django|spring,gcp ace,1.0,Tecnólogo,Frontend,33155.0,Barcelona
+PER-90673,32.0,San Francisco,Estados Unidos,java|typescript,react,azure fundamentals|scrum master,2.0,Autodidacta,Backend,94115.0,San Francisco
+PER-90674,21.0,Guadalajara,México,go|r,angular,aws ccp,1.0,Técnico,DevOps,27174.0,Guadalajara
+PER-90675,31.0,Barcelona,España,php|scala|swift,angular|laravel,azure fundamentals,2.0,Tecnólogo,DevOps,28045.0,Barcelona
+PER-90676,38.0,Valparaíso,Chile,go,fastapi|vue,scrum master,2.0,Pregrado,BI_Analytics,19094.0,Valparaiso
+PER-90677,41.0,Valencia,España,go|kotlin|scala,.net,aws ccp|cisco ccna,4.0,Técnico,Frontend,46999.0,Valencia
+PER-90678,31.0,Concepción,Chile,go|kotlin,spark,gcp ace|none,1.0,Tecnólogo,Frontend,25754.0,Concepcion
+PER-90679,24.0,Cali,Colombia,kotlin|php,.net,azure fundamentals|scrum master,0.0,Técnico,BI_Analytics,13992.0,Cali
+PER-90680,38.0,Santiago,Chile,java|javascript|scala,.net,,2.0,Tecnólogo,Data_Science,36875.0,Santiago
+PER-90681,29.0,Puebla,México,java|r|typescript,angular|react,azure fundamentals|none,6.0,Técnico,Backend,26155.0,Puebla
+PER-90682,30.0,New York,Estados Unidos,javascript|python,.net|react,cisco ccna,4.0,Posgrado,DevOps,137515.0,New York
+PER-90683,21.0,Concepción,Chile,r,flask,aws ccp,3.0,Posgrado,BI_Analytics,20142.0,Concepcion
+PER-90684,20.0,Lima,Perú,swift|typescript,django,cisco ccna|scrum master,2.0,Técnico,Cloud,18357.0,Lima
+PER-90685,28.0,New York,Estados Unidos,c#|php|python,spark,cisco ccna,3.0,Autodidacta,IA,96304.0,New York
+PER-90686,33.0,Rosario,Argentina,javascript,angular,azure fundamentals,1.0,Posgrado,DevOps,15497.0,Rosario
+PER-90687,39.0,Bogotá,Colombia,php|typescript,node.js|spring,azure fundamentals,6.0,Tecnólogo,IA,8408.0,Bogota
+PER-90688,34.0,Cali,Colombia,python|typescript,node.js|spark,cisco ccna,5.0,Posgrado,Frontend,16740.0,Cali
+PER-90689,18.0,Barcelona,España,javascript,spring,azure fundamentals|none,0.0,Técnico,Cloud,32037.0,Barcelona
+PER-90690,29.0,Arequipa,Perú,typescript,flask|spring,azure fundamentals|scrum master,4.0,Pregrado,DevOps,14805.0,Arequipa
+PER-90691,35.0,Seattle,Estados Unidos,php,react,aws ccp|cisco ccna,2.0,Posgrado,Data_Science,161265.0,Seattle
+PER-90692,22.0,Monterrey,México,java|kotlin|swift,flask|node.js,scrum master,2.0,Posgrado,Cloud,13493.0,Monterrey
+PER-90693,27.0,Sevilla,España,java|kotlin,fastapi|node.js,cisco ccna,3.0,Técnico,Data_Science,56120.0,Sevilla
+PER-90694,32.0,Medellín,Colombia,c#|java,fastapi,scrum master,4.0,Técnico,Cloud,11383.0,Medellin
+PER-90695,25.0,Cdmx,México,java,node.js,aws ccp|none,3.0,Autodidacta,BI_Analytics,18075.0,Cdmx
+PER-90696,29.0,Barranquilla,Colombia,c#|go|r,angular|vue,azure fundamentals,0.0,Pregrado,Backend,9915.0,Barranquilla
+PER-90697,18.0,Madrid,España,javascript|scala|typescript,django,aws ccp|none,0.0,Técnico,Frontend,37899.0,Madrid
+PER-90698,24.0,Cusco,Perú,javascript,fastapi,,2.0,Autodidacta,IA,24347.0,Cusco
+PER-90699,18.0,Córdoba,Argentina,javascript,.net|django,cisco ccna,0.0,Tecnólogo,Frontend,20397.0,Cordoba
+PER-90700,19.0,,Estados Unidos,go|kotlin|swift,spark,cisco ccna|none,0.0,Pregrado,DevOps,92667.0,
+PER-90701,22.0,Santiago,Chile,go|javascript|scala,spark,aws ccp|azure fundamentals,2.0,Técnico,Ciberseguridad,20251.0,Santiago
+PER-90702,26.0,Cali,Colombia,c#|javascript,react,aws ccp,1.0,Autodidacta,DevOps,11022.0,Cali
+PER-90703,40.0,Lima,Perú,r|scala,django,,0.0,Autodidacta,IA,12755.0,Lima
+PER-90704,31.0,Cusco,Perú,kotlin|swift,node.js|react,,6.0,Tecnólogo,Data_Science,17772.0,Cusco
+PER-90705,18.0,Cusco,Perú,php|typescript,angular|node.js,gcp ace,0.0,Tecnólogo,Ciberseguridad,18782.0,Cusco
+PER-90706,23.0,New York,Estados Unidos,c#|go|java,.net|vue,,0.0,Posgrado,IA,140334.0,New York
+PER-90707,25.0,New York,Estados Unidos,php,fastapi|node.js,azure fundamentals|none,6.0,Tecnólogo,Data_Science,153814.0,New York
+PER-90708,34.0,Monterrey,México,c#|java,fastapi,azure fundamentals|gcp ace,6.0,Autodidacta,Backend,25212.0,Monterrey
+PER-90709,25.0,Sevilla,España,python|r,flask,aws ccp,2.0,Técnico,Cloud,35861.0,Sevilla
+PER-90710,18.0,Madrid,España,php,django|spark,,0.0,Posgrado,Frontend,42956.0,Madrid
+PER-90711,35.0,New York,Estados Unidos,swift|typescript,flask|laravel,aws ccp,0.0,Posgrado,Backend,85271.0,New York
+PER-90712,29.0,Sevilla,España,go|scala|swift,.net|spark,cisco ccna,3.0,Pregrado,Frontend,43427.0,Sevilla
+PER-90713,28.0,Córdoba,Argentina,php,fastapi|flask,cisco ccna,0.0,Tecnólogo,Cloud,16712.0,Cordoba
+PER-90714,25.0,Puebla,México,javascript|swift,.net|spring,none,2.0,Pregrado,IA,23960.0,Puebla
+PER-90715,21.0,Guadalajara,México,go|scala,laravel|vue,azure fundamentals|scrum master,3.0,Técnico,BI_Analytics,19635.0,Guadalajara
+PER-90716,30.0,Cdmx,México,c#|go,.net|angular,scrum master,5.0,Autodidacta,DevOps,18951.0,Cdmx
+PER-90717,26.0,San Francisco,Estados Unidos,typescript,flask,cisco ccna,0.0,Técnico,BI_Analytics,77680.0,San Francisco
+PER-90718,32.0,Bucaramanga,Colombia,java|python,laravel,aws ccp,2.0,Posgrado,Cloud,19582.0,Bucaramanga
+PER-90719,31.0,Seattle,Estados Unidos,c#,angular|fastapi,azure fundamentals,3.0,Pregrado,Ciberseguridad,111961.0,Seattle
+PER-90720,26.0,Lima,Perú,php,node.js|react,scrum master,1.0,Técnico,DevOps,15650.0,Lima
+PER-90721,32.0,Rosario,Argentina,php|r,node.js,azure fundamentals|scrum master,3.0,Posgrado,Frontend,19440.0,Rosario
+PER-90722,27.0,,México,java,django|fastapi,azure fundamentals|gcp ace,5.0,Tecnólogo,Cloud,26851.0,
+PER-90723,33.0,Cdmx,México,go|javascript,laravel|spark,aws ccp|gcp ace,3.0,Autodidacta,Cloud,14697.0,Cdmx
+PER-90724,25.0,,Chile,java,.net,scrum master,1.0,Técnico,Ciberseguridad,27873.0,
+PER-90725,31.0,Guadalajara,México,python|swift,.net|flask,aws ccp,5.0,Posgrado,Data_Science,25920.0,Guadalajara
+PER-90726,30.0,Rosario,Argentina,java|swift,spark,gcp ace,3.0,Técnico,Data_Science,17192.0,Rosario
+PER-90727,38.0,Miami,Estados Unidos,php,laravel|spring,aws ccp,0.0,Pregrado,IA,134158.0,Miami
+PER-90728,30.0,Córdoba,Argentina,swift|typescript,fastapi|laravel,cisco ccna,0.0,Técnico,Cloud,21304.0,Cordoba
+PER-90729,30.0,Córdoba,Argentina,r|typescript,spring,gcp ace,2.0,Tecnólogo,IA,34717.0,Cordoba
+PER-90730,23.0,Cdmx,México,r|typescript,.net,cisco ccna,0.0,Autodidacta,Data_Science,22673.0,Cdmx
+PER-90731,23.0,Santiago,Chile,go|python|scala,vue,cisco ccna,3.0,Pregrado,DevOps,15391.0,Santiago
+PER-90732,18.0,Miami,Estados Unidos,typescript,.net|angular,aws ccp,0.0,Pregrado,IA,134644.0,Miami
+PER-90733,26.0,Rosario,Argentina,java|typescript,angular|spring,azure fundamentals|cisco ccna,5.0,Tecnólogo,Backend,15295.0,Rosario
+PER-90734,41.0,Sevilla,España,kotlin|swift|typescript,django|spark,cisco ccna,2.0,Posgrado,Data_Science,27119.0,Sevilla
+PER-90735,33.0,Bucaramanga,Colombia,typescript,vue,scrum master,0.0,Posgrado,Frontend,9526.0,Bucaramanga
+PER-90736,29.0,Buenos Aires,Argentina,c#|scala|typescript,fastapi|react,aws ccp|gcp ace,2.0,Autodidacta,Frontend,25235.0,Buenos Aires
+PER-90737,26.0,Sevilla,España,php,fastapi|flask,cisco ccna,2.0,Autodidacta,Data_Science,54010.0,Sevilla
+PER-90738,22.0,Seattle,Estados Unidos,java|python,.net,scrum master,0.0,Posgrado,Frontend,97841.0,Seattle
+PER-90739,32.0,Cali,Colombia,javascript|kotlin,django|flask,gcp ace,4.0,Posgrado,BI_Analytics,7525.0,Cali
+PER-90740,22.0,Cdmx,México,php,react,none|scrum master,4.0,Tecnólogo,IA,18362.0,Cdmx
+PER-90741,26.0,Rosario,Argentina,kotlin|php,.net|react,gcp ace|scrum master,4.0,Pregrado,Data_Science,20364.0,Rosario
+PER-90742,27.0,Monterrey,México,java|javascript|scala,fastapi|react,aws ccp|cisco ccna,2.0,Técnico,Frontend,21385.0,Monterrey
+PER-90743,31.0,Cusco,Perú,go|java|scala,flask,azure fundamentals,1.0,Posgrado,Cloud,14142.0,Cusco
+PER-90744,22.0,Valparaíso,Chile,go|php|swift,spring|vue,none|scrum master,4.0,Técnico,Data_Science,37841.0,Valparaiso
+PER-90745,25.0,Lima,Perú,go|swift|typescript,.net,aws ccp,1.0,Técnico,Backend,12518.0,Lima
+PER-90746,19.0,San Francisco,Estados Unidos,c#|php|r,angular|spring,cisco ccna,0.0,Autodidacta,Frontend,78377.0,San Francisco
+PER-90747,35.0,Sevilla,España,c#|php|typescript,angular,aws ccp,5.0,Pregrado,Data_Science,40321.0,Sevilla
+PER-90748,26.0,Austin,Estados Unidos,python|r|typescript,laravel,azure fundamentals,4.0,Posgrado,Ciberseguridad,115397.0,Austin
+PER-90749,27.0,Barranquilla,Colombia,c#|kotlin|typescript,flask,cisco ccna|gcp ace,3.0,Posgrado,Data_Science,15975.0,Barranquilla
+PER-90750,34.0,Cartagena,Colombia,php|scala,laravel,azure fundamentals|cisco ccna,3.0,Posgrado,Data_Science,11168.0,Cartagena
+PER-90751,33.0,Córdoba,Argentina,swift,.net|laravel,azure fundamentals|scrum master,1.0,Tecnólogo,Frontend,19809.0,Cordoba
+PER-90752,18.0,Concepción,Chile,c#,node.js|vue,cisco ccna,0.0,Tecnólogo,Cloud,22520.0,Concepcion
+PER-90753,18.0,Seattle,Estados Unidos,typescript,.net|node.js,scrum master,0.0,Tecnólogo,Backend,79991.0,Seattle
+PER-90754,36.0,,México,java|swift,spring,,4.0,Técnico,Cloud,15307.0,
+PER-90755,24.0,Puebla,México,swift|typescript,angular,azure fundamentals|cisco ccna,3.0,Tecnólogo,Ciberseguridad,15382.0,Puebla
+PER-90756,27.0,Lima,Perú,go|scala,.net,gcp ace|scrum master,3.0,Posgrado,Frontend,22026.0,Lima
+PER-90757,28.0,Austin,Estados Unidos,javascript|python,angular,azure fundamentals,4.0,Técnico,DevOps,66967.0,Austin
+PER-90758,32.0,Cali,Colombia,php|swift,.net|fastapi,scrum master,1.0,Pregrado,Backend,10450.0,Cali
+PER-90759,29.0,Santiago,Chile,go|kotlin|scala,spark,aws ccp,3.0,Tecnólogo,IA,16725.0,Santiago
+PER-90760,32.0,Miami,Estados Unidos,kotlin|typescript,flask|react,gcp ace,4.0,Posgrado,Frontend,95734.0,Miami
+PER-90761,29.0,,España,c#|kotlin|swift,fastapi|vue,gcp ace,4.0,Autodidacta,DevOps,38352.0,
+PER-90762,35.0,Cartagena,Colombia,scala,fastapi,none|scrum master,3.0,Autodidacta,Cloud,18119.0,Cartagena
+PER-90763,28.0,Rosario,Argentina,c#,vue,azure fundamentals,4.0,Tecnólogo,IA,20939.0,Rosario
+PER-90764,32.0,Santiago,Chile,go|php,.net|angular,gcp ace|none,0.0,Tecnólogo,Backend,28605.0,Santiago
+PER-90765,28.0,Buenos Aires,Argentina,go|r|typescript,react,gcp ace,2.0,Pregrado,Ciberseguridad,26944.0,Buenos Aires
+PER-90766,24.0,Cusco,Perú,go|r,.net|spark,azure fundamentals,1.0,Técnico,Ciberseguridad,22004.0,Cusco
+PER-90767,21.0,Cusco,Perú,go|kotlin,react,azure fundamentals,3.0,Posgrado,IA,16077.0,Cusco
+PER-90768,24.0,Cali,Colombia,java|r|typescript,django|react,gcp ace|none,0.0,Tecnólogo,IA,9514.0,Cali
+PER-90769,27.0,Miami,Estados Unidos,php,flask|react,scrum master,5.0,Tecnólogo,Backend,69160.0,Miami
+PER-90770,28.0,Rosario,Argentina,javascript|php|swift,django|react,azure fundamentals,3.0,Posgrado,Ciberseguridad,28757.0,Rosario
+PER-90771,33.0,Lima,Perú,javascript|scala,spark,gcp ace|none,5.0,Técnico,Data_Science,13398.0,Lima
+PER-90772,25.0,Córdoba,Argentina,javascript,.net|angular,aws ccp|cisco ccna,1.0,Técnico,Frontend,23601.0,Cordoba
+PER-90773,27.0,,Colombia,c#|kotlin,django,azure fundamentals|cisco ccna,2.0,Pregrado,Backend,19283.0,
+PER-90774,33.0,,Perú,go|kotlin|python,vue,azure fundamentals,1.0,Autodidacta,IA,18782.0,
+PER-90775,21.0,Valencia,España,c#|java,vue,azure fundamentals|none,3.0,Técnico,Frontend,26694.0,Valencia
+PER-90776,23.0,Cartagena,Colombia,kotlin|scala,flask,gcp ace|scrum master,0.0,Autodidacta,Ciberseguridad,19715.0,Cartagena
+PER-90777,28.0,Buenos Aires,Argentina,c#|typescript,django|node.js,cisco ccna|gcp ace,2.0,Tecnólogo,DevOps,20928.0,Buenos Aires
+PER-90778,25.0,Arequipa,Perú,c#|python,laravel,azure fundamentals,1.0,Autodidacta,Ciberseguridad,28455.0,Arequipa
+PER-90779,33.0,Miami,Estados Unidos,go|javascript,spring,aws ccp,2.0,Tecnólogo,Frontend,109745.0,Miami
+PER-90780,20.0,Guadalajara,México,javascript|python,django|spark,none|scrum master,2.0,Tecnólogo,Backend,15605.0,Guadalajara
+PER-90781,29.0,Rosario,Argentina,java|javascript,angular,aws ccp,2.0,Tecnólogo,IA,15736.0,Rosario
+PER-90782,33.0,Lima,Perú,javascript|python,fastapi|vue,aws ccp,0.0,Técnico,Backend,22273.0,Lima
+PER-90783,27.0,Monterrey,México,php|swift,.net|flask,gcp ace,0.0,Posgrado,Data_Science,15328.0,Monterrey
+PER-90784,23.0,New York,Estados Unidos,java|swift|typescript,react|spring,azure fundamentals|cisco ccna,2.0,Técnico,Cloud,73401.0,New York
+PER-90785,23.0,,Colombia,go,django|vue,aws ccp|gcp ace,0.0,Tecnólogo,Backend,10068.0,
+PER-90786,38.0,Seattle,Estados Unidos,python,spring,azure fundamentals|cisco ccna,0.0,Pregrado,IA,107759.0,Seattle
+PER-90787,30.0,Puebla,México,python,django|flask,cisco ccna,4.0,Técnico,Backend,26245.0,Puebla
+PER-90788,35.0,Bogotá,Colombia,c#|kotlin,fastapi|flask,aws ccp,3.0,Posgrado,Cloud,14090.0,Bogota
+PER-90789,22.0,,Chile,c#|scala,.net|spring,azure fundamentals|none,2.0,Autodidacta,IA,16767.0,
+PER-90790,35.0,Buenos Aires,Argentina,java|scala,spark|spring,,1.0,Posgrado,IA,19278.0,Buenos Aires
+PER-90791,29.0,Guadalajara,México,c#|php,laravel,azure fundamentals|scrum master,2.0,Técnico,Cloud,18563.0,Guadalajara
+PER-90792,38.0,Arequipa,Perú,c#|javascript|kotlin,.net|angular,,5.0,Tecnólogo,Ciberseguridad,26457.0,Arequipa
+PER-90793,34.0,Cali,Colombia,javascript|typescript,react,gcp ace,4.0,Pregrado,Data_Science,18341.0,Cali
+PER-90794,18.0,Lima,Perú,go|java|typescript,spark,gcp ace|scrum master,0.0,Autodidacta,Backend,14441.0,Lima
+PER-90795,32.0,Monterrey,México,go|kotlin|swift,vue,aws ccp|scrum master,0.0,Técnico,DevOps,25011.0,Monterrey
+PER-90796,26.0,Austin,Estados Unidos,python|swift,spark|vue,,6.0,Pregrado,Cloud,68048.0,Austin
+PER-90797,25.0,Arequipa,Perú,c#,fastapi,azure fundamentals,3.0,Pregrado,IA,26401.0,Arequipa
+PER-90798,20.0,New York,Estados Unidos,r|swift,spring,aws ccp,0.0,Pregrado,DevOps,105946.0,New York
+PER-90799,18.0,Rosario,Argentina,typescript,node.js|spark,scrum master,0.0,Autodidacta,Frontend,18180.0,Rosario
+PER-90800,29.0,Seattle,Estados Unidos,go|python|typescript,spark,aws ccp|none,4.0,Pregrado,Ciberseguridad,89191.0,Seattle
+PER-90801,28.0,Buenos Aires,Argentina,c#|scala|typescript,flask,cisco ccna|gcp ace,3.0,Autodidacta,BI_Analytics,32786.0,Buenos Aires
+PER-90802,27.0,Cartagena,Colombia,python|typescript,angular|spark,cisco ccna|scrum master,4.0,Tecnólogo,DevOps,19242.0,Cartagena
+PER-90803,30.0,New York,Estados Unidos,typescript,vue,azure fundamentals,4.0,Tecnólogo,Ciberseguridad,96414.0,New York
+PER-90804,25.0,Barcelona,España,go|php|scala,fastapi|react,aws ccp,4.0,Posgrado,Ciberseguridad,65652.0,Barcelona
+PER-90805,18.0,Córdoba,Argentina,go|javascript|swift,.net,azure fundamentals|gcp ace,0.0,Tecnólogo,DevOps,19092.0,Cordoba
+PER-90806,28.0,Buenos Aires,Argentina,c#|scala,laravel|spring,gcp ace,3.0,Pregrado,DevOps,18367.0,Buenos Aires
+PER-90807,22.0,Buenos Aires,Argentina,go|kotlin,laravel,azure fundamentals,1.0,Pregrado,DevOps,26080.0,Buenos Aires
+PER-90808,29.0,Miami,Estados Unidos,java|typescript,django|laravel,cisco ccna,4.0,Posgrado,Data_Science,141330.0,Miami
+PER-90809,29.0,Arequipa,Perú,python|swift,spark,aws ccp|azure fundamentals,4.0,Tecnólogo,BI_Analytics,18476.0,Arequipa
+PER-90810,34.0,New York,Estados Unidos,c#,flask|node.js,none|scrum master,5.0,Autodidacta,Frontend,151709.0,New York
+PER-90811,31.0,Sevilla,España,javascript|r|typescript,flask,cisco ccna|none,0.0,Posgrado,BI_Analytics,33371.0,Sevilla
+PER-90812,23.0,Santiago,Chile,go|r|typescript,laravel,gcp ace,1.0,Autodidacta,Ciberseguridad,37442.0,Santiago
+PER-90813,25.0,Austin,Estados Unidos,c#,.net|node.js,gcp ace|scrum master,4.0,Técnico,IA,72763.0,Austin
+PER-90814,24.0,Valparaíso,Chile,c#|kotlin|php,flask,cisco ccna,1.0,Tecnólogo,BI_Analytics,31068.0,Valparaiso
+PER-90815,23.0,Medellín,Colombia,r|swift,django,gcp ace,0.0,Pregrado,IA,18221.0,Medellin
+PER-90816,25.0,Buenos Aires,Argentina,r|swift,vue,gcp ace,2.0,Tecnólogo,DevOps,14453.0,Buenos Aires
+PER-90817,36.0,Cartagena,Colombia,javascript|kotlin,fastapi,cisco ccna,1.0,Tecnólogo,Data_Science,7459.0,Cartagena
+PER-90818,24.0,Córdoba,Argentina,python|r,laravel,gcp ace,0.0,Tecnólogo,DevOps,26015.0,Cordoba
+PER-90819,23.0,,México,java|typescript,angular|vue,aws ccp|scrum master,1.0,Pregrado,Ciberseguridad,17910.0,
+PER-90820,27.0,Arequipa,Perú,kotlin|r,angular|react,aws ccp,4.0,Autodidacta,Data_Science,21075.0,Arequipa
+PER-90821,35.0,Guadalajara,México,c#|javascript|kotlin,django|react,scrum master,1.0,Tecnólogo,BI_Analytics,18555.0,Guadalajara
+PER-90822,32.0,Rosario,Argentina,go|php|scala,fastapi|vue,,0.0,Tecnólogo,Frontend,19638.0,Rosario
+PER-90823,37.0,,Argentina,scala|typescript,node.js,cisco ccna|scrum master,0.0,Pregrado,Backend,19683.0,
+PER-90824,26.0,Barcelona,España,swift,.net|laravel,none,4.0,Pregrado,DevOps,45571.0,Barcelona
+PER-90825,29.0,Arequipa,Perú,typescript,node.js|spring,cisco ccna|gcp ace,2.0,Autodidacta,Cloud,30834.0,Arequipa
+PER-90826,28.0,Rosario,Argentina,c#|python,spring,gcp ace,2.0,Tecnólogo,DevOps,23641.0,Rosario
+PER-90827,41.0,Valparaíso,Chile,go|java|r,spark,aws ccp,0.0,Tecnólogo,Cloud,33164.0,Valparaiso
+PER-90828,33.0,Arequipa,Perú,c#|kotlin,laravel,gcp ace,2.0,Tecnólogo,Data_Science,24989.0,Arequipa
+PER-90829,23.0,Barcelona,España,c#|r,spark|spring,aws ccp|scrum master,3.0,Tecnólogo,BI_Analytics,35821.0,Barcelona
+PER-90830,29.0,Monterrey,México,swift,react,scrum master,4.0,Autodidacta,Backend,20974.0,Monterrey
+PER-90831,31.0,Barcelona,España,c#|r|swift,vue,gcp ace,0.0,Tecnólogo,Frontend,33821.0,Barcelona
+PER-90832,26.0,Cartagena,Colombia,c#|go|python,fastapi,azure fundamentals|none,5.0,Autodidacta,Cloud,15120.0,Cartagena
+PER-90833,28.0,Sevilla,España,python,laravel|vue,aws ccp,3.0,Pregrado,DevOps,33113.0,Sevilla
+PER-90834,26.0,Valparaíso,Chile,kotlin|typescript,fastapi|vue,azure fundamentals,1.0,Posgrado,Frontend,34880.0,Valparaiso
+PER-90835,33.0,Rosario,Argentina,c#|php|scala,react,aws ccp,1.0,Tecnólogo,Frontend,24433.0,Rosario
+PER-90836,21.0,Santiago,Chile,go|python,django|fastapi,aws ccp,1.0,Tecnólogo,Cloud,19798.0,Santiago
+PER-90837,18.0,Lima,Perú,c#|java|scala,node.js,gcp ace,0.0,Tecnólogo,Frontend,22453.0,Lima
+PER-90838,37.0,Santiago,Chile,javascript|r,angular|fastapi,azure fundamentals,2.0,Autodidacta,Ciberseguridad,23748.0,Santiago
+PER-90839,28.0,Buenos Aires,Argentina,r|scala|typescript,angular,aws ccp|none,2.0,Posgrado,Ciberseguridad,31224.0,Buenos Aires
+PER-90840,31.0,Bucaramanga,Colombia,php,flask,,1.0,Autodidacta,Backend,9985.0,Bucaramanga
+PER-90841,32.0,Austin,Estados Unidos,go|python|r,.net|fastapi,cisco ccna|gcp ace,4.0,Posgrado,BI_Analytics,93132.0,Austin
+PER-90842,33.0,Lima,Perú,go|kotlin,.net|angular,azure fundamentals|gcp ace,6.0,Autodidacta,Ciberseguridad,14334.0,Lima
+PER-90843,26.0,Valparaíso,Chile,java|swift,spark,gcp ace,2.0,Autodidacta,DevOps,25946.0,Valparaiso
+PER-90844,21.0,Puebla,México,java|swift,.net,gcp ace,3.0,Tecnólogo,Ciberseguridad,17346.0,Puebla
+PER-90845,26.0,Buenos Aires,Argentina,python|r,vue,aws ccp|none,6.0,Pregrado,IA,15750.0,Buenos Aires
+PER-90846,28.0,Córdoba,Argentina,javascript|typescript,.net|spark,cisco ccna|none,1.0,Autodidacta,Backend,18632.0,Cordoba
+PER-90847,31.0,Cdmx,México,scala,vue,,4.0,Autodidacta,Cloud,15205.0,Cdmx
+PER-90848,29.0,Cusco,Perú,java,vue,aws ccp,2.0,Tecnólogo,Data_Science,10224.0,Cusco
+PER-90849,29.0,San Francisco,Estados Unidos,python,fastapi|spring,aws ccp|azure fundamentals,2.0,Pregrado,DevOps,84000.0,San Francisco
+PER-90850,29.0,Lima,Perú,c#|kotlin|typescript,django,cisco ccna|none,0.0,Autodidacta,IA,31145.0,Lima
+PER-90851,26.0,Cali,Colombia,c#|java|r,flask,azure fundamentals,4.0,Técnico,DevOps,14030.0,Cali
+PER-90852,26.0,Cali,Colombia,go|python,fastapi,aws ccp,1.0,Técnico,Data_Science,13010.0,Cali
+PER-90853,32.0,Guadalajara,México,javascript,angular,aws ccp,5.0,Técnico,IA,27299.0,Guadalajara
+PER-90854,28.0,Buenos Aires,Argentina,swift,laravel,aws ccp,2.0,Tecnólogo,DevOps,26551.0,Buenos Aires
+PER-90855,28.0,Medellín,Colombia,c#|java|swift,fastapi,none|scrum master,4.0,Técnico,BI_Analytics,13245.0,Medellin
+PER-90856,27.0,Seattle,Estados Unidos,javascript|r,django|flask,scrum master,1.0,Tecnólogo,BI_Analytics,139724.0,Seattle
+PER-90857,34.0,Santiago,Chile,c#|scala,angular|spark,gcp ace,1.0,Técnico,Data_Science,22460.0,Santiago
+PER-90858,24.0,Guadalajara,México,scala,flask,cisco ccna,0.0,Pregrado,Ciberseguridad,14538.0,Guadalajara
+PER-90859,34.0,San Francisco,Estados Unidos,c#|javascript|typescript,django,azure fundamentals,4.0,Tecnólogo,IA,86236.0,San Francisco
+PER-90860,19.0,Valparaíso,Chile,javascript|scala,vue,cisco ccna,1.0,Tecnólogo,DevOps,23430.0,Valparaiso
+PER-90861,34.0,Barranquilla,Colombia,c#|scala|swift,vue,azure fundamentals|cisco ccna,4.0,Autodidacta,BI_Analytics,15807.0,Barranquilla
+PER-90862,29.0,Sevilla,España,php,angular|laravel,,1.0,Pregrado,Frontend,43217.0,Sevilla
+PER-90863,27.0,Puebla,México,kotlin|scala|typescript,laravel|react,aws ccp|azure fundamentals,0.0,Pregrado,Ciberseguridad,29106.0,Puebla
+PER-90864,28.0,Guadalajara,México,kotlin|r,vue,none|scrum master,4.0,Técnico,BI_Analytics,14606.0,Guadalajara
+PER-90865,29.0,Seattle,Estados Unidos,java|kotlin|swift,.net|laravel,azure fundamentals,3.0,Autodidacta,Data_Science,76418.0,Seattle
+PER-90866,29.0,Cusco,Perú,php|python|swift,angular|django,,0.0,Posgrado,DevOps,25738.0,Cusco
+PER-90867,29.0,Seattle,Estados Unidos,java,laravel|react,scrum master,3.0,Pregrado,Backend,107389.0,Seattle
+PER-90868,36.0,Medellín,Colombia,python|r,.net|laravel,,2.0,Pregrado,BI_Analytics,7000.0,Medellin
+PER-90869,35.0,Guadalajara,México,php|python,angular|laravel,azure fundamentals|cisco ccna,3.0,Autodidacta,IA,18763.0,Guadalajara
+PER-90870,32.0,Monterrey,México,c#|swift,node.js,aws ccp,1.0,Técnico,Cloud,26834.0,Monterrey
+PER-90871,33.0,Buenos Aires,Argentina,c#|kotlin,.net|spark,none,0.0,Autodidacta,DevOps,17058.0,Buenos Aires
+PER-90872,37.0,Cartagena,Colombia,swift|typescript,.net|flask,aws ccp|scrum master,2.0,Tecnólogo,BI_Analytics,9711.0,Cartagena
+PER-90873,24.0,Valparaíso,Chile,c#|typescript,flask,azure fundamentals,2.0,Pregrado,Frontend,22294.0,Valparaiso
+PER-90874,32.0,Bucaramanga,Colombia,python|scala|typescript,node.js,gcp ace,4.0,Posgrado,Cloud,12242.0,Bucaramanga
+PER-90875,19.0,Austin,Estados Unidos,php|python,fastapi,azure fundamentals,1.0,Posgrado,Frontend,115020.0,Austin
+PER-90876,29.0,Puebla,México,c#,django|spring,azure fundamentals,4.0,Posgrado,BI_Analytics,16577.0,Puebla
+PER-90877,31.0,Cali,Colombia,javascript|typescript,laravel|node.js,cisco ccna,4.0,Técnico,Ciberseguridad,17786.0,Cali
+PER-90878,30.0,Barcelona,España,java|kotlin,fastapi,aws ccp|none,5.0,Autodidacta,DevOps,44803.0,Barcelona
+PER-90879,27.0,Bucaramanga,Colombia,r,node.js,aws ccp,4.0,Pregrado,BI_Analytics,16690.0,Bucaramanga
+PER-90880,38.0,Lima,Perú,c#|javascript,vue,scrum master,2.0,Pregrado,DevOps,16916.0,Lima
+PER-90881,25.0,Bogotá,Colombia,java|kotlin,.net|spark,scrum master,2.0,Técnico,DevOps,9388.0,Bogota
+PER-90882,34.0,Barcelona,España,c#|python,.net|react,azure fundamentals|gcp ace,5.0,Pregrado,Frontend,41506.0,Barcelona
+PER-90883,23.0,Madrid,España,php,vue,azure fundamentals|none,3.0,Tecnólogo,Data_Science,34743.0,Madrid
+PER-90884,23.0,Miami,Estados Unidos,c#,react|vue,azure fundamentals,2.0,Técnico,BI_Analytics,65759.0,Miami
+PER-90885,30.0,Rosario,Argentina,kotlin|r,.net|vue,azure fundamentals,0.0,Posgrado,IA,30707.0,Rosario
+PER-90886,25.0,Rosario,Argentina,swift,react|vue,cisco ccna,2.0,Autodidacta,Cloud,22667.0,Rosario
+PER-90887,30.0,Monterrey,México,r|swift,laravel,gcp ace|scrum master,2.0,Tecnólogo,Backend,14734.0,Monterrey
+PER-90888,32.0,Arequipa,Perú,swift|typescript,fastapi,,1.0,Pregrado,BI_Analytics,27366.0,Arequipa
+PER-90889,34.0,Cusco,Perú,kotlin|python|swift,fastapi|vue,,1.0,Autodidacta,Data_Science,20794.0,Cusco
+PER-90890,45.0,Córdoba,Argentina,c#|java|typescript,angular|fastapi,none|scrum master,5.0,Pregrado,IA,23669.0,Cordoba
+PER-90891,35.0,Cordoba,Argentina,go|python|typescript,angular|flask,,3.0,Posgrado,IA,17213.0,Cordoba
+PER-90892,34.0,Cusco,Perú,c#|typescript,flask|react,aws ccp|gcp ace,5.0,Posgrado,Backend,13359.0,Cusco
+PER-90893,27.0,Medellín,Colombia,java|kotlin|php,django,cisco ccna,1.0,Técnico,Frontend,9780.0,Medellin
+PER-90894,28.0,Córdoba,Argentina,go|typescript,.net|spark,gcp ace,3.0,Tecnólogo,Ciberseguridad,13961.0,Cordoba
+PER-90895,26.0,Rosario,Argentina,javascript|python|scala,node.js,scrum master,6.0,Tecnólogo,IA,19326.0,Rosario
+PER-90896,26.0,Valparaíso,Chile,kotlin|php,django|react,azure fundamentals|scrum master,4.0,Tecnólogo,Data_Science,20540.0,Valparaiso
+PER-90897,42.0,Madrid,España,c#|php,.net,aws ccp|gcp ace,7.0,Técnico,Frontend,36016.0,Madrid
+PER-90898,18.0,Córdoba,Argentina,kotlin|r,.net|vue,cisco ccna|gcp ace,0.0,Tecnólogo,IA,17172.0,Cordoba
+PER-90899,23.0,Rosario,Argentina,php|scala,django,,4.0,Técnico,BI_Analytics,20732.0,Rosario
+PER-90900,20.0,Arequipa,Perú,typescript,spark,azure fundamentals|none,1.0,Posgrado,BI_Analytics,25377.0,Arequipa
+PER-90901,24.0,Santiago,Chile,javascript,.net|vue,gcp ace,3.0,Autodidacta,DevOps,19604.0,Santiago
+PER-90902,38.0,Valencia,España,scala,spring,cisco ccna,1.0,Técnico,Ciberseguridad,43416.0,Valencia
+PER-90903,18.0,Seattle,Estados Unidos,java,.net|react,none|scrum master,0.0,Posgrado,Cloud,91338.0,Seattle
+PER-90904,29.0,,Argentina,kotlin|php|python,angular|react,cisco ccna,0.0,Posgrado,Data_Science,25011.0,
+PER-90905,33.0,Bucaramanga,Colombia,kotlin|php,fastapi|flask,azure fundamentals,5.0,Autodidacta,BI_Analytics,10596.0,Bucaramanga
+PER-90906,29.0,Concepción,Chile,c#|typescript,django|flask,gcp ace,5.0,Autodidacta,Frontend,23721.0,Concepcion
+PER-90907,19.0,Miami,Estados Unidos,javascript|php|python,node.js,azure fundamentals,1.0,Pregrado,Cloud,131037.0,Miami
+PER-90908,28.0,Cdmx,México,scala|swift|typescript,spring|vue,gcp ace,2.0,Pregrado,Ciberseguridad,23610.0,Cdmx
+PER-90909,23.0,Cartagena,Colombia,java|python,angular|flask,none|scrum master,5.0,Autodidacta,BI_Analytics,16213.0,Cartagena
+PER-90910,29.0,Barranquilla,Colombia,c#|javascript|typescript,angular|django,scrum master,2.0,Posgrado,Backend,10304.0,Barranquilla
+PER-90911,35.0,Lima,Perú,scala|swift,spring,cisco ccna,4.0,Autodidacta,Data_Science,28020.0,Lima
+PER-90912,25.0,Puebla,México,swift,django,azure fundamentals|none,2.0,Pregrado,Ciberseguridad,13659.0,Puebla
+PER-90913,25.0,Arequipa,Perú,kotlin|php|scala,angular|spark,aws ccp,4.0,Posgrado,Data_Science,31094.0,Arequipa
+PER-90914,31.0,Rosario,Argentina,php|swift|typescript,spark,azure fundamentals,3.0,Técnico,Ciberseguridad,21749.0,Rosario
+PER-90915,35.0,Santiago,Chile,go|swift,django,scrum master,5.0,Tecnólogo,BI_Analytics,15738.0,Santiago
+PER-90916,25.0,Medellín,Colombia,go,laravel,cisco ccna,2.0,Autodidacta,DevOps,14726.0,Medellin
+PER-90917,29.0,Miami,Estados Unidos,php,flask|vue,gcp ace,3.0,Autodidacta,BI_Analytics,106293.0,Miami
+PER-90918,35.0,Madrid,España,java|javascript,react,scrum master,2.0,Técnico,DevOps,47206.0,Madrid
+PER-90919,23.0,San Francisco,Estados Unidos,javascript|kotlin,.net|angular,gcp ace|none,1.0,Posgrado,Backend,122967.0,San Francisco
+PER-90920,30.0,Santiago,Chile,java|scala,node.js|vue,scrum master,0.0,Autodidacta,Data_Science,47617.0,Santiago
+PER-90921,21.0,Seattle,Estados Unidos,javascript|swift,react|spark,cisco ccna|none,2.0,Tecnólogo,Frontend,140417.0,Seattle
+PER-90922,29.0,New York,Estados Unidos,r|scala|swift,.net|node.js,gcp ace,5.0,Tecnólogo,Backend,71627.0,New York
+PER-90923,24.0,Valparaíso,Chile,php|swift,angular,cisco ccna|scrum master,5.0,Pregrado,Cloud,24140.0,Valparaiso
+PER-90924,44.0,Buenos Aires,Argentina,go|java,fastapi|spark,cisco ccna|scrum master,5.0,Técnico,BI_Analytics,15267.0,Buenos Aires
+PER-90925,36.0,Miami,Estados Unidos,c#|kotlin|scala,node.js,scrum master,0.0,Técnico,Frontend,100276.0,Miami
+PER-90926,29.0,Barranquilla,Colombia,kotlin|r,node.js,cisco ccna,0.0,Tecnólogo,Ciberseguridad,13045.0,Barranquilla
+PER-90927,19.0,Cusco,Perú,kotlin|typescript,angular,azure fundamentals,0.0,Pregrado,DevOps,19011.0,Cusco
+PER-90928,30.0,Guadalajara,México,typescript,django|spark,none,3.0,Posgrado,Cloud,12356.0,Guadalajara
+PER-90929,18.0,Guadalajara,México,python|r,angular,gcp ace,0.0,Tecnólogo,IA,14817.0,Guadalajara
+PER-90930,34.0,Arequipa,Perú,scala,angular|fastapi,,3.0,Autodidacta,Frontend,25275.0,Arequipa
+PER-90931,32.0,San Francisco,Estados Unidos,java|typescript,.net|laravel,cisco ccna|gcp ace,3.0,Pregrado,Backend,114149.0,San Francisco
+PER-90932,32.0,,Argentina,php|r,spark|spring,aws ccp,1.0,Técnico,Cloud,17176.0,
+PER-90933,33.0,Concepción,Chile,javascript|r,angular|spring,aws ccp,1.0,Pregrado,Ciberseguridad,27500.0,Concepcion
+PER-90934,29.0,Córdoba,Argentina,java|scala,angular|vue,scrum master,4.0,Tecnólogo,Backend,14536.0,Cordoba
+PER-90935,30.0,Sevilla,España,scala,fastapi|node.js,scrum master,3.0,Tecnólogo,BI_Analytics,38854.0,Sevilla
+PER-90936,18.0,Valparaíso,Chile,c#|python,.net,scrum master,0.0,Tecnólogo,BI_Analytics,25721.0,Valparaiso
+PER-90937,31.0,Lima,Perú,javascript|swift|typescript,django|node.js,azure fundamentals,4.0,Tecnólogo,IA,13040.0,Lima
+PER-90938,18.0,Valencia,España,c#|typescript,django,scrum master,0.0,Técnico,BI_Analytics,28753.0,Valencia
+PER-90939,31.0,,España,javascript|scala,.net|react,aws ccp,5.0,Autodidacta,IA,47678.0,
+PER-90940,38.0,Guadalajara,México,python,angular|flask,aws ccp,3.0,Tecnólogo,Ciberseguridad,18932.0,Guadalajara
+PER-90941,35.0,New York,Estados Unidos,java|typescript,django,aws ccp|cisco ccna,6.0,Tecnólogo,Cloud,108700.0,New York
+PER-90942,32.0,Cdmx,México,javascript|typescript,flask|react,gcp ace|scrum master,3.0,Técnico,Frontend,16261.0,Cdmx
+PER-90943,25.0,Buenos Aires,Argentina,go|typescript,spring,aws ccp,2.0,Técnico,Ciberseguridad,16711.0,Buenos Aires
+PER-90944,36.0,Cordoba,Argentina,javascript|python|swift,flask,cisco ccna|gcp ace,3.0,Posgrado,DevOps,18194.0,Cordoba
+PER-90945,28.0,Sevilla,España,go|java|php,node.js|vue,,3.0,Tecnólogo,Ciberseguridad,35752.0,Sevilla
+PER-90946,31.0,Córdoba,Argentina,go|python,flask|spring,azure fundamentals,1.0,Técnico,Frontend,29653.0,Cordoba
+PER-90947,27.0,,México,java|python|r,.net,,2.0,Pregrado,BI_Analytics,17569.0,
+PER-90948,39.0,Barranquilla,Colombia,php|typescript,spark,aws ccp|scrum master,1.0,Posgrado,Cloud,16001.0,Barranquilla
+PER-90949,39.0,Concepción,Chile,java|python,react|vue,gcp ace,2.0,Posgrado,IA,22232.0,Concepcion
+PER-90950,31.0,New York,Estados Unidos,go|r,django|laravel,aws ccp|azure fundamentals,3.0,Técnico,IA,170872.0,New York
+PER-90951,28.0,Lima,Perú,php,spring,scrum master,5.0,Pregrado,Ciberseguridad,27424.0,Lima
+PER-90952,18.0,Cartagena,Colombia,python,laravel,aws ccp,0.0,Autodidacta,Cloud,9431.0,Cartagena
+PER-90953,20.0,Córdoba,Argentina,c#|scala,laravel,aws ccp,2.0,Tecnólogo,DevOps,16953.0,Cordoba
+PER-90954,34.0,Valencia,España,scala,.net|spring,azure fundamentals,3.0,Pregrado,BI_Analytics,38478.0,Valencia
+PER-90955,31.0,Buenos Aires,Argentina,kotlin|swift,spark,aws ccp|cisco ccna,2.0,Posgrado,DevOps,15374.0,Buenos Aires
+PER-90956,27.0,Rosario,Argentina,typescript,node.js,,6.0,Pregrado,Cloud,15010.0,Rosario
+PER-90957,33.0,Valencia,España,swift,spark,aws ccp,3.0,Posgrado,Cloud,31912.0,Valencia
+PER-90958,31.0,Puebla,México,go|javascript|swift,.net|spark,azure fundamentals,4.0,Tecnólogo,Cloud,15444.0,Puebla
+PER-90959,18.0,Monterrey,México,java|javascript|scala,django|flask,aws ccp|gcp ace,0.0,Pregrado,DevOps,15925.0,Monterrey
+PER-90960,31.0,Monterrey,México,go|javascript|r,angular,,4.0,Tecnólogo,IA,17046.0,Monterrey
+PER-90961,31.0,Madrid,España,go|php|scala,spring,cisco ccna,4.0,Tecnólogo,Cloud,30753.0,Madrid
+PER-90962,24.0,Concepción,Chile,javascript|php|swift,react,gcp ace|none,6.0,Técnico,Backend,21080.0,Concepcion
+PER-90963,37.0,Córdoba,Argentina,go|php,.net|vue,cisco ccna,3.0,Tecnólogo,Frontend,32979.0,Cordoba
+PER-90964,26.0,Rosario,Argentina,javascript,spring,gcp ace,3.0,Técnico,Data_Science,20601.0,Rosario
+PER-90965,33.0,Lima,Perú,kotlin|typescript,laravel|node.js,,3.0,Posgrado,DevOps,24030.0,Lima
+PER-90966,21.0,Valparaíso,Chile,javascript|php,spring|vue,,0.0,Posgrado,Cloud,24878.0,Valparaiso
+PER-90967,22.0,Córdoba,Argentina,java,.net|react,azure fundamentals|scrum master,4.0,Tecnólogo,Ciberseguridad,17473.0,Cordoba
+PER-90968,34.0,Barranquilla,Colombia,php|python|r,angular|laravel,aws ccp|scrum master,3.0,Tecnólogo,Ciberseguridad,13258.0,Barranquilla
+PER-90969,32.0,Córdoba,Argentina,c#|kotlin|typescript,django|laravel,,5.0,Autodidacta,Cloud,17869.0,Cordoba
+PER-90970,28.0,Cdmx,México,c#|kotlin|php,.net,,4.0,Posgrado,Ciberseguridad,18132.0,Cdmx
+PER-90971,38.0,Buenos Aires,Argentina,javascript,laravel,gcp ace,0.0,Posgrado,Frontend,21212.0,Buenos Aires
+PER-90972,30.0,Córdoba,Argentina,go|java|typescript,fastapi|flask,cisco ccna,1.0,Posgrado,IA,34142.0,Cordoba
+PER-90973,23.0,Monterrey,México,go|r|swift,django,aws ccp,0.0,Pregrado,DevOps,13697.0,Monterrey
+PER-90974,35.0,Santiago,Chile,c#|python|scala,.net|angular,scrum master,0.0,Autodidacta,Frontend,22210.0,Santiago
+PER-90975,28.0,Córdoba,Argentina,kotlin|scala,vue,,3.0,Técnico,Frontend,32479.0,Cordoba
+PER-90976,29.0,Monterrey,México,java|python|typescript,flask,gcp ace,5.0,Tecnólogo,Backend,27073.0,Monterrey
+PER-90977,29.0,Arequipa,Perú,c#,.net|spark,,3.0,Autodidacta,Ciberseguridad,17819.0,Arequipa
+PER-90978,26.0,Cusco,Perú,java|typescript,.net|fastapi,cisco ccna|none,3.0,Tecnólogo,Data_Science,14295.0,Cusco
+PER-90979,33.0,Bogotá,Colombia,go|kotlin|php,spark,scrum master,2.0,Autodidacta,IA,15919.0,Bogota
+PER-90980,35.0,Madrid,España,kotlin|r|typescript,spring,aws ccp,2.0,Posgrado,IA,39513.0,Madrid
+PER-90981,39.0,Bucaramanga,Colombia,php|swift,vue,azure fundamentals|scrum master,1.0,Autodidacta,Data_Science,13006.0,Bucaramanga
+PER-90982,29.0,Valparaíso,Chile,javascript|python|r,angular|vue,azure fundamentals,3.0,Autodidacta,BI_Analytics,22637.0,Valparaiso
+PER-90983,18.0,Valparaíso,Chile,java|javascript|typescript,spark,azure fundamentals|gcp ace,0.0,Posgrado,Data_Science,33344.0,Valparaiso
+PER-90984,33.0,Lima,Perú,swift,angular,scrum master,7.0,Posgrado,Frontend,11430.0,Lima
+PER-90985,29.0,Lima,Perú,javascript|swift|typescript,angular,gcp ace,3.0,Tecnólogo,BI_Analytics,26759.0,Lima
+PER-90986,30.0,Puebla,México,go|scala,fastapi,cisco ccna|gcp ace,4.0,Tecnólogo,Ciberseguridad,16087.0,Puebla
+PER-90987,33.0,Cartagena,Colombia,r|scala,spring|vue,,4.0,Autodidacta,Ciberseguridad,17045.0,Cartagena
+PER-90988,18.0,Seattle,Estados Unidos,javascript|php,.net,cisco ccna,0.0,Pregrado,IA,131572.0,Seattle
+PER-90989,44.0,Seattle,Estados Unidos,c#|php,react,scrum master,3.0,Autodidacta,DevOps,95401.0,Seattle
+PER-90990,30.0,Valencia,España,python|scala,node.js|spark,aws ccp|none,0.0,Pregrado,DevOps,36682.0,Valencia
+PER-90991,29.0,New York,Estados Unidos,r|swift,.net|laravel,azure fundamentals|gcp ace,3.0,Tecnólogo,DevOps,91128.0,New York
+PER-90992,39.0,Bogotá,Colombia,javascript|python|r,angular|node.js,aws ccp,2.0,Posgrado,Data_Science,9718.0,Bogota
+PER-90993,18.0,Cali,Colombia,c#|go,django|react,aws ccp|cisco ccna,0.0,Pregrado,Data_Science,9615.0,Cali
+PER-90994,27.0,Cartagena,Colombia,javascript,spark,none|scrum master,0.0,Autodidacta,BI_Analytics,12220.0,Cartagena
+PER-90995,29.0,Austin,Estados Unidos,c#|r|scala,fastapi,scrum master,7.0,Tecnólogo,Cloud,191611.0,Austin
+PER-90996,33.0,Barranquilla,Colombia,go|java,spark,cisco ccna,0.0,Pregrado,IA,12396.0,Barranquilla
+PER-90997,34.0,Barcelona,España,java|javascript,.net|spark,,1.0,Posgrado,DevOps,32405.0,Barcelona
+PER-90998,33.0,Sevilla,España,scala,fastapi,azure fundamentals|none,5.0,Tecnólogo,BI_Analytics,35276.0,Sevilla
+PER-90999,34.0,Valencia,España,javascript|kotlin,react,gcp ace,5.0,Posgrado,Data_Science,38149.0,Valencia
+PER-91000,18.0,Valencia,España,r,django,cisco ccna,0.0,Pregrado,Ciberseguridad,53023.0,Valencia
+PER-91001,27.0,Arequipa,Perú,r,flask|vue,none|scrum master,6.0,Autodidacta,DevOps,21400.0,Arequipa
+PER-91002,21.0,Guadalajara,México,scala|swift,.net,azure fundamentals|scrum master,1.0,Tecnólogo,Data_Science,27108.0,Guadalajara
+PER-91003,25.0,Arequipa,Perú,java|swift|typescript,spark,none,1.0,Técnico,IA,28174.0,Arequipa
+PER-91004,32.0,Santiago,Chile,javascript|typescript,vue,gcp ace,1.0,Pregrado,Cloud,24424.0,Santiago
+PER-91005,32.0,Rosario,Argentina,c#|swift,angular,gcp ace,5.0,Pregrado,DevOps,16904.0,Rosario
+PER-91006,37.0,Puebla,México,python|r,.net,aws ccp|gcp ace,1.0,Tecnólogo,Data_Science,15088.0,Puebla
+PER-91007,31.0,Cusco,Perú,c#,laravel,scrum master,1.0,Tecnólogo,IA,22582.0,Cusco
+PER-91008,24.0,Cusco,Perú,go,fastapi,scrum master,2.0,Tecnólogo,Frontend,21766.0,Cusco
+PER-91009,18.0,Medellín,Colombia,c#|scala|typescript,angular,gcp ace|scrum master,0.0,Autodidacta,IA,9813.0,Medellin
+PER-91010,19.0,Austin,Estados Unidos,python|r,angular|react,gcp ace,1.0,Tecnólogo,DevOps,137499.0,Austin
+PER-91011,19.0,Medellín,Colombia,python,vue,cisco ccna,1.0,Tecnólogo,DevOps,15949.0,Medellin
+PER-91012,30.0,New York,Estados Unidos,r|swift,fastapi|laravel,aws ccp,2.0,Posgrado,DevOps,140854.0,New York
+PER-91013,22.0,New York,Estados Unidos,r|scala,laravel|spark,aws ccp,4.0,Pregrado,Ciberseguridad,140352.0,New York
+PER-91014,32.0,Arequipa,Perú,go|java,react,aws ccp|none,0.0,Autodidacta,BI_Analytics,28250.0,Arequipa
+PER-91015,25.0,Sevilla,España,c#|typescript,fastapi,cisco ccna|none,3.0,Pregrado,Backend,22435.0,Sevilla
+PER-91016,43.0,Puebla,México,c#,flask|spark,scrum master,0.0,Pregrado,IA,23586.0,Puebla
+PER-91017,24.0,New York,Estados Unidos,javascript|typescript,spark,scrum master,3.0,Técnico,Backend,84448.0,New York
+PER-91018,34.0,Rosario,Argentina,kotlin|scala,fastapi,aws ccp|none,2.0,Autodidacta,IA,31589.0,Rosario
+PER-91019,25.0,Valparaíso,Chile,php|python,angular,aws ccp,6.0,Autodidacta,Ciberseguridad,25054.0,Valparaiso
+PER-91020,26.0,Buenos Aires,Argentina,python|r|typescript,.net|spark,azure fundamentals,1.0,Autodidacta,Data_Science,35681.0,Buenos Aires
+PER-91021,22.0,New York,Estados Unidos,python|r|swift,laravel,aws ccp|cisco ccna,1.0,Pregrado,Backend,128192.0,New York
+PER-91022,32.0,Valencia,España,scala,spring,gcp ace|scrum master,5.0,Tecnólogo,DevOps,43636.0,Valencia
+PER-91023,30.0,San Francisco,Estados Unidos,swift|typescript,fastapi,gcp ace,0.0,Posgrado,BI_Analytics,115754.0,San Francisco
+PER-91024,39.0,Guadalajara,México,r|scala|swift,spring,aws ccp|scrum master,3.0,Tecnólogo,Data_Science,26492.0,Guadalajara
+PER-91025,31.0,Monterrey,México,javascript|swift,react,azure fundamentals|none,2.0,Autodidacta,Frontend,30559.0,Monterrey
+PER-91026,25.0,Rosario,Argentina,kotlin|r|typescript,fastapi,cisco ccna,2.0,Pregrado,IA,21235.0,Rosario
+PER-91027,24.0,Cartagena,Colombia,go,django|spark,scrum master,2.0,Autodidacta,Backend,7787.0,Cartagena
+PER-91028,25.0,Seattle,Estados Unidos,r|typescript,spark,none,1.0,Técnico,BI_Analytics,150420.0,Seattle
+PER-91029,34.0,New York,Estados Unidos,java|python|swift,.net,gcp ace,3.0,Pregrado,BI_Analytics,105460.0,New York
+PER-91030,18.0,Valparaíso,Chile,c#|javascript,laravel|vue,aws ccp|cisco ccna,0.0,Autodidacta,IA,31456.0,Valparaiso
+PER-91031,37.0,Rosario,Argentina,java|r,fastapi|laravel,,5.0,Técnico,Ciberseguridad,18016.0,Rosario
+PER-91032,35.0,Austin,Estados Unidos,kotlin|python,django,aws ccp,0.0,Pregrado,Cloud,80764.0,Austin
+PER-91033,32.0,Valencia,España,python|r|typescript,angular|laravel,cisco ccna|none,6.0,Autodidacta,Backend,32122.0,Valencia
+PER-91034,26.0,Lima,Perú,swift|typescript,angular|fastapi,aws ccp,1.0,Autodidacta,BI_Analytics,15412.0,Lima
+PER-91035,23.0,Miami,Estados Unidos,python,react,gcp ace|scrum master,5.0,Autodidacta,IA,107676.0,Miami
+PER-91036,31.0,Monterrey,México,javascript|r,angular|vue,cisco ccna,2.0,Tecnólogo,DevOps,12550.0,Monterrey
+PER-91037,30.0,,Chile,c#|java,laravel|spark,gcp ace,3.0,Tecnólogo,Backend,35951.0,
+PER-91038,25.0,Cartagena,Colombia,c#,.net|node.js,scrum master,4.0,Técnico,Data_Science,10897.0,Cartagena
+PER-91039,23.0,Seattle,Estados Unidos,java|swift,.net|django,gcp ace|scrum master,0.0,Autodidacta,IA,112310.0,Seattle
+PER-91040,33.0,Cali,Colombia,kotlin,spring,aws ccp,3.0,Pregrado,BI_Analytics,15559.0,Cali
+PER-91041,28.0,Santiago,Chile,java|swift,spring,aws ccp|gcp ace,5.0,Pregrado,Frontend,27165.0,Santiago
+PER-91042,37.0,Rosario,Argentina,c#|javascript,angular|vue,aws ccp|scrum master,2.0,Técnico,Frontend,31420.0,Rosario
+PER-91043,33.0,Cali,Colombia,java|javascript,spark|vue,scrum master,0.0,Técnico,Ciberseguridad,10582.0,Cali
+PER-91044,25.0,Rosario,Argentina,c#|java|swift,spring|vue,aws ccp,3.0,Posgrado,Frontend,19780.0,Rosario
+PER-91045,32.0,Puebla,México,python,.net|django,gcp ace,0.0,Tecnólogo,DevOps,33284.0,Puebla
+PER-91046,35.0,Bucaramanga,Colombia,kotlin|php|swift,flask|react,gcp ace|scrum master,1.0,Técnico,Frontend,11530.0,Bucaramanga
+PER-91047,31.0,Cusco,Perú,go|python,spark,azure fundamentals,4.0,Tecnólogo,Backend,17245.0,Cusco
+PER-91048,27.0,Cartagena,Colombia,javascript|typescript,fastapi|flask,azure fundamentals|cisco ccna,1.0,Autodidacta,Cloud,14660.0,Cartagena
+PER-91049,33.0,Córdoba,Argentina,c#,angular|fastapi,aws ccp,2.0,Posgrado,Data_Science,19176.0,Cordoba
+PER-91050,28.0,Concepción,Chile,c#|scala,flask,azure fundamentals|cisco ccna,0.0,Posgrado,BI_Analytics,24763.0,Concepcion
+PER-91051,24.0,Madrid,España,php,laravel,azure fundamentals|cisco ccna,0.0,Autodidacta,Ciberseguridad,34121.0,Madrid
+PER-91052,23.0,Guadalajara,México,java|r,angular,aws ccp,3.0,Pregrado,Cloud,15972.0,Guadalajara
+PER-91053,42.0,Cartagena,Colombia,go|java,fastapi|node.js,aws ccp|azure fundamentals,3.0,Tecnólogo,Cloud,12244.0,Cartagena
+PER-91054,31.0,Bucaramanga,Colombia,php|typescript,django|fastapi,azure fundamentals|gcp ace,3.0,Pregrado,DevOps,9436.0,Bucaramanga
+PER-91055,27.0,Austin,Estados Unidos,php|scala,fastapi|node.js,gcp ace|scrum master,1.0,Tecnólogo,DevOps,108472.0,Austin
+PER-91056,26.0,Valencia,España,c#|kotlin,django,gcp ace|scrum master,1.0,Posgrado,BI_Analytics,51414.0,Valencia
+PER-91057,31.0,Barcelona,España,go|r,spark,aws ccp,1.0,Posgrado,Backend,27850.0,Barcelona
+PER-91058,35.0,Lima,Perú,go|python|typescript,django,aws ccp,6.0,Tecnólogo,BI_Analytics,31735.0,Lima
+PER-91059,18.0,Santiago,Chile,kotlin|php,spark,aws ccp,0.0,Tecnólogo,IA,41078.0,Santiago
+PER-91060,18.0,Bucaramanga,Colombia,kotlin|php|scala,fastapi|spark,cisco ccna,0.0,Posgrado,Frontend,9419.0,Bucaramanga
+PER-91061,33.0,Lima,Perú,javascript|typescript,react,aws ccp|azure fundamentals,2.0,Pregrado,BI_Analytics,23404.0,Lima
+PER-91062,19.0,Rosario,Argentina,javascript|kotlin,react,azure fundamentals,1.0,Posgrado,Data_Science,11561.0,Rosario
+PER-91063,33.0,Lima,Perú,c#|php,fastapi,,1.0,Posgrado,Cloud,13020.0,Lima
+PER-91064,22.0,Puebla,México,c#|go,django|vue,aws ccp,1.0,Posgrado,BI_Analytics,12029.0,Puebla
+PER-91065,26.0,Valparaíso,Chile,go|java,spark,scrum master,2.0,Técnico,DevOps,28240.0,Valparaiso
+PER-91066,33.0,Rosario,Argentina,go|javascript|typescript,.net,aws ccp|gcp ace,0.0,Pregrado,Cloud,22023.0,Rosario
+PER-91067,27.0,Cdmx,México,typescript,laravel,aws ccp|azure fundamentals,3.0,Pregrado,Backend,29227.0,Cdmx
+PER-91068,22.0,Buenos Aires,Argentina,javascript|kotlin,laravel|vue,gcp ace,4.0,Técnico,Frontend,14016.0,Buenos Aires
+PER-91069,34.0,Buenos Aires,Argentina,python,django|vue,azure fundamentals,3.0,Pregrado,IA,31204.0,Buenos Aires
+PER-91070,26.0,Concepcion,Chile,swift,spark,aws ccp,4.0,Autodidacta,IA,23067.0,Concepcion
+PER-91071,26.0,Córdoba,Argentina,c#|java,angular,scrum master,1.0,Pregrado,Ciberseguridad,19471.0,Cordoba
+PER-91072,34.0,Sevilla,España,kotlin|python,flask,azure fundamentals,6.0,Técnico,Frontend,37083.0,Sevilla
+PER-91073,38.0,Rosario,Argentina,python,node.js,scrum master,2.0,Autodidacta,Frontend,18425.0,Rosario
+PER-91074,25.0,Monterrey,México,c#|go|swift,node.js,azure fundamentals|scrum master,5.0,Técnico,DevOps,27052.0,Monterrey
+PER-91075,39.0,San Francisco,Estados Unidos,javascript|php|python,.net|react,aws ccp,3.0,Tecnólogo,Cloud,86942.0,San Francisco
+PER-91076,23.0,Arequipa,Perú,c#,react,,2.0,Posgrado,Backend,15685.0,Arequipa
+PER-91077,30.0,Lima,Perú,typescript,.net|node.js,scrum master,3.0,Tecnólogo,Ciberseguridad,20717.0,Lima
+PER-91078,39.0,Bucaramanga,Colombia,javascript,fastapi,cisco ccna,6.0,Autodidacta,DevOps,14100.0,Bucaramanga
+PER-91079,23.0,Guadalajara,México,php|python,spark,aws ccp,2.0,Posgrado,Data_Science,12673.0,Guadalajara
+PER-91080,39.0,Concepción,Chile,php|r|swift,spark|vue,aws ccp,1.0,Tecnólogo,IA,38553.0,Concepcion
+PER-91081,32.0,Miami,Estados Unidos,go,.net|vue,cisco ccna|scrum master,2.0,Técnico,BI_Analytics,104678.0,Miami
+PER-91082,31.0,Cdmx,México,scala,vue,gcp ace,2.0,Autodidacta,Frontend,20719.0,Cdmx
+PER-91083,23.0,San Francisco,Estados Unidos,c#|php,django,azure fundamentals|gcp ace,3.0,Posgrado,Ciberseguridad,81019.0,San Francisco
+PER-91084,20.0,Miami,Estados Unidos,c#|kotlin,.net|angular,gcp ace,1.0,Pregrado,Frontend,179132.0,Miami
+PER-91085,25.0,Cusco,Perú,php,fastapi,scrum master,4.0,Técnico,Cloud,15501.0,Cusco
+PER-91086,25.0,Valparaíso,Chile,r,spring,aws ccp|cisco ccna,4.0,Tecnólogo,BI_Analytics,26111.0,Valparaiso
+PER-91087,26.0,Barcelona,España,javascript|php|r,flask,,4.0,Autodidacta,BI_Analytics,32299.0,Barcelona
+PER-91088,30.0,Cartagena,Colombia,go|javascript,angular|django,aws ccp,2.0,Técnico,DevOps,15282.0,Cartagena
+PER-91089,45.0,Córdoba,Argentina,python,node.js,none|scrum master,1.0,Autodidacta,DevOps,27485.0,Cordoba
+PER-91090,35.0,Cartagena,Colombia,javascript|swift,spark,scrum master,1.0,Tecnólogo,Cloud,7000.0,Cartagena
+PER-91091,18.0,Sevilla,España,php|r|swift,spark,azure fundamentals|scrum master,0.0,Tecnólogo,BI_Analytics,50138.0,Sevilla
+PER-91092,32.0,Concepción,Chile,r,node.js,gcp ace,4.0,Posgrado,Ciberseguridad,30995.0,Concepcion
+PER-91093,26.0,Madrid,España,r,.net|fastapi,cisco ccna,0.0,Posgrado,IA,60525.0,Madrid
+PER-91094,20.0,Valencia,España,javascript|kotlin,spark|spring,aws ccp|azure fundamentals,1.0,Pregrado,BI_Analytics,43174.0,Valencia
+PER-91095,19.0,Concepción,Chile,php,angular,aws ccp|scrum master,1.0,Autodidacta,DevOps,23669.0,Concepcion
+PER-91096,31.0,Cdmx,México,c#|scala,.net|fastapi,cisco ccna,0.0,Técnico,DevOps,16581.0,Cdmx
+PER-91097,31.0,Bogotá,Colombia,typescript,laravel,aws ccp|azure fundamentals,3.0,Autodidacta,IA,12058.0,Bogota
+PER-91098,29.0,Miami,Estados Unidos,kotlin|scala|typescript,angular|laravel,aws ccp|none,0.0,Posgrado,IA,65584.0,Miami
+PER-91099,32.0,New York,Estados Unidos,c#|scala,laravel,aws ccp,5.0,Pregrado,Data_Science,128627.0,New York
+PER-91100,25.0,Rosario,Argentina,javascript|php,react|vue,aws ccp,1.0,Autodidacta,Data_Science,15604.0,Rosario
+PER-91101,27.0,Monterrey,México,java|python|swift,angular,,4.0,Tecnólogo,Frontend,22851.0,Monterrey
+PER-91102,32.0,Concepción,Chile,c#|r|swift,node.js,cisco ccna|gcp ace,3.0,Tecnólogo,BI_Analytics,35756.0,Concepcion
+PER-91103,25.0,San Francisco,Estados Unidos,r|swift,django|fastapi,scrum master,3.0,Tecnólogo,Frontend,84290.0,San Francisco
+PER-91104,37.0,Concepción,Chile,python,.net,azure fundamentals,0.0,Posgrado,Cloud,27790.0,Concepcion
+PER-91105,27.0,Arequipa,Perú,typescript,fastapi|vue,gcp ace|none,6.0,Pregrado,BI_Analytics,27865.0,Arequipa
+PER-91106,22.0,Sevilla,España,java|swift,react|spark,cisco ccna,1.0,Pregrado,DevOps,35774.0,Sevilla
+PER-91107,29.0,Miami,Estados Unidos,kotlin|typescript,spring,aws ccp,4.0,Pregrado,Cloud,165621.0,Miami
+PER-91108,34.0,Lima,Perú,go|kotlin|scala,angular|react,,0.0,Posgrado,Frontend,14878.0,Lima
+PER-91109,35.0,Cali,Colombia,r|swift,fastapi|node.js,aws ccp|none,4.0,Técnico,Data_Science,24120.0,Cali
+PER-91110,25.0,San Francisco,Estados Unidos,go|scala,django,cisco ccna,3.0,Pregrado,Ciberseguridad,106381.0,San Francisco
+PER-91111,35.0,Cusco,Perú,go|java,.net|node.js,,2.0,Autodidacta,DevOps,18389.0,Cusco
+PER-91112,20.0,Valparaíso,Chile,java|r,spring,scrum master,2.0,Tecnólogo,Ciberseguridad,38265.0,Valparaiso
+PER-91113,31.0,Cusco,Perú,c#|kotlin|scala,django|flask,azure fundamentals|none,0.0,Posgrado,Frontend,15838.0,Cusco
+PER-91114,27.0,Sevilla,España,python|scala,.net|spark,,1.0,Autodidacta,Cloud,31186.0,Sevilla
+PER-91115,32.0,Guadalajara,México,c#|kotlin|typescript,angular|flask,aws ccp|cisco ccna,1.0,Técnico,Cloud,13773.0,Guadalajara
+PER-91116,36.0,San Francisco,Estados Unidos,go|javascript,fastapi|laravel,gcp ace,0.0,Pregrado,Frontend,69545.0,San Francisco
+PER-91117,24.0,Valparaíso,Chile,typescript,node.js|spring,gcp ace|scrum master,0.0,Técnico,Ciberseguridad,20210.0,Valparaiso
+PER-91118,18.0,Madrid,España,c#|kotlin,django,,0.0,Autodidacta,BI_Analytics,32593.0,Madrid
+PER-91119,41.0,Buenos Aires,Argentina,r|scala,angular|fastapi,scrum master,4.0,Tecnólogo,Frontend,19472.0,Buenos Aires
+PER-91120,30.0,Puebla,México,go,react,cisco ccna,0.0,Posgrado,IA,31903.0,Puebla
+PER-91121,34.0,Austin,Estados Unidos,javascript|php,angular|spark,azure fundamentals,3.0,Autodidacta,Backend,109883.0,Austin
+PER-91122,29.0,Bogota,Colombia,c#|java,angular|fastapi,gcp ace,3.0,Tecnólogo,Cloud,10006.0,Bogota
+PER-91123,26.0,Córdoba,Argentina,c#|typescript,.net|react,aws ccp|azure fundamentals,1.0,Técnico,DevOps,24417.0,Cordoba
+PER-91124,31.0,Austin,Estados Unidos,c#|php,laravel,azure fundamentals|cisco ccna,3.0,Tecnólogo,IA,171291.0,Austin
+PER-91125,25.0,New York,Estados Unidos,java|kotlin|typescript,spark,,2.0,Posgrado,BI_Analytics,78433.0,New York
+PER-91126,19.0,Barranquilla,Colombia,kotlin,react|spark,cisco ccna|gcp ace,1.0,Técnico,Frontend,17126.0,Barranquilla
+PER-91127,22.0,Guadalajara,México,typescript,.net|spark,aws ccp,1.0,Técnico,Frontend,25689.0,Guadalajara
+PER-91128,43.0,Sevilla,España,r|scala,node.js,,3.0,Posgrado,Cloud,40078.0,Sevilla
+PER-91129,32.0,New York,Estados Unidos,c#|scala,angular|vue,aws ccp,2.0,Tecnólogo,Cloud,110175.0,New York
+PER-91130,24.0,Guadalajara,México,kotlin,.net,aws ccp|azure fundamentals,2.0,Técnico,DevOps,19342.0,Guadalajara
+PER-91131,29.0,Cdmx,México,java|swift,spark|vue,,0.0,Tecnólogo,Backend,14429.0,Cdmx
+PER-91132,22.0,Arequipa,Perú,kotlin|php|r,fastapi|spark,scrum master,2.0,Autodidacta,BI_Analytics,12362.0,Arequipa
+PER-91133,30.0,Barranquilla,Colombia,c#|kotlin|r,angular|node.js,gcp ace|none,5.0,Posgrado,IA,11303.0,Barranquilla
+PER-91134,23.0,Monterrey,México,java|kotlin|php,django|fastapi,aws ccp,4.0,Autodidacta,DevOps,23535.0,Monterrey
+PER-91135,28.0,Bucaramanga,Colombia,javascript,vue,azure fundamentals|none,2.0,Técnico,Ciberseguridad,9335.0,Bucaramanga
+PER-91136,31.0,Medellín,Colombia,javascript|python|typescript,angular|vue,azure fundamentals|scrum master,3.0,Técnico,BI_Analytics,13597.0,Medellin
+PER-91137,29.0,Lima,Perú,kotlin|python,fastapi|spring,azure fundamentals,5.0,Autodidacta,Backend,25219.0,Lima
+PER-91138,24.0,Córdoba,Argentina,c#|java|python,django|spring,none|scrum master,0.0,Tecnólogo,Cloud,22944.0,Cordoba
+PER-91139,31.0,Valparaíso,Chile,javascript|swift|typescript,vue,scrum master,0.0,Técnico,Data_Science,35771.0,Valparaiso
+PER-91140,28.0,Medellin,Colombia,scala,flask,,3.0,Autodidacta,Frontend,10864.0,Medellin
+PER-91141,21.0,Barcelona,España,c#,fastapi|node.js,scrum master,0.0,Pregrado,IA,39770.0,Barcelona
+PER-91142,29.0,Barranquilla,Colombia,go,node.js,gcp ace,3.0,Pregrado,Data_Science,12696.0,Barranquilla
+PER-91143,31.0,Concepción,Chile,c#|go|php,django|vue,azure fundamentals|cisco ccna,1.0,Técnico,Cloud,22678.0,Concepcion
+PER-91144,24.0,Puebla,México,c#|swift,angular,cisco ccna,3.0,Pregrado,Data_Science,25791.0,Puebla
+PER-91145,25.0,Medellín,Colombia,scala|swift,spring,gcp ace,2.0,Autodidacta,IA,7791.0,Medellin
+PER-91146,31.0,Guadalajara,México,java,node.js,aws ccp,5.0,Posgrado,Backend,11581.0,Guadalajara
+PER-91147,27.0,,Argentina,go,.net|vue,gcp ace|none,1.0,Autodidacta,Frontend,14827.0,
+PER-91148,25.0,Bucaramanga,Colombia,kotlin|python|scala,.net|node.js,azure fundamentals|none,3.0,Pregrado,BI_Analytics,7728.0,Bucaramanga
+PER-91149,36.0,Austin,Estados Unidos,c#|go|r,.net|spring,scrum master,4.0,Posgrado,Backend,104224.0,Austin
+PER-91150,29.0,Arequipa,Perú,python,laravel,aws ccp|none,4.0,Técnico,IA,14007.0,Arequipa
+PER-91151,23.0,Barcelona,España,c#|php,spark|spring,azure fundamentals,0.0,Pregrado,BI_Analytics,49030.0,Barcelona
+PER-91152,34.0,Puebla,México,c#|javascript|swift,flask,none|scrum master,4.0,Posgrado,Cloud,17048.0,Puebla
+PER-91153,18.0,Barranquilla,Colombia,swift,angular|spark,aws ccp|azure fundamentals,0.0,Tecnólogo,Ciberseguridad,13504.0,Barranquilla
+PER-91154,23.0,Buenos Aires,Argentina,go|r|typescript,spark,,1.0,Tecnólogo,IA,17223.0,Buenos Aires
+PER-91155,38.0,Bogotá,Colombia,javascript|python|r,react,,4.0,Tecnólogo,IA,14420.0,Bogota
+PER-91156,25.0,Austin,Estados Unidos,go|php,django,azure fundamentals|gcp ace,5.0,Técnico,BI_Analytics,71438.0,Austin
+PER-91157,34.0,Valparaíso,Chile,go|swift,angular|fastapi,azure fundamentals,2.0,Autodidacta,IA,33239.0,Valparaiso
+PER-91158,27.0,Santiago,Chile,kotlin|python|r,.net|angular,azure fundamentals|gcp ace,4.0,Posgrado,Data_Science,36726.0,Santiago
+PER-91159,25.0,Cusco,Perú,go|kotlin|typescript,fastapi|vue,scrum master,0.0,Tecnólogo,Frontend,13128.0,Cusco
+PER-91160,28.0,,España,kotlin,angular|spark,azure fundamentals|scrum master,1.0,Autodidacta,BI_Analytics,57720.0,
+PER-91161,22.0,New York,Estados Unidos,php|scala|swift,fastapi|react,,3.0,Posgrado,Frontend,62080.0,New York
+PER-91162,40.0,Valparaíso,Chile,go|r,laravel|spring,cisco ccna|scrum master,2.0,Posgrado,Backend,36247.0,Valparaiso
+PER-91163,32.0,Rosario,Argentina,go,spark,aws ccp,0.0,Posgrado,BI_Analytics,14045.0,Rosario
+PER-91164,20.0,Arequipa,Perú,php|python|swift,.net|spring,gcp ace,1.0,Tecnólogo,Data_Science,15029.0,Arequipa
+PER-91165,31.0,Medellín,Colombia,c#|go,fastapi,azure fundamentals,2.0,Pregrado,IA,8808.0,Medellin
+PER-91166,18.0,Cartagena,Colombia,java,.net|react,,0.0,Técnico,Ciberseguridad,8912.0,Cartagena
+PER-91167,24.0,Valencia,España,php,react,aws ccp|gcp ace,6.0,Pregrado,Frontend,54289.0,Valencia
+PER-91168,32.0,Santiago,Chile,javascript|r,fastapi|laravel,,0.0,Posgrado,BI_Analytics,22914.0,Santiago
+PER-91169,29.0,Monterrey,México,javascript,react|spark,scrum master,4.0,Autodidacta,DevOps,17549.0,Monterrey
+PER-91170,18.0,Concepción,Chile,go|r,flask|react,gcp ace|scrum master,0.0,Pregrado,Backend,46057.0,Concepcion
+PER-91171,30.0,Santiago,Chile,c#|php|typescript,spring|vue,scrum master,2.0,Pregrado,BI_Analytics,39085.0,Santiago
+PER-91172,39.0,Valencia,España,r|scala,vue,scrum master,2.0,Posgrado,Cloud,31900.0,Valencia
+PER-91173,23.0,Valparaíso,Chile,swift|typescript,spark,cisco ccna|none,2.0,Pregrado,Data_Science,17839.0,Valparaiso
+PER-91174,23.0,Valparaíso,Chile,scala,node.js,scrum master,2.0,Posgrado,Data_Science,40001.0,Valparaiso
+PER-91175,18.0,Seattle,Estados Unidos,c#|python,react,azure fundamentals|gcp ace,0.0,Autodidacta,BI_Analytics,119633.0,Seattle
+PER-91176,18.0,Seattle,Estados Unidos,r,.net,aws ccp,0.0,Técnico,BI_Analytics,101610.0,Seattle
+PER-91177,32.0,Seattle,Estados Unidos,c#|kotlin,angular|fastapi,aws ccp,3.0,Posgrado,DevOps,137498.0,Seattle
+PER-91178,26.0,Arequipa,Perú,c#|python|r,react,scrum master,2.0,Tecnólogo,Frontend,18585.0,Arequipa
+PER-91179,28.0,,Argentina,c#|java,spring|vue,scrum master,0.0,Técnico,Frontend,36618.0,
+PER-91180,24.0,Lima,Perú,c#|java|php,spark,none|scrum master,2.0,Autodidacta,Backend,22034.0,Lima
+PER-91181,27.0,Santiago,Chile,scala,fastapi|flask,azure fundamentals|none,2.0,Autodidacta,Frontend,26898.0,Santiago
+PER-91182,22.0,Valencia,España,typescript,vue,aws ccp,0.0,Pregrado,IA,38326.0,Valencia
+PER-91183,26.0,Austin,Estados Unidos,kotlin|scala|swift,django|fastapi,azure fundamentals,5.0,Tecnólogo,DevOps,97752.0,Austin
+PER-91184,29.0,Rosario,Argentina,kotlin|python,spring,gcp ace,2.0,Pregrado,Data_Science,21013.0,Rosario
+PER-91185,28.0,Madrid,España,c#|go,spark,azure fundamentals|scrum master,3.0,Pregrado,BI_Analytics,43515.0,Madrid
+PER-91186,31.0,San Francisco,Estados Unidos,c#|go,spark|vue,gcp ace,0.0,Pregrado,Frontend,85295.0,San Francisco
+PER-91187,29.0,Valencia,España,go|php|python,vue,gcp ace,1.0,Posgrado,Data_Science,41541.0,Valencia
+PER-91188,24.0,Arequipa,Perú,php|r,.net|laravel,aws ccp|scrum master,4.0,Técnico,IA,14161.0,Arequipa
+PER-91189,29.0,Cusco,Perú,c#,laravel|react,gcp ace|scrum master,3.0,Tecnólogo,Data_Science,22495.0,Cusco
+PER-91190,27.0,Arequipa,Perú,java|r,fastapi|spark,aws ccp,4.0,Posgrado,Ciberseguridad,25336.0,Arequipa
+PER-91191,21.0,Seattle,Estados Unidos,kotlin|python|swift,angular|spark,gcp ace,3.0,Autodidacta,BI_Analytics,129280.0,Seattle
+PER-91192,27.0,Bogotá,Colombia,go|swift,django|laravel,gcp ace,1.0,Posgrado,Frontend,8960.0,Bogota
+PER-91193,29.0,Cdmx,México,go|r|typescript,flask,gcp ace,4.0,Pregrado,Cloud,28475.0,Cdmx
+PER-91194,27.0,Guadalajara,México,r|swift,vue,aws ccp|gcp ace,0.0,Posgrado,Cloud,21741.0,Guadalajara
+PER-91195,29.0,Rosario,Argentina,c#|python,angular,gcp ace,2.0,Autodidacta,DevOps,13708.0,Rosario
+PER-91196,37.0,Rosario,Argentina,go|javascript,laravel,azure fundamentals,0.0,Autodidacta,IA,25998.0,Rosario
+PER-91197,26.0,Santiago,Chile,scala,spark|spring,gcp ace|scrum master,2.0,Tecnólogo,Cloud,25641.0,Santiago
+PER-91198,29.0,Lima,Perú,java|kotlin,laravel|node.js,none|scrum master,1.0,Autodidacta,BI_Analytics,15285.0,Lima
+PER-91199,36.0,Guadalajara,México,python|typescript,django|node.js,aws ccp|scrum master,4.0,Autodidacta,Cloud,14919.0,Guadalajara
+PER-91200,19.0,Valencia,España,r,flask|vue,aws ccp|scrum master,1.0,Pregrado,Backend,23262.0,Valencia
+PER-91201,25.0,Guadalajara,México,go|python|scala,fastapi,aws ccp|gcp ace,1.0,Posgrado,Backend,13792.0,Guadalajara
+PER-91202,19.0,Monterrey,México,r|swift,node.js|spark,aws ccp,1.0,Posgrado,Ciberseguridad,19998.0,Monterrey
+PER-91203,29.0,Monterrey,México,r|typescript,laravel|react,azure fundamentals|scrum master,2.0,Pregrado,Backend,19148.0,Monterrey
+PER-91204,31.0,Santiago,Chile,javascript,django,aws ccp|none,4.0,Pregrado,Frontend,21174.0,Santiago
+PER-91205,27.0,Bogotá,Colombia,kotlin|php,react,aws ccp|gcp ace,0.0,Tecnólogo,Cloud,10865.0,Bogota
+PER-91206,18.0,Barcelona,España,java|swift,fastapi,cisco ccna,0.0,Técnico,BI_Analytics,60864.0,Barcelona
+PER-91207,25.0,Santiago,Chile,python,fastapi|flask,aws ccp,2.0,Posgrado,Data_Science,26693.0,Santiago
+PER-91208,31.0,Seattle,Estados Unidos,kotlin|scala,django|spark,cisco ccna,3.0,Técnico,IA,80010.0,Seattle
+PER-91209,36.0,Buenos Aires,Argentina,c#|go|swift,.net|spark,cisco ccna|none,3.0,Técnico,Ciberseguridad,24197.0,Buenos Aires
+PER-91210,35.0,Valparaíso,Chile,php|python|typescript,laravel|vue,aws ccp|scrum master,3.0,Pregrado,Backend,41132.0,Valparaiso
+PER-91211,31.0,Santiago,Chile,javascript|php|python,react|vue,,4.0,Autodidacta,Frontend,35438.0,Santiago
+PER-91212,32.0,Sevilla,España,go|php|scala,.net|angular,aws ccp,5.0,Pregrado,Frontend,31620.0,Sevilla
+PER-91213,43.0,Santiago,Chile,go,flask|node.js,gcp ace,3.0,Tecnólogo,IA,22652.0,Santiago
+PER-91214,20.0,Madrid,España,c#|javascript,spark,azure fundamentals,2.0,Tecnólogo,BI_Analytics,30101.0,Madrid
+PER-91215,38.0,Monterrey,México,swift,angular|django,azure fundamentals|gcp ace,3.0,Autodidacta,BI_Analytics,15615.0,Monterrey
+PER-91216,30.0,Bucaramanga,Colombia,swift|typescript,angular|vue,azure fundamentals|scrum master,3.0,Posgrado,Cloud,16714.0,Bucaramanga
+PER-91217,21.0,Madrid,España,c#|go,.net|flask,gcp ace,3.0,Pregrado,DevOps,30123.0,Madrid
+PER-91218,27.0,Guadalajara,México,php,.net,aws ccp,4.0,Técnico,Ciberseguridad,15945.0,Guadalajara
+PER-91219,26.0,,España,scala|swift,laravel|vue,gcp ace|none,4.0,Técnico,BI_Analytics,39831.0,
+PER-91220,39.0,New York,Estados Unidos,javascript,fastapi|react,aws ccp,6.0,Pregrado,Cloud,112751.0,New York
+PER-91221,34.0,Cusco,Perú,javascript|kotlin|swift,.net|laravel,azure fundamentals,0.0,Tecnólogo,Backend,15808.0,Cusco
+PER-91222,35.0,New York,Estados Unidos,java|scala,.net|spark,gcp ace,2.0,Técnico,Data_Science,90891.0,New York
+PER-91223,35.0,Valparaíso,Chile,go|javascript,angular|laravel,azure fundamentals,5.0,Autodidacta,DevOps,22302.0,Valparaiso
+PER-91224,27.0,New York,Estados Unidos,scala,spark|spring,cisco ccna,5.0,Autodidacta,DevOps,151802.0,New York
+PER-91225,36.0,Cusco,Perú,typescript,spring,cisco ccna,2.0,Autodidacta,Frontend,25303.0,Cusco
+PER-91226,24.0,Córdoba,Argentina,scala,spark|vue,cisco ccna,2.0,Técnico,DevOps,13887.0,Cordoba
+PER-91227,19.0,Lima,Perú,php|swift,flask|vue,aws ccp|gcp ace,1.0,Pregrado,Data_Science,29769.0,Lima
+PER-91228,38.0,Valparaiso,Chile,javascript|typescript,django,gcp ace,1.0,Posgrado,BI_Analytics,26817.0,Valparaiso
+PER-91229,25.0,New York,Estados Unidos,php|swift,spark,aws ccp,5.0,Posgrado,Frontend,146299.0,New York
+PER-91230,24.0,Barranquilla,Colombia,kotlin|swift,.net|django,azure fundamentals,0.0,Técnico,Ciberseguridad,13354.0,Barranquilla
+PER-91231,37.0,Miami,Estados Unidos,c#|python,vue,gcp ace|none,5.0,Técnico,IA,131580.0,Miami
+PER-91232,24.0,Monterrey,México,php|python|typescript,vue,,6.0,Tecnólogo,Cloud,17097.0,Monterrey
+PER-91233,35.0,Lima,Perú,kotlin|typescript,laravel,cisco ccna,4.0,Pregrado,BI_Analytics,10738.0,Lima
+PER-91234,33.0,Madrid,España,python,fastapi,aws ccp|none,1.0,Autodidacta,Backend,36835.0,Madrid
+PER-91235,30.0,Lima,Perú,python,django,cisco ccna,4.0,Autodidacta,BI_Analytics,24099.0,Lima
+PER-91236,31.0,Lima,Perú,c#|kotlin,.net|django,gcp ace|scrum master,5.0,Posgrado,Data_Science,15703.0,Lima
+PER-91237,28.0,Madrid,España,javascript,django|spring,aws ccp|gcp ace,2.0,Técnico,DevOps,30102.0,Madrid
+PER-91238,25.0,San Francisco,Estados Unidos,r|swift,node.js|spark,azure fundamentals,7.0,Autodidacta,IA,89880.0,San Francisco
+PER-91239,18.0,Rosario,Argentina,javascript|r,spring,cisco ccna|none,0.0,Técnico,Cloud,17167.0,Rosario
+PER-91240,29.0,New York,Estados Unidos,c#|javascript|php,flask|spring,azure fundamentals|none,4.0,Autodidacta,Data_Science,93502.0,New York
+PER-91241,24.0,Sevilla,España,typescript,react,azure fundamentals,2.0,Tecnólogo,Data_Science,57475.0,Sevilla
+PER-91242,29.0,Madrid,España,typescript,spark,azure fundamentals|none,2.0,Posgrado,Data_Science,36441.0,Madrid
+PER-91243,28.0,Guadalajara,México,javascript|typescript,fastapi,scrum master,0.0,Autodidacta,Frontend,14842.0,Guadalajara
+PER-91244,26.0,Austin,Estados Unidos,scala|typescript,laravel|spark,azure fundamentals,1.0,Autodidacta,Ciberseguridad,77519.0,Austin
+PER-91245,18.0,Madrid,España,java|r|swift,fastapi|spark,gcp ace,0.0,Técnico,Frontend,70759.0,Madrid
+PER-91246,29.0,Puebla,México,java|swift,angular,cisco ccna,1.0,Posgrado,Backend,21229.0,Puebla
+PER-91247,28.0,Lima,Perú,java|typescript,.net|node.js,azure fundamentals,5.0,Pregrado,BI_Analytics,22134.0,Lima
+PER-91248,21.0,Seattle,Estados Unidos,kotlin|r,node.js,gcp ace|scrum master,0.0,Tecnólogo,Backend,133155.0,Seattle
+PER-91249,31.0,Rosario,Argentina,javascript|typescript,laravel|vue,cisco ccna|gcp ace,0.0,Autodidacta,BI_Analytics,22193.0,Rosario
+PER-91250,32.0,Valparaiso,Chile,java|typescript,spark|vue,gcp ace,0.0,Tecnólogo,IA,35994.0,Valparaiso
+PER-91251,18.0,Guadalajara,México,javascript|kotlin|swift,.net|laravel,scrum master,0.0,Pregrado,Cloud,19974.0,Guadalajara
+PER-91252,29.0,Córdoba,Argentina,python,spark,azure fundamentals,4.0,Técnico,DevOps,23725.0,Cordoba
+PER-91253,25.0,Buenos Aires,Argentina,typescript,.net|spring,cisco ccna,2.0,Posgrado,BI_Analytics,23463.0,Buenos Aires
+PER-91254,27.0,Valencia,España,scala|typescript,angular|spark,,3.0,Tecnólogo,Ciberseguridad,41629.0,Valencia
+PER-91255,24.0,Cartagena,Colombia,go|java|javascript,spring,aws ccp,5.0,Técnico,Frontend,11976.0,Cartagena
+PER-91256,33.0,Buenos Aires,Argentina,java|python|swift,laravel,azure fundamentals|scrum master,1.0,Pregrado,Frontend,26236.0,Buenos Aires
+PER-91257,33.0,Valencia,España,c#|kotlin|typescript,django,azure fundamentals|none,4.0,Técnico,DevOps,46235.0,Valencia
+PER-91258,18.0,Cartagena,Colombia,java,vue,aws ccp,0.0,Autodidacta,BI_Analytics,11161.0,Cartagena
+PER-91259,38.0,Cusco,Perú,java|python,spring,cisco ccna|none,2.0,Pregrado,Backend,25585.0,Cusco
+PER-91260,32.0,Puebla,México,java|kotlin,flask|react,aws ccp|azure fundamentals,2.0,Tecnólogo,Frontend,24067.0,Puebla
+PER-91261,39.0,Seattle,Estados Unidos,r,node.js,azure fundamentals,0.0,Técnico,IA,89806.0,Seattle
+PER-91262,29.0,Cusco,Perú,r,fastapi|node.js,aws ccp,1.0,Autodidacta,BI_Analytics,13994.0,Cusco
+PER-91263,30.0,,Chile,java|python|swift,fastapi|vue,aws ccp|azure fundamentals,3.0,Técnico,IA,16199.0,
+PER-91264,30.0,Seattle,Estados Unidos,java|swift,spark,scrum master,1.0,Posgrado,Ciberseguridad,99658.0,Seattle
+PER-91265,29.0,Monterrey,México,javascript|r,angular,gcp ace,3.0,Posgrado,Data_Science,13794.0,Monterrey
+PER-91266,28.0,Concepción,Chile,go|java|php,node.js|spring,azure fundamentals,0.0,Pregrado,DevOps,32272.0,Concepcion
+PER-91267,26.0,Rosario,Argentina,swift|typescript,angular,gcp ace|none,2.0,Posgrado,BI_Analytics,18555.0,Rosario
+PER-91268,23.0,Arequipa,Perú,go|python,node.js,azure fundamentals|none,5.0,Posgrado,Ciberseguridad,21568.0,Arequipa
+PER-91269,28.0,Valparaíso,Chile,kotlin|swift,fastapi,aws ccp,0.0,Posgrado,IA,27321.0,Valparaiso
+PER-91270,27.0,Valencia,España,c#|scala,react|vue,azure fundamentals|none,4.0,Autodidacta,BI_Analytics,58902.0,Valencia
+PER-91271,30.0,Medellín,Colombia,python|typescript,.net|fastapi,scrum master,0.0,Pregrado,Backend,13488.0,Medellin
+PER-91272,32.0,Bucaramanga,Colombia,python|typescript,node.js,aws ccp|gcp ace,6.0,Autodidacta,BI_Analytics,14184.0,Bucaramanga
+PER-91273,38.0,Puebla,México,php|scala|swift,.net|spring,scrum master,3.0,Pregrado,Ciberseguridad,27147.0,Puebla
+PER-91274,20.0,New York,Estados Unidos,kotlin|python,angular|node.js,scrum master,1.0,Pregrado,Data_Science,38529.0,New York
+PER-91275,35.0,New York,Estados Unidos,javascript|php,spark,aws ccp|gcp ace,7.0,Técnico,Cloud,110759.0,New York
+PER-91276,21.0,Medellín,Colombia,php|python,flask,,0.0,Posgrado,Backend,11406.0,Medellin
+PER-91277,32.0,Cali,Colombia,kotlin|python,.net,cisco ccna|none,3.0,Técnico,Data_Science,11534.0,Cali
+PER-91278,29.0,,España,go,django|vue,scrum master,4.0,Tecnólogo,Frontend,26982.0,
+PER-91279,25.0,Puebla,México,javascript,fastapi|flask,cisco ccna|gcp ace,5.0,Posgrado,Ciberseguridad,24858.0,Puebla
+PER-91280,35.0,San Francisco,Estados Unidos,kotlin,vue,,3.0,Posgrado,DevOps,131928.0,San Francisco
+PER-91281,18.0,Puebla,México,r|scala,fastapi|spring,aws ccp,0.0,Técnico,Cloud,20463.0,Puebla
+PER-91282,30.0,Barcelona,España,c#|go|python,django,azure fundamentals|cisco ccna,0.0,Tecnólogo,Ciberseguridad,40646.0,Barcelona
+PER-91283,24.0,Valencia,España,javascript|swift,django,azure fundamentals,4.0,Pregrado,Cloud,29697.0,Valencia
+PER-91284,29.0,Cali,Colombia,c#|go,node.js|spring,aws ccp,5.0,Tecnólogo,DevOps,14947.0,Cali
+PER-91285,31.0,Lima,Perú,java|typescript,node.js|vue,gcp ace,1.0,Posgrado,Cloud,11853.0,Lima
+PER-91286,31.0,Buenos Aires,Argentina,swift,react,scrum master,2.0,Autodidacta,Data_Science,19315.0,Buenos Aires
+PER-91287,31.0,Cali,Colombia,php|typescript,angular,scrum master,3.0,Técnico,DevOps,10002.0,Cali
+PER-91288,25.0,Barranquilla,Colombia,go|php,spark,cisco ccna|none,3.0,Autodidacta,IA,9105.0,Barranquilla
+PER-91289,23.0,Santiago,Chile,kotlin|swift,flask|vue,aws ccp,1.0,Tecnólogo,Frontend,19935.0,Santiago
+PER-91290,18.0,Sevilla,España,c#|python|swift,fastapi|node.js,aws ccp,0.0,Posgrado,BI_Analytics,63178.0,Sevilla
+PER-91291,29.0,Valencia,España,python|typescript,.net,cisco ccna,1.0,Posgrado,Backend,39422.0,Valencia
+PER-91292,34.0,Bucaramanga,Colombia,go|kotlin|r,laravel,cisco ccna|none,3.0,Posgrado,Frontend,15484.0,Bucaramanga
+PER-91293,23.0,Madrid,España,php,node.js,,0.0,Técnico,Data_Science,41739.0,Madrid
+PER-91294,25.0,Córdoba,Argentina,c#|java|javascript,node.js,gcp ace,4.0,Autodidacta,Data_Science,24342.0,Cordoba
+PER-91295,29.0,Sevilla,España,java,laravel|spring,scrum master,0.0,Pregrado,BI_Analytics,53438.0,Sevilla
+PER-91296,35.0,,México,javascript|scala|typescript,.net,,1.0,Posgrado,BI_Analytics,19588.0,
+PER-91297,29.0,Concepción,Chile,python,spark,azure fundamentals,6.0,Autodidacta,Cloud,25039.0,Concepcion
+PER-91298,29.0,Valencia,España,r|scala,.net,cisco ccna,3.0,Técnico,Cloud,32802.0,Valencia
+PER-91299,31.0,Cartagena,Colombia,go|typescript,vue,scrum master,0.0,Posgrado,Cloud,10305.0,Cartagena
+PER-91300,34.0,Barranquilla,Colombia,php|r,fastapi|vue,aws ccp,1.0,Posgrado,Frontend,7511.0,Barranquilla
+PER-91301,31.0,Valparaíso,Chile,java,.net|fastapi,gcp ace,5.0,Posgrado,Ciberseguridad,40836.0,Valparaiso
+PER-91302,33.0,Valparaíso,Chile,r,.net|react,azure fundamentals,0.0,Tecnólogo,Cloud,19199.0,Valparaiso
+PER-91303,25.0,Cali,Colombia,java|swift,react|spark,,2.0,Técnico,DevOps,8940.0,Cali
+PER-91304,33.0,Santiago,Chile,javascript|typescript,spark,azure fundamentals|gcp ace,0.0,Tecnólogo,Ciberseguridad,19058.0,Santiago
+PER-91305,37.0,Valparaíso,Chile,kotlin|php|scala,react,cisco ccna,2.0,Tecnólogo,Backend,37611.0,Valparaiso
+PER-91306,30.0,Medellín,Colombia,kotlin|php|r,react,gcp ace,5.0,Pregrado,BI_Analytics,14807.0,Medellin
+PER-91307,29.0,Cusco,Perú,go|javascript,django,,0.0,Tecnólogo,Backend,18545.0,Cusco
+PER-91308,26.0,,Estados Unidos,java,react,gcp ace,0.0,Autodidacta,Backend,82426.0,
+PER-91309,30.0,Guadalajara,México,go|typescript,laravel|vue,scrum master,2.0,Técnico,Data_Science,32473.0,Guadalajara
+PER-91310,26.0,Medellín,Colombia,python|scala,laravel|spring,cisco ccna|gcp ace,3.0,Autodidacta,Cloud,13797.0,Medellin
+PER-91311,18.0,Barcelona,España,go|python|typescript,angular|node.js,cisco ccna,0.0,Pregrado,Backend,35286.0,Barcelona
+PER-91312,37.0,Cdmx,México,c#|typescript,flask,,0.0,Autodidacta,Frontend,12028.0,Cdmx
+PER-91313,32.0,Barranquilla,Colombia,go|javascript,flask,,3.0,Pregrado,Data_Science,10886.0,Barranquilla
+PER-91314,26.0,Valparaíso,Chile,go|javascript,django,azure fundamentals,3.0,Tecnólogo,IA,20055.0,Valparaiso
+PER-91315,29.0,Santiago,Chile,kotlin|r,.net,,1.0,Posgrado,IA,17463.0,Santiago
+PER-91316,29.0,Medellín,Colombia,php|typescript,django|vue,aws ccp|cisco ccna,3.0,Pregrado,Frontend,8787.0,Medellin
+PER-91317,27.0,Cdmx,México,javascript,flask,scrum master,4.0,Tecnólogo,BI_Analytics,13367.0,Cdmx
+PER-91318,27.0,Arequipa,Perú,scala,.net,cisco ccna,1.0,Tecnólogo,Frontend,13870.0,Arequipa
+PER-91319,31.0,Concepción,Chile,php,spring,scrum master,2.0,Posgrado,Frontend,16786.0,Concepcion
+PER-91320,34.0,,México,c#|java,fastapi,scrum master,1.0,Autodidacta,Backend,28077.0,
+PER-91321,29.0,Austin,Estados Unidos,java|scala,.net|angular,azure fundamentals|none,2.0,Técnico,IA,123528.0,Austin
+PER-91322,25.0,Buenos Aires,Argentina,javascript|kotlin|scala,spring,aws ccp|gcp ace,4.0,Posgrado,Data_Science,32141.0,Buenos Aires
+PER-91323,25.0,Barranquilla,Colombia,swift|typescript,.net|node.js,,4.0,Pregrado,DevOps,11218.0,Barranquilla
+PER-91324,36.0,Barcelona,España,c#|r|scala,angular|vue,azure fundamentals|none,0.0,Posgrado,Data_Science,31671.0,Barcelona
+PER-91325,18.0,,México,kotlin,.net,aws ccp|scrum master,0.0,Técnico,DevOps,11415.0,
+PER-91326,18.0,Puebla,México,java|typescript,react|spark,,0.0,Pregrado,Data_Science,13626.0,Puebla
+PER-91327,36.0,Madrid,España,java|r,node.js,aws ccp|azure fundamentals,4.0,Autodidacta,Frontend,32653.0,Madrid
+PER-91328,18.0,Miami,Estados Unidos,javascript|r|swift,flask|react,aws ccp|gcp ace,0.0,Tecnólogo,IA,119440.0,Miami
+PER-91329,32.0,Cdmx,México,javascript|swift,django,azure fundamentals,3.0,Técnico,IA,17404.0,Cdmx
+PER-91330,37.0,,Argentina,go|php,react,,2.0,Posgrado,DevOps,23380.0,
+PER-91331,34.0,Seattle,Estados Unidos,c#|r|typescript,node.js|spark,aws ccp|scrum master,5.0,Posgrado,BI_Analytics,66041.0,Seattle
+PER-91332,24.0,Valparaíso,Chile,kotlin|php,flask|laravel,aws ccp,3.0,Posgrado,Ciberseguridad,23265.0,Valparaiso
+PER-91333,24.0,Valencia,España,go|r|scala,laravel,scrum master,6.0,Técnico,Backend,27563.0,Valencia
+PER-91334,26.0,Córdoba,Argentina,python|r,fastapi|flask,,4.0,Técnico,Data_Science,24890.0,Cordoba
+PER-91335,29.0,Cartagena,Colombia,c#|javascript|typescript,react,cisco ccna|none,5.0,Autodidacta,Ciberseguridad,16470.0,Cartagena
+PER-91336,34.0,Santiago,Chile,java|kotlin|php,fastapi,gcp ace,2.0,Pregrado,Backend,29412.0,Santiago
+PER-91337,37.0,Bucaramanga,Colombia,swift,react,azure fundamentals,3.0,Tecnólogo,BI_Analytics,12323.0,Bucaramanga
+PER-91338,36.0,,Chile,python|r,fastapi,azure fundamentals|none,2.0,Tecnólogo,Frontend,18987.0,
+PER-91339,37.0,Córdoba,Argentina,php,django|laravel,scrum master,2.0,Tecnólogo,Frontend,35318.0,Cordoba
+PER-91340,26.0,Austin,Estados Unidos,go|r|swift,fastapi|spring,,0.0,Autodidacta,Frontend,126126.0,Austin
+PER-91341,19.0,Valencia,España,c#,.net,cisco ccna|gcp ace,0.0,Pregrado,Ciberseguridad,67055.0,Valencia
+PER-91342,34.0,Austin,Estados Unidos,scala,react,cisco ccna|gcp ace,2.0,Tecnólogo,IA,136480.0,Austin
+PER-91343,31.0,Miami,Estados Unidos,c#|scala|swift,angular|spark,gcp ace,3.0,Autodidacta,Cloud,142498.0,Miami
+PER-91344,28.0,Cali,Colombia,java|javascript|php,vue,gcp ace|scrum master,4.0,Autodidacta,BI_Analytics,11348.0,Cali
+PER-91345,40.0,Puebla,México,r|typescript,.net,aws ccp|scrum master,5.0,Posgrado,Frontend,30143.0,Puebla
+PER-91346,18.0,Arequipa,Perú,c#|javascript,spark|vue,cisco ccna,0.0,Técnico,BI_Analytics,19703.0,Arequipa
+PER-91347,31.0,Rosario,Argentina,php|swift,angular,scrum master,0.0,Pregrado,DevOps,23946.0,Rosario
+PER-91348,25.0,Puebla,México,go,laravel,scrum master,5.0,Pregrado,Frontend,23028.0,Puebla
+PER-91349,26.0,Monterrey,México,scala|swift,spark|vue,cisco ccna|gcp ace,0.0,Técnico,Backend,18868.0,Monterrey
+PER-91350,34.0,Bogotá,Colombia,kotlin,react|spring,scrum master,2.0,Técnico,BI_Analytics,23103.0,Bogota
+PER-91351,28.0,Arequipa,Perú,c#|typescript,fastapi|react,azure fundamentals|gcp ace,5.0,Posgrado,Backend,19076.0,Arequipa
+PER-91352,35.0,Lima,Perú,java|typescript,flask|spring,,3.0,Pregrado,Cloud,19959.0,Lima
+PER-91353,30.0,Concepción,Chile,go|java|python,node.js,aws ccp|gcp ace,2.0,Autodidacta,IA,32815.0,Concepcion
+PER-91354,36.0,,Colombia,java|swift|typescript,laravel|vue,gcp ace|none,4.0,Pregrado,Frontend,11785.0,
+PER-91355,38.0,,España,go|swift,node.js,azure fundamentals|gcp ace,6.0,Autodidacta,DevOps,57513.0,
+PER-91356,18.0,New York,Estados Unidos,c#|go|kotlin,node.js,gcp ace,0.0,Pregrado,DevOps,99060.0,New York
+PER-91357,27.0,Córdoba,Argentina,kotlin|r|typescript,node.js|vue,cisco ccna,5.0,Posgrado,Data_Science,14661.0,Cordoba
+PER-91358,28.0,Buenos Aires,Argentina,c#|java|scala,.net,,4.0,Autodidacta,BI_Analytics,22261.0,Buenos Aires
+PER-91359,23.0,Córdoba,Argentina,java|scala|typescript,laravel|spark,aws ccp,1.0,Técnico,BI_Analytics,20805.0,Cordoba
+PER-91360,24.0,Medellín,Colombia,php,angular|vue,gcp ace|none,4.0,Posgrado,DevOps,16701.0,Medellin
+PER-91361,31.0,Seattle,Estados Unidos,r|typescript,.net|laravel,aws ccp|scrum master,0.0,Técnico,Frontend,132000.0,Seattle
+PER-91362,25.0,Córdoba,Argentina,php|typescript,angular,none|scrum master,3.0,Autodidacta,Data_Science,14229.0,Cordoba
+PER-91363,32.0,Concepción,Chile,go,spark,aws ccp,0.0,Pregrado,DevOps,25171.0,Concepcion
+PER-91364,35.0,,Perú,go|kotlin|scala,flask,gcp ace|none,4.0,Técnico,DevOps,20276.0,
+PER-91365,30.0,Córdoba,Argentina,c#|scala,react,cisco ccna,2.0,Pregrado,BI_Analytics,13878.0,Cordoba
+PER-91366,32.0,Santiago,Chile,php|typescript,angular,cisco ccna,0.0,Posgrado,IA,21155.0,Santiago
+PER-91367,23.0,San Francisco,Estados Unidos,php|python,laravel|spark,,2.0,Tecnólogo,Ciberseguridad,68252.0,San Francisco
+PER-91368,43.0,Cdmx,México,javascript|r|swift,node.js|spark,cisco ccna|none,0.0,Posgrado,BI_Analytics,15354.0,Cdmx
+PER-91369,29.0,Buenos Aires,Argentina,typescript,laravel|spring,aws ccp|cisco ccna,2.0,Técnico,Cloud,14851.0,Buenos Aires
+PER-91370,29.0,Santiago,Chile,javascript|php|r,.net|flask,azure fundamentals,1.0,Autodidacta,DevOps,38501.0,Santiago
+PER-91371,30.0,,Chile,swift,flask,aws ccp|none,2.0,Pregrado,Data_Science,17088.0,
+PER-91372,24.0,Medellín,Colombia,go|php,django|spring,azure fundamentals,5.0,Pregrado,Frontend,13050.0,Medellin
+PER-91373,27.0,San Francisco,Estados Unidos,swift|typescript,angular,aws ccp|none,1.0,Técnico,Data_Science,100793.0,San Francisco
+PER-91374,35.0,,España,javascript|r|swift,.net,cisco ccna,0.0,Autodidacta,Frontend,42107.0,
+PER-91375,29.0,San Francisco,Estados Unidos,go|java|python,laravel|spark,scrum master,4.0,Tecnólogo,Backend,66503.0,San Francisco
+PER-91376,22.0,Bogotá,Colombia,java|php,laravel,gcp ace,1.0,Posgrado,Ciberseguridad,13492.0,Bogota
+PER-91377,18.0,Lima,Perú,javascript|php,.net|react,aws ccp|cisco ccna,0.0,Tecnólogo,BI_Analytics,20529.0,Lima
+PER-91378,25.0,Lima,Perú,go|python,fastapi|spring,cisco ccna,3.0,Autodidacta,DevOps,23541.0,Lima
+PER-91379,34.0,New York,Estados Unidos,go|javascript|php,spring,azure fundamentals,5.0,Pregrado,Backend,92980.0,New York
+PER-91380,30.0,Barcelona,España,go|scala,spring,cisco ccna,0.0,Tecnólogo,Ciberseguridad,36698.0,Barcelona
+PER-91381,27.0,Buenos Aires,Argentina,javascript|python,node.js|react,aws ccp,3.0,Autodidacta,Cloud,26673.0,Buenos Aires
+PER-91382,28.0,,Estados Unidos,java|scala,.net|spark,none|scrum master,1.0,Autodidacta,BI_Analytics,129486.0,
+PER-91383,29.0,Buenos Aires,Argentina,c#|go|scala,.net|laravel,cisco ccna|gcp ace,2.0,Tecnólogo,Cloud,10571.0,Buenos Aires
+PER-91384,27.0,Guadalajara,México,scala,flask|vue,aws ccp,7.0,Autodidacta,Backend,27585.0,Guadalajara
+PER-91385,38.0,Madrid,España,php|python,.net|node.js,aws ccp,2.0,Pregrado,Frontend,64805.0,Madrid
+PER-91386,35.0,Santiago,Chile,typescript,node.js,azure fundamentals,2.0,Tecnólogo,BI_Analytics,14528.0,Santiago
+PER-91387,29.0,New York,Estados Unidos,r|swift,laravel,cisco ccna,2.0,Autodidacta,IA,67465.0,New York
+PER-91388,34.0,Madrid,España,java|swift,react,gcp ace|scrum master,2.0,Posgrado,IA,30565.0,Madrid
+PER-91389,20.0,Arequipa,Perú,php|typescript,vue,scrum master,0.0,Autodidacta,Ciberseguridad,27482.0,Arequipa
+PER-91390,24.0,Austin,Estados Unidos,java|kotlin|swift,react,cisco ccna,0.0,Tecnólogo,BI_Analytics,76904.0,Austin
+PER-91391,18.0,Lima,Perú,javascript|scala,flask|laravel,aws ccp,0.0,Técnico,Backend,12682.0,Lima
+PER-91392,31.0,Buenos Aires,Argentina,python|swift,node.js|react,aws ccp|gcp ace,4.0,Posgrado,DevOps,14701.0,Buenos Aires
+PER-91393,29.0,Medellín,Colombia,go|java,node.js,gcp ace,7.0,Autodidacta,DevOps,14992.0,Medellin
+PER-91394,21.0,Arequipa,Perú,c#,django|flask,gcp ace,3.0,Tecnólogo,Data_Science,14692.0,Arequipa
+PER-91395,47.0,Barcelona,España,go|python,vue,aws ccp,1.0,Técnico,Cloud,77696.0,Barcelona
+PER-91396,23.0,Cusco,Perú,r|typescript,flask|node.js,azure fundamentals,1.0,Posgrado,Backend,18575.0,Cusco
+PER-91397,26.0,Valencia,España,python|r|swift,node.js,azure fundamentals,2.0,Pregrado,Data_Science,28012.0,Valencia
+PER-91398,32.0,Valparaíso,Chile,python|swift,.net,gcp ace,1.0,Pregrado,DevOps,23697.0,Valparaiso
+PER-91399,32.0,Santiago,Chile,java|swift,laravel,scrum master,3.0,Autodidacta,Cloud,23475.0,Santiago
+PER-91400,41.0,Seattle,Estados Unidos,go|javascript,.net|react,scrum master,4.0,Pregrado,Ciberseguridad,124323.0,Seattle

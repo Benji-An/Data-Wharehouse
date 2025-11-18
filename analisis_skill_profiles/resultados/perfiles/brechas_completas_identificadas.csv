@@ -1,0 +1,13 @@
+tipo,descripcion,severidad,area_afectada,demanda,oferta,brecha
+Área_Trabajo,Déficit de profesionales en BI Developer,Alta,BI Developer,113,0,113
+Área_Trabajo,Déficit de profesionales en Backend Developer,Alta,Backend Developer,126,0,126
+Área_Trabajo,Déficit de profesionales en Cloud Architect,Alta,Cloud Architect,126,0,126
+Área_Trabajo,Déficit de profesionales en Cybersecurity Analyst,Alta,Cybersecurity Analyst,120,0,120
+Área_Trabajo,Déficit de profesionales en Data Analyst,Alta,Data Analyst,144,0,144
+Área_Trabajo,Déficit de profesionales en Data Engineer,Alta,Data Engineer,153,0,153
+Área_Trabajo,Déficit de profesionales en Data Scientist,Alta,Data Scientist,119,0,119
+Área_Trabajo,Déficit de profesionales en DevOps Engineer,Alta,DevOps Engineer,129,0,129
+Área_Trabajo,Déficit de profesionales en Frontend Developer,Alta,Frontend Developer,127,0,127
+Área_Trabajo,Déficit de profesionales en Fullstack Developer,Alta,Fullstack Developer,126,0,126
+Área_Trabajo,Déficit de profesionales en ML Engineer,Alta,ML Engineer,125,0,125
+Área_Trabajo,Déficit de profesionales en MLOps Engineer,Alta,MLOps Engineer,122,0,122

@@ -1,0 +1,84 @@
+
+================================================================================
+REPORTE VISUAL COMPLETO - ANÁLISIS DE TALENTO TECNOLÓGICO
+================================================================================
+
+Fecha de generación: 2025-11-17 18:13:52 UTC
+Usuario: Benji-An
+Total de profesionales: 1,400
+
+VISUALIZACIONES GENERADAS:
+================================================================================
+
+1. Dashboard Ejecutivo
+   - KPIs principales
+   - Distribuciones geográficas
+   - Perfiles identificados
+   - Análisis económico
+   Archivo: dashboard_ejecutivo.png
+
+2. Análisis de Tecnologías
+   - Top 15 lenguajes de programación
+   - Top 15 frameworks
+   - Versatilidad por perfil
+   - Certificaciones más comunes
+   Archivo: analisis_tecnologias.png
+
+3. Análisis Salarial
+   - Distribución de salarios
+   - Salario por área de trabajo
+   - Relación salario-experiencia
+   - Distribución por seniority
+   Archivo: analisis_salarial.png
+
+4. Mapa Geográfico Interactivo
+   - Distribución mundial de talento
+   - Métricas por país
+   Archivo: mapa_geografico.html
+
+5. Dashboard Interactivo
+   - Visualizaciones dinámicas
+   - Filtros interactivos
+   Archivo: dashboard_interactivo.html
+
+6. Heatmap de Correlaciones
+   - Relaciones entre variables clave
+   Archivo: heatmap_correlaciones.png
+
+7. Resumen de Brechas
+   - Brechas por tipo y severidad
+   Archivo: resumen_brechas.png
+
+MÉTRICAS CLAVE:
+================================================================================
+• Edad promedio: 28.7 años
+• Experiencia promedio: 2.3 años
+• Salario promedio: $35,977 USD
+• Con certificaciones: 90.5%
+• Versatilidad promedio: 3.5 tecnologías
+
+TOP 5 PAÍSES:
+================================================================================
+1. Estados Unidos: 219 (15.6%)
+2. Chile: 204 (14.6%)
+3. Colombia: 202 (14.4%)
+4. Argentina: 202 (14.4%)
+5. España: 195 (13.9%)
+
+TOP 5 ÁREAS DE TRABAJO:
+================================================================================
+1. Frontend: 196 (14.0%)
+2. BI_Analytics: 190 (13.6%)
+3. DevOps: 185 (13.2%)
+4. Cloud: 181 (12.9%)
+5. Data_Science: 170 (12.1%)
+
+================================================================================
+PERFILES IDENTIFICADOS:
+================================================================================
+• Mid-Level en Desarrollo: 703 (50.2%)
+• Mid-Level Alto Potencial: 697 (49.8%)
+
+================================================================================
+FIN DEL REPORTE VISUAL
+================================================================================

@@ -1,0 +1,28 @@
+{
+    "fecha_analisis": "2025-11-17",
+    "total_registros": 1400,
+    "numero_clusters": 3,
+    "features_utilizadas": [
+        "Edad",
+        "Años_Experiencia",
+        "Nivel_Educativo_Num",
+        "Pais_Alto_Ingreso",
+        "Num_Lenguajes",
+        "Num_Frameworks",
+        "Num_Certificaciones",
+        "Versatilidad_Tech",
+        "Es_Fullstack",
+        "Es_Rol_Data",
+        "Es_Rol_Dev",
+        "Es_Rol_Infra",
+        "Salario_Actual_USD",
+        "Educacion_Formal",
+        "Educacion_Avanzada",
+        "Ratio_Exp_Edad"
+    ],
+    "silhouette_score": 0.12352123113325876,
+    "distribucion_clusters": {
+        "Mid-Level en Desarrollo": 703,
+        "Mid-Level Alto Potencial": 697
+    }
+}
